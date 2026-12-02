@@ -38,6 +38,24 @@ Reuse-factor sweep (jet tagger, `ap_fixed<16,6>`; hls4ml-equivalent reuse factor
 Accuracy of the jet tagger over 20,000 test jets (emulation): float32 77.01%,
 `ap_fixed<16,6>` 77.04%.
 
+### MyNet without floating point: integer and quantized versions
+
+Same MyNet (2 classes), 10,000 MNIST test images. Bambu nangate45 at 5 ns; the three "gather"
+rows use identical code and Bambu settings (`IDX32=1 MULT=2 ADD=4`), so they isolate the data
+width. Full details, sources and caveats: `results/quantization_phaseA.md`.
+
+| Design | Data types | Cycles | LUT | FF | BRAM halves | f_max | Accuracy | Board check |
+|---|---|---|---|---|---|---|---|---|
+| float32 (above) | f32 | 62,976 | 64% | 24% | 20 | 16.2 MHz | 95.31% | yes |
+| integer, torch conv (`mynet_int.py`) | int32, values `<16,6>` | 31,743 | 65–66% | 10–14% | 28 | 15.6–16.6 MHz | 95.27% | bit-exact |
+| integer, gather (control) | int32, values `<16,6>` | 86,231 | 59% | 15% | 65 | does not fit | 95.27% | – |
+| 10 bit, gather | int16 data, int32 weights | 87,286 | 59% | 15% | 68 | does not fit | 95.23% | – |
+| **8 bit, gather** (`mynet_narrow.py`) | int8, int16 products | **69,500** | **51–52%** | **13%** | **46** | **11.2–11.5 MHz** | **94.53%** | **20/20 bit-exact** |
+
+Quantization alone (control vs 8 bit): BRAM −29%, LUT −12%, cycles −19%. The narrow types
+only survive torch-mlir with the hand-written "gather" convolution, which on its own costs
+2.7× the cycles and 2.3× the BRAM of the torch-conv version (see the findings below).
+
 ## What had to be changed to make the SODA/Bambu flow work on GateMate
 
 These are the main findings. Each one is handled by the scripts in this repository.
@@ -65,6 +83,28 @@ These are the main findings. Each one is handled by the scripts in this reposito
    bit-exact integer C with M multiplications per loop iteration, and a Bambu
    `tech_constraints` file limits the design to M multipliers.
 
+**Narrow integer types** (`mynet_narrow.py`, measured in the SODA container):
+
+* torch-mlir lowers integer `conv2d`/`matmul` with a 64-bit accumulator, Python scalars become
+  `i64` constants, `>>` cannot be exported, int16 constant tensors cannot be imported, and the
+  TOSA export does not support integer conv/ReLU/division. The integer models are therefore
+  exported to linalg directly, with conv/fc written as explicit multiply + `sum(dtype=int32)`.
+* Bambu does not narrow sign-extended operands (int8 data multiplied in int32 still gives a
+  32×32 multiplier); explicit int16 products give 16×16 multipliers.
+* Bambu builds separate units per loop: a convolution written as 25 shifted slices produced
+  ~420 multipliers and ~2,800 adders. The gather formulation (two `index_select` + one
+  multiply-sum) keeps it to a few.
+* `prepare_soda.py` must also rewrite strided `i16` copies (padding in int16).
+
+**Bambu device for the GateMate, phase A** (`phaseA_device.sh`, `gatemate_CCGM1A1.xml`): a device
+file copied from Bambu's Yosys-characterized Zynq-7020 with only model/package/speed grade changed
+(PandA `examples/add_device_simple`). The Lattice ECP5 base cannot be used (Lattice PMI primitives
+need Lattice Diamond to simulate). The borrowed BRAM delay (10.18 ns) forces `--clock-period 11`.
+On the 8-bit MyNet at 11 ns: 113,167 cycles, 9.46 MHz (≈12.0 ms) vs nangate45 57,706 cycles,
+5.56 MHz (≈10.4 ms); nangate45 at 5 ns stays best (69,500 cycles, 11.5 MHz, ≈6.0 ms). Neither
+borrowed model represents the GateMate; a real characterization (Eucalyptus with
+Yosys + nextpnr) would be needed.
+
 ## Repository contents
 
 All files are meant to live in `soda-benchmarks/tutorials/pytorch/hw/`; the scripts use that
@@ -87,6 +127,14 @@ layout.
 | `jet_inference.py`, `jetf_inference.py` | Jet tagger board tests (fixed point / float32) |
 | `run_bambu_hls4ml.sh` | Direct Bambu run on hls4ml's C++ (documents the front-end crash) |
 | `setup/` | New-PC setup: `windows_setup.ps1`, `wsl_setup.sh`, `attach_board.ps1`, `check_env.sh`, `find_uart.sh` |
+| `mynet_int.py` | Integer MyNet (`<16,6>` in int32, no float through SODA), bit-exact check + linalg export |
+| `mynet_narrow.py` | 8 / 10 bit MyNet with narrow types and gather conv; mode `32` = int32 control |
+| `int_ops_probe.py`, `narrow_probe*.py`, `narrow_bisect.py` | torch-mlir / Bambu probes for integer and narrow-type support |
+| `bambu_variant.sh` | Rerun only Bambu with other options (`IDX32`, `MULT`, `ADD`, `CLK`, `DEVICE`, `TARGET`, `SETUP`) |
+| `yosys_profile.sh` | Per-module logic/FF/multiplier breakdown of a Bambu kernel on GateMate |
+| `top_pll.v`, `top_n8.v` | MyNet tops with a PLL clock / with a 1024-byte int8 input |
+| `one_digit.py`, `one_jet.py`, `find_uart.sh` | Single-input board demos (`one_digit.py --int`, `--bits 8|10`) and UART port finder |
+| `phaseA_device.sh`, `gatemate_CCGM1A1.xml` | Bambu device file for the GateMate (phase A, borrowed characterization) |
 | `requirements.txt` | Python packages for the WSL venv |
 | `results/` | Board result CSVs and utilisation reports |
 
@@ -110,7 +158,7 @@ On a PC without WSL the script stops after enabling it: reboot and run it again.
 
 ```bash
 git clone https://github.com/pnnl/soda-benchmarks.git ~/soda-benchmarks
-git clone https://github.com/sh33py01/gatemate-nn-hls.git ~/soda-benchmarks/tutorials/pytorch/hw
+git clone https://github.com/<user>/gatemate-nn-hls.git ~/soda-benchmarks/tutorials/pytorch/hw
 bash ~/soda-benchmarks/tutorials/pytorch/hw/setup/wsl_setup.sh
 bash ~/soda-benchmarks/tutorials/pytorch/hw/setup/check_env.sh
 ```
@@ -170,6 +218,17 @@ python3 hw/gatemate_inference.py --port /dev/ttyUSBx --weights output/trained/my
     --dataset output/trained/test_set.npz --n 500 --csv output/trained/board_results.csv
 ```
 
+### MyNet 8 bit (narrow types, no float)
+
+```bash
+python3 hw/mynet_narrow.py check 8 output/trained/mynet_trained.pth output/trained/test_set.npz
+python3 hw/mynet_narrow.py export 8 output/trained/mynet_trained.pth output/mynet_n8g/01_tosa.mlir  # container
+OUTFMT=int NOUT=2 bash hw/flow_container.sh mynet_n8g                                              # container
+IDX32=1 MULT=2 ADD=4 bash hw/bambu_variant.sh mynet_n8g i32_m2_a4                                  # container
+FREQ=10 TOP=top_n8 EXTRA_V=$(pwd)/hw/top_n8.v KDIR=output/mynet_n8g/var_i32_m2_a4 TAG=n8g bash hw/build_board.sh
+python3 hw/one_digit.py --port $PORT --bits 8 --index 0
+```
+
 ### Jet tagger, fixed point with M multipliers (hls4ml model through Bambu)
 
 ```bash
@@ -203,8 +262,9 @@ inference.
 
 ## Notes and limitations
 
-* Bambu schedules for the nangate45 ASIC library at 5 ns; it has no GateMate target. The
-  GateMate timing comes from nextpnr; all designs meet the 10 MHz board clock.
+* Bambu schedules for the nangate45 ASIC library at 5 ns unless stated; it has no characterized
+  GateMate target (the phase-A device file borrows Zynq data). The GateMate timing comes from
+  nextpnr; the board designs meet the 10 MHz board clock.
 * Latencies are kernel cycles counted in hardware; UART transfer time is not included.
 * The fixed-point jet tagger is an integer-C translation of hls4ml's quantised model
   (verified bit-exact), not hls4ml's own C++. The softmax is not implemented in hardware.

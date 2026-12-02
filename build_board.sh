@@ -11,6 +11,7 @@
 #   KMOD=jet_top                             Bambu top name, renamed to forward_kernel for nn_core
 #   EXTRA_V=/abs/path/shim.v                 extra Verilog file (e.g. hw/jet_shim.v)
 #   TAG=name                                 output goes to output/board_<TAG>
+#   FREQ=10                                  nextpnr timing target in MHz (default: nextpnr's 12 MHz)
 set -euo pipefail
 ROOT=$(pwd)
 K=$ROOT/${KDIR:-output/sim_nt}
@@ -23,7 +24,7 @@ if [ "${FORCE_BRAM:-0}" = "1" ]; then
   PRE="hierarchy -top $TOP; setattr -set ram_style \"block\" *STD_DP_BRAM*/m:*;"
 fi
 mkdir -p $O
-{ yosys -V; echo "KDIR=$K"; echo "SYNTH_OPTS=$SYNTH_OPTS"; echo "FORCE_BRAM=${FORCE_BRAM:-0}"; echo "PATCH_RW=${PATCH_RW:-1}"; echo "TOP=$TOP KMOD=${KMOD:-}"; } | tee $O/versions.txt
+{ yosys -V; echo "KDIR=$K"; echo "FREQ=${FREQ:-default}"; echo "SYNTH_OPTS=$SYNTH_OPTS"; echo "FORCE_BRAM=${FORCE_BRAM:-0}"; echo "PATCH_RW=${PATCH_RW:-1}"; echo "TOP=$TOP KMOD=${KMOD:-}"; } | tee $O/versions.txt
 cd $K                               # $readmem paths in the kernel are relative
 # Bambu marks its RAMs with  /* synthesis syn_ramstyle = "no_rw_check" */  -- a comment, which Yosys
 # ignores. Rewrite it as a real attribute so Yosys may use undefined-collision (TDP) block RAM.
@@ -47,7 +48,7 @@ if grep -iqE "can not open|could not open|cannot open|failed to open" $O/yosys.l
   echo "ERROR: a \$readmem file was not found -> weights would be zero"; exit 1; fi
 echo "--- memories still in flip-flops:"
 grep "using FF mapping" $O/yosys.log | sed 's/.*Datapath_i\.//' || true
-nextpnr-himbaechel --device CCGM1A1 --json $O/top.json --top $TOP \
+nextpnr-himbaechel --device CCGM1A1 --json $O/top.json --top $TOP ${FREQ:+--freq $FREQ} \
   -o ccf=$H/top_uart.ccf -o out=$O/top.cfg > $O/nextpnr.log 2>&1 \
   || { grep -A20 "Device utilisation" $O/nextpnr.log; tail -3 $O/nextpnr.log; exit 1; }
 gmpack $O/top.cfg $O/top.bit

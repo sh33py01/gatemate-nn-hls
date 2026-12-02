@@ -1,5 +1,6 @@
 #!/bin/bash
-# [MODEL=jet NOUT=5] flow_container.sh NAME [weights.pth]
+# [MODEL=jet NOUT=5] [OUTFMT=int] flow_container.sh NAME [weights.pth]
+#   OUTFMT=int: integer model from mynet_int.py (export it first into output/NAME/01_tosa.mlir)
 #   MODEL: mynet (default) | jet ; NOUT: outputs printed by the simulation (default 2)
 # Run in the DEVCONTAINER from tutorials/pytorch. Full SODA/Bambu flow for MyNet:
 #   export (if output/NAME/01_tosa.mlir is missing) -> linalg -> soda.launch/copy edits ->
@@ -29,13 +30,21 @@ n = int(sys.argv[1]); p = 'forward_kernel_testbench.c'
 s = ''.join(l for l in open(p) if 'RTL_OUT' not in l)
 call = 'forward_kernel((void*) P0, (void*) P1);'
 assert call in s, "kernel call not found in forward_kernel_testbench.c"
-fmt = ' '.join(['%.9g'] * n); args = ', '.join(f'((float*)P1)[{i}]' for i in range(n))
+import os
+if os.environ.get('OUTFMT') == 'int':        # integer model (mynet_int.py): outputs are int32
+    fmt = ' '.join(['%d'] * n); args = ', '.join(f'((int*)P1)[{i}]' for i in range(n))
+else:
+    fmt = ' '.join(['%.9g'] * n); args = ', '.join(f'((float*)P1)[{i}]' for i in range(n))
 s = s.replace(call, call + '\n      printf("RTL_OUT ' + fmt + '\\n", ' + args + ');', 1)
 open(p, 'w').write(s)
 print("testbench prints", n, "outputs")
 PY
 echo "== fold weight transposes"
-python3 $H/fold_weight_transpose.py $D/04_pre_expand.mlir $D/04_nt.mlir
+if grep -q "linalg.transpose" $D/04_pre_expand.mlir; then
+  python3 $H/fold_weight_transpose.py $D/04_pre_expand.mlir $D/04_nt.mlir
+else
+  echo "no weight transposes (e.g. integer model) - nothing to fold"; cp $D/04_pre_expand.mlir $D/04_nt.mlir
+fi
 echo "== lower to LLVM"
 mlir-opt \
   --promote-buffers-to-stack='max-alloc-size-in-bytes=65536 max-rank-of-allocated-memref=4' \

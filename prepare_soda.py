@@ -23,7 +23,7 @@ src, dst = args
 lines = open(src).read().split('\n')
 
 # ---- 1. memref.copy -> linalg.generic ----
-copy_re = re.compile(r'^(\s*)memref\.copy (%[\w.]+), (%[\w.]+) : (memref<([0-9x]+)x(f32|f16|i32|i8)>) to (memref<.*>)\s*$')
+copy_re = re.compile(r'^(\s*)memref\.copy (%[\w.]+), (%[\w.]+) : (memref<([0-9x]+)x(f64|f32|f16|i64|i32|i16|i8|i1)>) to (memref<.*>)\s*$')
 need_maps, out = set(), []
 for ln in lines:
     m = copy_re.match(ln)

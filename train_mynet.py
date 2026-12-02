@@ -4,6 +4,8 @@ train_mynet.py -- train the exact MyNet that runs on the GateMate, on MNIST as a
 2-class task, and export everything the hardware evaluation needs.
 
 Task (default): digit 0-4 -> class 0, digit 5-9 -> class 1.   (--task even_odd for parity)
+--task digits: the 10-class classifier (0-9). Its default hidden layers are 32 (256 -> 32 -> 10),
+because MyNet's 8 -> 4 layers are a bottleneck for 10 classes (about 89% instead of about 97%).
 Input: 28x28 MNIST zero-padded to 32x32 (LeNet convention), normalised.
 
 Outputs (in --out, default output/trained):
@@ -14,6 +16,7 @@ Outputs (in --out, default output/trained):
 Usage:
   python3 train_mynet.py                 # downloads MNIST to data/mnist on first run
   python3 train_mynet.py --epochs 15 --task even_odd
+  python3 train_mynet.py --task digits --out output/trained10        # 10 classes, 256-32-10
 """
 import argparse, gzip, os, struct, urllib.request
 import numpy as np
@@ -29,20 +32,35 @@ MEAN, STD = 0.1307, 0.3081
 
 class MyNet(nn.Module):
     """Identical to the network in the SODA flow. forward() ends in softmax (exported);
-    logits() is used for training with cross-entropy."""
-    def __init__(self):
+    logits() is used for training with cross-entropy.
+    Default = the original MyNet: conv 5x5 -> 256 -> 8 -> 4 -> 2. Layers are named fc1, fc2, ..."""
+    def __init__(self, hidden=(8, 4), nout=2):
         super().__init__()
         self.conv = nn.Conv2d(1, 1, 5, stride=2, padding=2)
         self.relu = nn.ReLU()
         self.flatten = nn.Flatten()
-        self.fc1, self.fc2, self.fc3 = nn.Linear(256, 8), nn.Linear(8, 4), nn.Linear(4, 2)
+        dims = [256] + list(hidden) + [nout]
+        self.nfc = len(dims) - 1
+        for i in range(self.nfc):
+            setattr(self, f"fc{i + 1}", nn.Linear(dims[i], dims[i + 1]))
         self.softmax = nn.Softmax(dim=1)
+
+    @classmethod
+    def from_state_dict(cls, sd):
+        """Rebuild the right architecture from saved weights (2-class or 10-class)."""
+        n = len([k for k in sd if k.startswith("fc") and k.endswith(".weight")])
+        outs = [sd[f"fc{i}.weight"].shape[0] for i in range(1, n + 1)]
+        m = cls(hidden=outs[:-1], nout=outs[-1])
+        m.load_state_dict(sd)
+        return m
 
     def logits(self, x):
         x = self.flatten(self.relu(self.conv(x)))
-        x = self.relu(self.fc1(x))
-        x = self.relu(self.fc2(x))
-        return self.fc3(x)
+        for i in range(1, self.nfc + 1):
+            x = getattr(self, f"fc{i}")(x)
+            if i < self.nfc:
+                x = self.relu(x)
+        return x
 
     def forward(self, x):
         return self.softmax(self.logits(x))
@@ -81,6 +99,8 @@ def preprocess(img_u8):
 
 
 def relabel(digits, task):
+    if task == "digits":
+        return digits.astype(np.int64)
     return (digits % 2).astype(np.int64) if task == "even_odd" else (digits >= 5).astype(np.int64)
 
 
@@ -96,7 +116,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--data", default="data/mnist")
     ap.add_argument("--out", default="output/trained")
-    ap.add_argument("--task", choices=["low_high", "even_odd"], default="low_high")
+    ap.add_argument("--task", choices=["low_high", "even_odd", "digits"], default="low_high")
+    ap.add_argument("--hidden", default=None,
+                    help="hidden layer sizes, e.g. 32 or 8,4 (default: 8,4 for 2 classes, 32 for digits)")
     ap.add_argument("--epochs", type=int, default=10)
     ap.add_argument("--lr", type=float, default=2e-3)
     ap.add_argument("--seed", type=int, default=0)
@@ -115,11 +137,14 @@ def main():
     xtr, xte = preprocess(d["train_x"]), preprocess(d["test_x"])
     ytr, yte = relabel(d["train_y"], args.task), relabel(d["test_y"], args.task)
 
-    model = MyNet()
+    hidden = args.hidden or ("32" if args.task == "digits" else "8,4")
+    hidden = [int(h) for h in hidden.split(",") if h]
+    nout = 10 if args.task == "digits" else 2
+    model = MyNet(hidden, nout)
     opt = torch.optim.Adam(model.parameters(), lr=args.lr)
     sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, args.epochs)
     lossf = nn.CrossEntropyLoss()
-    log = [f"task={args.task} epochs={args.epochs} lr={args.lr} seed={args.seed}"]
+    log = [f"task={args.task} arch=256-{'-'.join(map(str, hidden))}-{nout} epochs={args.epochs} lr={args.lr} seed={args.seed}"]
     for ep in range(args.epochs):
         model.train()
         perm = np.random.permutation(len(xtr))

@@ -29,7 +29,7 @@ module top_uart #(
 
     // ---------------- UART RX ----------------
     reg rx_s0 = 1, rx_s1 = 1;
-    reg [1:0] rx_st = 0; reg [7:0] rx_cnt = 0; reg [2:0] rx_bit = 0;
+    reg [1:0] rx_st = 0; reg [15:0] rx_cnt = 0; reg [2:0] rx_bit = 0;
     reg [7:0] rx_sh = 0, rx_data = 0; reg rx_valid = 0;
     always @(posedge clk) begin
         rx_s0 <= rx; rx_s1 <= rx_s0; rx_valid <= 0;
@@ -50,7 +50,7 @@ module top_uart #(
     end
 
     // ---------------- UART TX ----------------
-    reg [1:0] tx_st = 0; reg [7:0] tx_cnt = 0; reg [2:0] tx_bit = 0;
+    reg [1:0] tx_st = 0; reg [15:0] tx_cnt = 0; reg [2:0] tx_bit = 0;
     reg [7:0] tx_sh = 0, tx_byte = 0; reg tx_go = 0;
     wire tx_busy = (tx_st != 0);
     always @(posedge clk) begin
