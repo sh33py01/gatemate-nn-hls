@@ -37,7 +37,7 @@ C = [
     dict(name='mynet_float32', run='trained/sim', parent='trained',
          title='MyNet, float32 (SODA flow, Bambu soft-float)',
          types='float32', code='torch conv2d / linear', bambu='flow default (nangate45, 5 ns)',
-         acc='95.31%', board='board test: 1000/1000 within float tolerance (output/trained/board_results.csv)',
+         acc='95.31%', board='board: 95.0% on 500 test images = PyTorch, 500/500 same class (board_results.csv)',
          boards={'board_trained': ['nextpnr.log', 'nextpnr_100.log']},
          py=['train_mynet.py', 'export_tosa.py'], data=MYNET_DATA + ['trained/board_results.csv'],
          change='Starting point: the trained 2-class MyNet (conv 5x5/2 -> 256-8-4-2, MNIST 0-4 vs 5-9) in float32. '
@@ -58,7 +58,7 @@ C = [
     dict(name='mynet_int32_m1', run='mynet_int/var_i32_m1', parent='mynet_int',
          title='MyNet int32, 32-bit index arithmetic, 1 signed multiplier',
          types='int32 (values <16,6>)', code='torch conv2d / matmul', bambu='IDX32=1 MULT=1 (BALANCED, 5 ns)',
-         acc='95.27%', board='bit-exact on the board',
+         acc='95.27%', board='bitstream built; board test not recorded',
          boards={'board_mynet_int_i32_m1': ['nextpnr.log']}, py=['mynet_int.py'], data=MYNET_DATA,
          change='Same MLIR as mynet_int32; LLVM lowered with 32-bit index arithmetic and Bambu limited to one signed '
                 'multiplier (mult_expr_FU). The unsigned multipliers (ui_mult_expr_FU) were not limited in this run.',
@@ -86,11 +86,12 @@ C = [
     dict(name='mynet_int8_slices', run='mynet_n8/var_i32_m2_a4', alt_run='mynet_n8/sim', parent='mynet_n8',
          title='MyNet, 8 bit, convolution as 25 shifted slices (synthesis did not finish)',
          types='int8, int16 products', code='25 shifted slices + multiply', bambu='IDX32=1 MULT=2 ADD=4',
-         acc='94.53%', board='Yosys did not finish (stopped after ~30 min)',
+         acc='94.53%', board='not built: Yosys did not finish (stopped after ~30 min)',
          boards={'board_n8_m2a4': []}, py=['mynet_narrow.py'], data=MYNET_DATA,
          change='First 8-bit attempt (MYNET_CONV=slices). torch-mlir integer conv/matmul use a 64-bit accumulator, so the '
-                'convolution was written by hand as 25 slices; Bambu builds separate units per loop '
-                '(~420 multipliers, ~2,800 adders) and the design is far too large.',
+                'convolution was written by hand as 25 slices, i.e. 25 separate loops. Unconstrained, Bambu built ~420 '
+                'multipliers (archive/bambu_only/mynet_int8_slices_unconstrained); with MULT=2 ADD=4 (this folder) the '
+                'multipliers are limited but ~2,800 32-bit adders remain, and Yosys did not finish.',
          cmds=['MYNET_CONV=slices python3 hw/flow/mynet_narrow.py export 8 output/trained/mynet_trained.pth output/mynet_n8/01_tosa.mlir',
                'OUTFMT=int NOUT=2 bash hw/flow/flow_container.sh mynet_n8 && IDX32=1 MULT=2 ADD=4 bash hw/flow/bambu_variant.sh mynet_n8 i32_m2_a4',
                'KDIR=output/mynet_n8/var_i32_m2_a4 TAG=n8_m2a4 bash hw/flow/build_board.sh noflash']),
@@ -152,7 +153,7 @@ C = [
     dict(name='jet_float32', run='jetf/sim', parent='jetf',
          title='Jet tagger, float32 (SODA flow)',
          types='float32', code='torch linear', bambu='flow default (nangate45, 5 ns)',
-         acc='77.01% (float32 model)', board='board test: jetf/board.csv',
+         acc='77.01% (20,000 jets)', board='board: 77.7% on 1,000 jets = PyTorch, 1000/1000 same class (board.csv)',
          boards={'board_jetf': ['nextpnr.log', 'nextpnr_100.log']},
          py=['hls4ml_jet.py', 'export_tosa.py', 'jetf_inference.py'], data=['jet/jet_model.pth', 'jetf/board.csv'],
          change='Second network: the hls4ml jet-tagging model (16-64-32-32-5) trained in PyTorch, through the same SODA flow.',
@@ -164,8 +165,9 @@ for M in (1, 2, 4, 8, 16):
     C.append(dict(name=f'jet_fixed_M{M}', run=f'jet/rf_M{M}/bambu', parent=f'jet/rf_M{M}',
                   title=f'Jet tagger, fixed point ap_fixed<16,6>, {M} multiplier{"s" if M > 1 else ""} (hls4ml -> C -> Bambu)',
                   types='ap_fixed<16,6>', code=f'integer C, {M} multiply per loop iteration', bambu=f'tech_constraints {M} multipliers',
-                  acc='78.0% (1000/1000 bit-exact vs hls4ml)',
-                  board='bit-exact vs hls4ml on the board' + (f' (jet/board_rf_M{M}.csv)' if M in (1, 16) else ''),
+                  acc='77.04% (20,000 jets, hls4ml emulation)',
+                  board=('board: 78.0% on 1,000 jets, 1000/1000 bit-exact vs hls4ml' + f' (board_rf_M{M}.csv)') if M in (1, 16)
+                  else 'bitstream built; board test not recorded',
                   boards={f'board_jet_rf_M{M}': ['nextpnr.log', 'nextpnr_100.log']},
                   py=['hls4ml_jet.py', 'prep_hls4ml_for_bambu.py', 'gen_int_c.py', 'jet_inference.py'],
                   data=['jet/jet_model.pth'] + ([f'jet/board_rf_M{M}.csv'] if M in (1, 16) else []),
@@ -372,7 +374,7 @@ def main():
                       main_b[2], main_b[3], main_b[4], main_b[5], c['acc'], c['board']))
         md = [f'# {i:02d} — {c["title"]}', '', c['change'], '',
               '| | |', '|---|---|', f'| Data types | {c["types"]} |', f'| Convolution / layers | {c["code"]} |',
-              f'| Bambu settings | {c["bambu"]} |', f'| Accuracy (10,000 test images; Python evaluation) | {c["acc"]} |',
+              f'| Bambu settings | {c["bambu"]} |', f'| Accuracy (Python evaluation of the test set) | {c["acc"]} |',
               f'| Board | {c["board"]} |', '',
               '## Results read from the logs', '',
               '| Cycles (Bambu simulation) | Simulated output | Multiplier instances (s = signed, u = unsigned) |', '|---|---|---|',
@@ -430,7 +432,7 @@ def main():
             '(network + UART); the GateMate CCGM1A1 has 40,960 CPE_LT, 40,960 CPE_FF, 64 RAM_HALF. Max frequency: nextpnr after routing; '
             'the board runs at 10 MHz. Multiplier instances are counted in the generated Verilog (s = signed, u = unsigned; widths from '
             'Bambu\'s unit names); unconstrained runs contain many unsigned 32x32 instances, probably address arithmetic, so only runs with '
-            'the same MULT/ADD limits compare. Accuracy comes from the Python evaluation on the test set, not from the logs.', '',
+            'the same MULT/ADD limits compare. Accuracy comes from the Python evaluation (MyNet: 10,000 MNIST test images; jet tagger: 20,000 test jets), not from the logs; board checks are given where they were recorded.', '',
             'Third-party code in generated files: see `NOTICE.md`.', '']
     plan.texts[os.path.join(P, 'README.md')] = '\n'.join(idx)
     plan.texts[os.path.join(P, 'NOTICE.md')] = (
