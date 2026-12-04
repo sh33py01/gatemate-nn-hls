@@ -1,0 +1,23 @@
+Info: Device utilisation:
+Info: 	            USR_RSTN:       0/      1     0%
+Info: 	            CPE_COMP:      45/  20480     0%
+Info: 	         CPE_CPLINES:     110/  20480     0%
+Info: 	               IOSEL:       4/    162     2%
+Info: 	                GPIO:       4/    162     2%
+Info: 	               CLKIN:       1/      1   100%
+Info: 	              GLBOUT:       1/      1   100%
+Info: 	                 PLL:       0/      4     0%
+Info: 	            CFG_CTRL:       0/      1     0%
+Info: 	              SERDES:       0/      1     0%
+Info: 	              CPE_LT:   10732/  40960    26%
+Info: 	              CPE_FF:    2933/  40960     7%
+Info: 	           CPE_RAMIO:    1560/  40960     3%
+Info: 	            RAM_HALF:      27/     64    42%
+
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 6576 cells, random placement wirelen = 1079962.
+Info:     at initial placer iter 0, wirelen = 13112
+Info:     at initial placer iter 1, wirelen = 12636
+Info:     at initial placer iter 2, wirelen = 12152
+Info: Max frequency for clock 'u.clk': 43.39 MHz (PASS at 12.00 MHz)
+Info: Max frequency for clock 'u.clk': 18.14 MHz (PASS at 12.00 MHz)

@@ -1,0 +1,313 @@
+ ==  Bambu executed with: bambu -v3 -O2 --std=c++14 --compiler=I386_CLANG16 --device=nangate45 --clock-period=5 --experimental-setup=BAMBU-BALANCED-MP --channels-number=2 --memory-allocation-policy=ALL_BRAM --enable-function-proxy -I/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src -I/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware -I/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware/ap_types --top-fname=jet_top --generate-tb=/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/jet_tb.c --simulate --simulator=VERILATOR /workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/jet_top.cpp /workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware/myproject.cpp 
+
+
+********************************************************************************
+                    ____                  _
+                   | __ )  __ _ _ __ ___ | |_   _   _
+                   |  _ \ / _` | '_ ` _ \| '_ \| | | |
+                   | |_) | (_| | | | | | | |_) | |_| |
+                   |____/ \__,_|_| |_| |_|_.__/ \__,_|
+
+********************************************************************************
+                         High-Level Synthesis Tool
+
+                         Politecnico di Milano - DEIB
+                          System Architectures Group
+********************************************************************************
+                Copyright (C) 2004-2024 Politecnico di Milano
+   Version: PandA 2024.10 - Revision c2ba6936ca2ed63137095fea0b630a1c66e20e63
+
+Parameters parsed in 0.00 seconds
+
+Library Name     : STD_FU
+  Total cells    : 3
+  - combinational: 0
+  - others: 3
+
+Library Name     : STD_FU
+  Total cells    : 10
+  - combinational: 0
+  - others: 10
+
+Library Name     : STD_FU
+  Total cells    : 33
+  - combinational: 0
+  - others: 33
+
+Library Name     : STD_FU
+  Total cells    : 8
+  - combinational: 0
+  - others: 8
+
+Library Name     : STD_FU
+  Total cells    : 56
+  - combinational: 0
+  - others: 56
+
+Library Name     : STD_FU
+  Total cells    : 1
+  - combinational: 0
+  - others: 1
+
+Library Name     : CS_COMPONENT
+  Total cells    : 16
+  - combinational: 0
+  - others: 16
+
+Library Name     : STD_FU
+  Total cells    : 2
+  - combinational: 0
+  - others: 2
+
+Library Name     : STD_FU
+  Total cells    : 0
+  - combinational: 0
+  - others: 0
+
+Library Name     : STD_FU
+  Total cells    : 3
+  - combinational: 0
+  - others: 3
+
+Library Name     : STD_FU
+  Total cells    : 21
+  - combinational: 0
+  - others: 21
+
+Library Name     : STD
+  Total cells    : 20
+  - combinational: 0
+  - others: 20
+
+Library Name     : STD_COMMON
+  Total cells    : 66
+  - combinational: 0
+  - others: 66
+
+Library Name     : STD_FU
+  Total cells    : 10
+  - combinational: 0
+  - others: 10
+
+Library Name     : STD_PC
+  Total cells    : 16
+  - combinational: 0
+  - others: 16
+
+Library Name     : STD_SOFT_FLOAT
+  Total cells    : 2
+  - combinational: 0
+  - others: 2
+
+Library Name     : STD
+  Total cells    : 98
+  - combinational: 0
+  - others: 98
+
+Library Name     : STD_FU
+  Total cells    : 2
+  - combinational: 0
+  - others: 2
+
+Library Name     : STD_FU
+  Total cells    : 9
+  - combinational: 0
+  - others: 9
+
+Library Name     : WBWrapper
+  Total cells    : 12
+  - combinational: 0
+  - others: 12
+
+Library Name     : STD_FU
+  Total cells    : 23
+  - combinational: 0
+  - others: 23
+
+Library Name     : STD_DATAFLOW
+  Total cells    : 1
+  - combinational: 0
+  - others: 1
+
+Available devices:
+ - 5CSEMA5F31C6
+ - 5SGXEA7N2F45C1
+ - EP2C70F896C6
+ - EP2C70F896C6-R
+ - EP4SGX530KH40C2
+ - LFE335EA8FN484C
+ - LFE5U85F8BG756C
+ - LFE5UM85F8BG756C
+ - asap7-BC
+ - asap7-TC
+ - asap7-WC
+ - nangate45
+ - nx1h140tsp
+ - nx1h35S
+ - nx2h540tsc
+ - xc4vlx100-10ff1513
+ - xc5vlx110t-1ff1136
+ - xc5vlx330t-2ff1738
+ - xc5vlx50-3ff1153
+ - xc6vlx240t-1ff1156
+ - xc7a100t-1csg324-VVD
+ - xc7vx330t-1ffg1157
+ - xc7vx485t-2ffg1761-VVD
+ - xc7vx690t-3ffg1930-VVD
+ - xc7z020-1clg484
+ - xc7z020-1clg484-VVD
+ - xc7z020-1clg484-YOSYS-VVD
+ - xc7z045-2ffg900-VVD
+ - xcku060-3ffva1156-VVD
+ - xcu280-2Lfsvh2892-VVD
+ - xcu55c-2Lfsvh2892-VVD
+Library Name     : STD_FU
+  Total cells    : 4335
+  - combinational: 0
+  - others: 4335
+
+PLEASE submit a bug report to https://github.com/llvm/llvm-project/issues/ and include the crash backtrace, preprocessed source, and associated run script.
+Stack dump:
+0.	Program arguments: /opt/clang-16/bin/clang++ -fplugin=/opt/panda/gcc_plugins/clang16_plugin_ASTAnalyzer.so -c -D__NO_INLINE__ -m32 -flto -Xclang -add-plugin -Xclang clang16_plugin_ASTAnalyzer -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang -action -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang analyze -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang -outputdir -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang panda-temp -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang -cppflag -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang -topfname -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang jet_top -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang -action -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang optimize -O2 -fno-builtin-bcmp -fno-builtin-memcpy -fno-builtin-memmove -fno-builtin-memset -fno-exceptions -ffp-contract=off -fno-slp-vectorize -fno-stack-protector -fno-threadsafe-statics -fno-use-cxa-atexit -fno-vectorize -fwrapv --std=c++14 -D__BAMBU__ -Wuninitialized -I /workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src -I /workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware -I /workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware/ap_types -isystem /opt/panda/share/panda/ac_types/include -isystem /opt/panda/share/panda/ac_math/include -o panda-temp/jet_top.cpp.f06168.o /workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/jet_top.cpp
+1.	/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware/nnet_utils/nnet_types.h:28:25: at annotation token
+2.	/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware/nnet_utils/nnet_types.h:8:1: parsing namespace 'nnet'
+3.	/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware/nnet_utils/nnet_types.h:11:35: parsing struct/union/class body 'nnet::array'
+4.	/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware/nnet_utils/nnet_types.h:21:42: parsing function body 'nnet::array::operator='
+5.	/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware/nnet_utils/nnet_types.h:21:42: in compound statement ('{}')
+6.	/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware/nnet_utils/nnet_types.h:27:42: in compound statement ('{}')
+ #0 0x0000627f0891d4f8 llvm::sys::PrintStackTrace(llvm::raw_ostream&, int) (/opt/clang-16/bin/clang+++0x30f24f8)
+ #1 0x0000627f0891b46e llvm::sys::RunSignalHandlers() (/opt/clang-16/bin/clang+++0x30f046e)
+ #2 0x0000627f088a0239 CrashRecoverySignalHandler(int) CrashRecoveryContext.cpp:0:0
+ #3 0x000078a3d6eac050 (/lib/x86_64-linux-gnu/libc.so.6+0x3c050)
+ #4 0x0000627f0a6838f6 clang::Parser::HandlePragmaLoopHint(clang::LoopHint&) (/opt/clang-16/bin/clang+++0x4e588f6)
+ #5 0x0000627f0a69971b clang::Parser::ParsePragmaLoopHint(llvm::SmallVector<clang::Stmt*, 32u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*, clang::ParsedAttributes&) (/opt/clang-16/bin/clang+++0x4e6e71b)
+ #6 0x0000627f0a69414d clang::Parser::ParseStatementOrDeclarationAfterAttributes(llvm::SmallVector<clang::Stmt*, 32u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*, clang::ParsedAttributes&, clang::ParsedAttributes&) (/opt/clang-16/bin/clang+++0x4e6914d)
+ #7 0x0000627f0a6928b4 clang::Parser::ParseStatementOrDeclaration(llvm::SmallVector<clang::Stmt*, 32u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*) (/opt/clang-16/bin/clang+++0x4e678b4)
+ #8 0x0000627f0a69ad51 clang::Parser::ParseCompoundStatementBody(bool) (/opt/clang-16/bin/clang+++0x4e6fd51)
+ #9 0x0000627f0a693340 clang::Parser::ParseStatementOrDeclarationAfterAttributes(llvm::SmallVector<clang::Stmt*, 32u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*, clang::ParsedAttributes&, clang::ParsedAttributes&) (/opt/clang-16/bin/clang+++0x4e68340)
+#10 0x0000627f0a6928b4 clang::Parser::ParseStatementOrDeclaration(llvm::SmallVector<clang::Stmt*, 32u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*) (/opt/clang-16/bin/clang+++0x4e678b4)
+#11 0x0000627f0a698290 clang::Parser::ParseForStatement(clang::SourceLocation*) (/opt/clang-16/bin/clang+++0x4e6d290)
+#12 0x0000627f0a693471 clang::Parser::ParseStatementOrDeclarationAfterAttributes(llvm::SmallVector<clang::Stmt*, 32u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*, clang::ParsedAttributes&, clang::ParsedAttributes&) (/opt/clang-16/bin/clang+++0x4e68471)
+#13 0x0000627f0a6928b4 clang::Parser::ParseStatementOrDeclaration(llvm::SmallVector<clang::Stmt*, 32u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*) (/opt/clang-16/bin/clang+++0x4e678b4)
+#14 0x0000627f0a69ad51 clang::Parser::ParseCompoundStatementBody(bool) (/opt/clang-16/bin/clang+++0x4e6fd51)
+#15 0x0000627f0a69bcb4 clang::Parser::ParseFunctionStatementBody(clang::Decl*, clang::Parser::ParseScope&) (/opt/clang-16/bin/clang+++0x4e70cb4)
+#16 0x0000627f0a5fb691 clang::Parser::ParseLexedMethodDef(clang::Parser::LexedMethod&) (/opt/clang-16/bin/clang+++0x4dd0691)
+#17 0x0000627f0a5fa3da clang::Parser::ParseLexedMethodDefs(clang::Parser::ParsingClass&) (/opt/clang-16/bin/clang+++0x4dcf3da)
+#18 0x0000627f0a62bb2f clang::Parser::ParseCXXMemberSpecification(clang::SourceLocation, clang::SourceLocation, clang::ParsedAttributes&, unsigned int, clang::Decl*) (/opt/clang-16/bin/clang+++0x4e00b2f)
+#19 0x0000627f0a629b34 clang::Parser::ParseClassSpecifier(clang::tok::TokenKind, clang::SourceLocation, clang::DeclSpec&, clang::Parser::ParsedTemplateInfo const&, clang::AccessSpecifier, bool, clang::Parser::DeclSpecContext, clang::ParsedAttributes&) (/opt/clang-16/bin/clang+++0x4dfeb34)
+#20 0x0000627f0a60d0a1 clang::Parser::ParseDeclarationSpecifiers(clang::DeclSpec&, clang::Parser::ParsedTemplateInfo const&, clang::AccessSpecifier, clang::Parser::DeclSpecContext, clang::Parser::LateParsedAttrList*, clang::ImplicitTypenameContext) (/opt/clang-16/bin/clang+++0x4de20a1)
+#21 0x0000627f0a6a2ff4 clang::Parser::ParseSingleDeclarationAfterTemplate(clang::DeclaratorContext, clang::Parser::ParsedTemplateInfo const&, clang::ParsingDeclRAIIObject&, clang::SourceLocation&, clang::ParsedAttributes&, clang::AccessSpecifier) (/opt/clang-16/bin/clang+++0x4e77ff4)
+#22 0x0000627f0a6a2350 clang::Parser::ParseTemplateDeclarationOrSpecialization(clang::DeclaratorContext, clang::SourceLocation&, clang::ParsedAttributes&, clang::AccessSpecifier) (/opt/clang-16/bin/clang+++0x4e77350)
+#23 0x0000627f0a6a1d1e clang::Parser::ParseDeclarationStartingWithTemplate(clang::DeclaratorContext, clang::SourceLocation&, clang::ParsedAttributes&, clang::AccessSpecifier) (/opt/clang-16/bin/clang+++0x4e76d1e)
+#24 0x0000627f0a608086 clang::Parser::ParseDeclaration(clang::DeclaratorContext, clang::SourceLocation&, clang::ParsedAttributes&, clang::ParsedAttributes&, clang::SourceLocation*) (/opt/clang-16/bin/clang+++0x4ddd086)
+#25 0x0000627f0a5ef843 clang::Parser::ParseExternalDeclaration(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec*) (/opt/clang-16/bin/clang+++0x4dc4843)
+#26 0x0000627f0a6223bf clang::Parser::ParseInnerNamespace(llvm::SmallVector<clang::Parser::InnerNamespaceInfo, 4u> const&, unsigned int, clang::SourceLocation&, clang::ParsedAttributes&, clang::BalancedDelimiterTracker&) (/opt/clang-16/bin/clang+++0x4df73bf)
+#27 0x0000627f0a621d57 clang::Parser::ParseNamespace(clang::DeclaratorContext, clang::SourceLocation&, clang::SourceLocation) (/opt/clang-16/bin/clang+++0x4df6d57)
+#28 0x0000627f0a60812f clang::Parser::ParseDeclaration(clang::DeclaratorContext, clang::SourceLocation&, clang::ParsedAttributes&, clang::ParsedAttributes&, clang::SourceLocation*) (/opt/clang-16/bin/clang+++0x4ddd12f)
+#29 0x0000627f0a5ef843 clang::Parser::ParseExternalDeclaration(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec*) (/opt/clang-16/bin/clang+++0x4dc4843)
+#30 0x0000627f0a5ee27e clang::Parser::ParseTopLevelDecl(clang::OpaquePtr<clang::DeclGroupRef>&, clang::Sema::ModuleImportState&) (/opt/clang-16/bin/clang+++0x4dc327e)
+#31 0x0000627f0a5ea2ce clang::ParseAST(clang::Sema&, bool, bool) (/opt/clang-16/bin/clang+++0x4dbf2ce)
+#32 0x0000627f0924d7c7 clang::FrontendAction::Execute() (/opt/clang-16/bin/clang+++0x3a227c7)
+#33 0x0000627f091c1664 clang::CompilerInstance::ExecuteAction(clang::FrontendAction&) (/opt/clang-16/bin/clang+++0x3996664)
+#34 0x0000627f09302d8f clang::ExecuteCompilerInvocation(clang::CompilerInstance*) (/opt/clang-16/bin/clang+++0x3ad7d8f)
+#35 0x0000627f06b1cc05 cc1_main(llvm::ArrayRef<char const*>, char const*, void*) (/opt/clang-16/bin/clang+++0x12f1c05)
+#36 0x0000627f06b19c96 ExecuteCC1Tool(llvm::SmallVectorImpl<char const*>&) driver.cpp:0:0
+#37 0x0000627f090461b2 void llvm::function_ref<void ()>::callback_fn<clang::driver::CC1Command::Execute(llvm::ArrayRef<std::optional<llvm::StringRef>>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>*, bool*) const::$_0>(long) Job.cpp:0:0
+#38 0x0000627f088a001c llvm::CrashRecoveryContext::RunSafely(llvm::function_ref<void ()>) (/opt/clang-16/bin/clang+++0x307501c)
+#39 0x0000627f09045aeb clang::driver::CC1Command::Execute(llvm::ArrayRef<std::optional<llvm::StringRef>>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>*, bool*) const (/opt/clang-16/bin/clang+++0x381aaeb)
+#40 0x0000627f0900b26d clang::driver::Compilation::ExecuteCommand(clang::driver::Command const&, clang::driver::Command const*&, bool) const (/opt/clang-16/bin/clang+++0x37e026d)
+#41 0x0000627f0900b49e clang::driver::Compilation::ExecuteJobs(clang::driver::JobList const&, llvm::SmallVectorImpl<std::pair<int, clang::driver::Command const*>>&, bool) const (/opt/clang-16/bin/clang+++0x37e049e)
+#42 0x0000627f09027b40 clang::driver::Driver::ExecuteCompilation(clang::driver::Compilation&, llvm::SmallVectorImpl<std::pair<int, clang::driver::Command const*>>&) (/opt/clang-16/bin/clang+++0x37fcb40)
+#43 0x0000627f06b1910d clang_main(int, char**) (/opt/clang-16/bin/clang+++0x12ee10d)
+#44 0x000078a3d6e9724a (/lib/x86_64-linux-gnu/libc.so.6+0x2724a)
+#45 0x000078a3d6e97305 __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x27305)
+#46 0x0000627f06b15f55 _start (/opt/clang-16/bin/clang+++0x12eaf55)
+clang-16: error: clang frontend command failed with exit code 139 (use -v to see invocation)
+clang version 16.0.4 (https://github.com/llvm/llvm-project ae42196bc493ffe877a7e3dff8be32035dea4d07)
+Target: i386-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /opt/clang-16/bin
+clang-16: note: diagnostic msg: 
+********************
+
+PLEASE ATTACH THE FOLLOWING FILES TO THE BUG REPORT:
+Preprocessed source(s) and associated run script(s) are located at:
+clang-16: note: diagnostic msg: /tmp/jet_top-402f46.cpp
+clang-16: note: diagnostic msg: /tmp/jet_top-402f46.sh
+clang-16: note: diagnostic msg: 
+
+********************
+Error in compilation
+PLEASE submit a bug report to https://github.com/llvm/llvm-project/issues/ and include the crash backtrace, preprocessed source, and associated run script.
+Stack dump:
+0.	Program arguments: /opt/clang-16/bin/clang++ -fplugin=/opt/panda/gcc_plugins/clang16_plugin_ASTAnalyzer.so -c -D__NO_INLINE__ -m32 -flto -Xclang -add-plugin -Xclang clang16_plugin_ASTAnalyzer -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang -action -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang analyze -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang -outputdir -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang panda-temp -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang -cppflag -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang -topfname -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang jet_top -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang -action -Xclang -plugin-arg-clang16_plugin_ASTAnalyzer -Xclang optimize -O2 -fno-builtin-bcmp -fno-builtin-memcpy -fno-builtin-memmove -fno-builtin-memset -fno-exceptions -ffp-contract=off -fno-slp-vectorize -fno-stack-protector -fno-threadsafe-statics -fno-use-cxa-atexit -fno-vectorize -fwrapv --std=c++14 -D__BAMBU__ -Wuninitialized -I /workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src -I /workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware -I /workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware/ap_types -isystem /opt/panda/share/panda/ac_types/include -isystem /opt/panda/share/panda/ac_math/include -o panda-temp/jet_top.cpp.f06168.o /workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/jet_top.cpp
+1.	/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware/nnet_utils/nnet_types.h:28:25: at annotation token
+2.	/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware/nnet_utils/nnet_types.h:8:1: parsing namespace 'nnet'
+3.	/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware/nnet_utils/nnet_types.h:11:35: parsing struct/union/class body 'nnet::array'
+4.	/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware/nnet_utils/nnet_types.h:21:42: parsing function body 'nnet::array::operator='
+5.	/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware/nnet_utils/nnet_types.h:21:42: in compound statement ('{}')
+6.	/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/bambu_src/firmware/nnet_utils/nnet_types.h:27:42: in compound statement ('{}')
+ #0 0x0000627f0891d4f8 llvm::sys::PrintStackTrace(llvm::raw_ostream&, int) (/opt/clang-16/bin/clang+++0x30f24f8)
+ #1 0x0000627f0891b46e llvm::sys::RunSignalHandlers() (/opt/clang-16/bin/clang+++0x30f046e)
+ #2 0x0000627f088a0239 CrashRecoverySignalHandler(int) CrashRecoveryContext.cpp:0:0
+ #3 0x000078a3d6eac050 (/lib/x86_64-linux-gnu/libc.so.6+0x3c050)
+ #4 0x0000627f0a6838f6 clang::Parser::HandlePragmaLoopHint(clang::LoopHint&) (/opt/clang-16/bin/clang+++0x4e588f6)
+ #5 0x0000627f0a69971b clang::Parser::ParsePragmaLoopHint(llvm::SmallVector<clang::Stmt*, 32u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*, clang::ParsedAttributes&) (/opt/clang-16/bin/clang+++0x4e6e71b)
+ #6 0x0000627f0a69414d clang::Parser::ParseStatementOrDeclarationAfterAttributes(llvm::SmallVector<clang::Stmt*, 32u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*, clang::ParsedAttributes&, clang::ParsedAttributes&) (/opt/clang-16/bin/clang+++0x4e6914d)
+ #7 0x0000627f0a6928b4 clang::Parser::ParseStatementOrDeclaration(llvm::SmallVector<clang::Stmt*, 32u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*) (/opt/clang-16/bin/clang+++0x4e678b4)
+ #8 0x0000627f0a69ad51 clang::Parser::ParseCompoundStatementBody(bool) (/opt/clang-16/bin/clang+++0x4e6fd51)
+ #9 0x0000627f0a693340 clang::Parser::ParseStatementOrDeclarationAfterAttributes(llvm::SmallVector<clang::Stmt*, 32u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*, clang::ParsedAttributes&, clang::ParsedAttributes&) (/opt/clang-16/bin/clang+++0x4e68340)
+#10 0x0000627f0a6928b4 clang::Parser::ParseStatementOrDeclaration(llvm::SmallVector<clang::Stmt*, 32u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*) (/opt/clang-16/bin/clang+++0x4e678b4)
+#11 0x0000627f0a698290 clang::Parser::ParseForStatement(clang::SourceLocation*) (/opt/clang-16/bin/clang+++0x4e6d290)
+#12 0x0000627f0a693471 clang::Parser::ParseStatementOrDeclarationAfterAttributes(llvm::SmallVector<clang::Stmt*, 32u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*, clang::ParsedAttributes&, clang::ParsedAttributes&) (/opt/clang-16/bin/clang+++0x4e68471)
+#13 0x0000627f0a6928b4 clang::Parser::ParseStatementOrDeclaration(llvm::SmallVector<clang::Stmt*, 32u>&, clang::Parser::ParsedStmtContext, clang::SourceLocation*) (/opt/clang-16/bin/clang+++0x4e678b4)
+#14 0x0000627f0a69ad51 clang::Parser::ParseCompoundStatementBody(bool) (/opt/clang-16/bin/clang+++0x4e6fd51)
+#15 0x0000627f0a69bcb4 clang::Parser::ParseFunctionStatementBody(clang::Decl*, clang::Parser::ParseScope&) (/opt/clang-16/bin/clang+++0x4e70cb4)
+#16 0x0000627f0a5fb691 clang::Parser::ParseLexedMethodDef(clang::Parser::LexedMethod&) (/opt/clang-16/bin/clang+++0x4dd0691)
+#17 0x0000627f0a5fa3da clang::Parser::ParseLexedMethodDefs(clang::Parser::ParsingClass&) (/opt/clang-16/bin/clang+++0x4dcf3da)
+#18 0x0000627f0a62bb2f clang::Parser::ParseCXXMemberSpecification(clang::SourceLocation, clang::SourceLocation, clang::ParsedAttributes&, unsigned int, clang::Decl*) (/opt/clang-16/bin/clang+++0x4e00b2f)
+#19 0x0000627f0a629b34 clang::Parser::ParseClassSpecifier(clang::tok::TokenKind, clang::SourceLocation, clang::DeclSpec&, clang::Parser::ParsedTemplateInfo const&, clang::AccessSpecifier, bool, clang::Parser::DeclSpecContext, clang::ParsedAttributes&) (/opt/clang-16/bin/clang+++0x4dfeb34)
+#20 0x0000627f0a60d0a1 clang::Parser::ParseDeclarationSpecifiers(clang::DeclSpec&, clang::Parser::ParsedTemplateInfo const&, clang::AccessSpecifier, clang::Parser::DeclSpecContext, clang::Parser::LateParsedAttrList*, clang::ImplicitTypenameContext) (/opt/clang-16/bin/clang+++0x4de20a1)
+#21 0x0000627f0a6a2ff4 clang::Parser::ParseSingleDeclarationAfterTemplate(clang::DeclaratorContext, clang::Parser::ParsedTemplateInfo const&, clang::ParsingDeclRAIIObject&, clang::SourceLocation&, clang::ParsedAttributes&, clang::AccessSpecifier) (/opt/clang-16/bin/clang+++0x4e77ff4)
+#22 0x0000627f0a6a2350 clang::Parser::ParseTemplateDeclarationOrSpecialization(clang::DeclaratorContext, clang::SourceLocation&, clang::ParsedAttributes&, clang::AccessSpecifier) (/opt/clang-16/bin/clang+++0x4e77350)
+#23 0x0000627f0a6a1d1e clang::Parser::ParseDeclarationStartingWithTemplate(clang::DeclaratorContext, clang::SourceLocation&, clang::ParsedAttributes&, clang::AccessSpecifier) (/opt/clang-16/bin/clang+++0x4e76d1e)
+#24 0x0000627f0a608086 clang::Parser::ParseDeclaration(clang::DeclaratorContext, clang::SourceLocation&, clang::ParsedAttributes&, clang::ParsedAttributes&, clang::SourceLocation*) (/opt/clang-16/bin/clang+++0x4ddd086)
+#25 0x0000627f0a5ef843 clang::Parser::ParseExternalDeclaration(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec*) (/opt/clang-16/bin/clang+++0x4dc4843)
+#26 0x0000627f0a6223bf clang::Parser::ParseInnerNamespace(llvm::SmallVector<clang::Parser::InnerNamespaceInfo, 4u> const&, unsigned int, clang::SourceLocation&, clang::ParsedAttributes&, clang::BalancedDelimiterTracker&) (/opt/clang-16/bin/clang+++0x4df73bf)
+#27 0x0000627f0a621d57 clang::Parser::ParseNamespace(clang::DeclaratorContext, clang::SourceLocation&, clang::SourceLocation) (/opt/clang-16/bin/clang+++0x4df6d57)
+#28 0x0000627f0a60812f clang::Parser::ParseDeclaration(clang::DeclaratorContext, clang::SourceLocation&, clang::ParsedAttributes&, clang::ParsedAttributes&, clang::SourceLocation*) (/opt/clang-16/bin/clang+++0x4ddd12f)
+#29 0x0000627f0a5ef843 clang::Parser::ParseExternalDeclaration(clang::ParsedAttributes&, clang::ParsedAttributes&, clang::ParsingDeclSpec*) (/opt/clang-16/bin/clang+++0x4dc4843)
+#30 0x0000627f0a5ee27e clang::Parser::ParseTopLevelDecl(clang::OpaquePtr<clang::DeclGroupRef>&, clang::Sema::ModuleImportState&) (/opt/clang-16/bin/clang+++0x4dc327e)
+#31 0x0000627f0a5ea2ce clang::ParseAST(clang::Sema&, bool, bool) (/opt/clang-16/bin/clang+++0x4dbf2ce)
+#32 0x0000627f0924d7c7 clang::FrontendAction::Execute() (/opt/clang-16/bin/clang+++0x3a227c7)
+#33 0x0000627f091c1664 clang::CompilerInstance::ExecuteAction(clang::FrontendAction&) (/opt/clang-16/bin/clang+++0x3996664)
+#34 0x0000627f09302d8f clang::ExecuteCompilerInvocation(clang::CompilerInstance*) (/opt/clang-16/bin/clang+++0x3ad7d8f)
+#35 0x0000627f06b1cc05 cc1_main(llvm::ArrayRef<char const*>, char const*, void*) (/opt/clang-16/bin/clang+++0x12f1c05)
+#36 0x0000627f06b19c96 ExecuteCC1Tool(llvm::SmallVectorImpl<char const*>&) driver.cpp:0:0
+#37 0x0000627f090461b2 void llvm::function_ref<void ()>::callback_fn<clang::driver::CC1Command::Execute(llvm::ArrayRef<std::optional<llvm::StringRef>>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>*, bool*) const::$_0>(long) Job.cpp:0:0
+#38 0x0000627f088a001c llvm::CrashRecoveryContext::RunSafely(llvm::function_ref<void ()>) (/opt/clang-16/bin/clang+++0x307501c)
+#39 0x0000627f09045aeb clang::driver::CC1Command::Execute(llvm::ArrayRef<std::optional<llvm::StringRef>>, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char>>*, bool*) const (/opt/clang-16/bin/clang+++0x381aaeb)
+#40 0x0000627f0900b26d clang::driver::Compilation::ExecuteCommand(clang::driver::Command const&, clang::driver::Command const*&, bool) const (/opt/clang-16/bin/clang+++0x37e026d)
+#41 0x0000627f0900b49e clang::driver::Compilation::ExecuteJobs(clang::driver::JobList const&, llvm::SmallVectorImpl<std::pair<int, clang::driver::Command const*>>&, bool) const (/opt/clang-16/bin/clang+++0x37e049e)
+#42 0x0000627f09027b40 clang::driver::Driver::ExecuteCompilation(clang::driver::Compilation&, llvm::SmallVectorImpl<std::pair<int, clang::driver::Command const*>>&) (/opt/clang-16/bin/clang+++0x37fcb40)
+#43 0x0000627f06b1910d clang_main(int, char**) (/opt/clang-16/bin/clang+++0x12ee10d)
+#44 0x000078a3d6e9724a (/lib/x86_64-linux-gnu/libc.so.6+0x2724a)
+#45 0x000078a3d6e97305 __libc_start_main (/lib/x86_64-linux-gnu/libc.so.6+0x27305)
+#46 0x0000627f06b15f55 _start (/opt/clang-16/bin/clang+++0x12eaf55)
+clang-16: error: clang frontend command failed with exit code 139 (use -v to see invocation)
+clang version 16.0.4 (https://github.com/llvm/llvm-project ae42196bc493ffe877a7e3dff8be32035dea4d07)
+Target: i386-unknown-linux-gnu
+Thread model: posix
+InstalledDir: /opt/clang-16/bin
+clang-16: note: diagnostic msg: 
+********************
+
+PLEASE ATTACH THE FOLLOWING FILES TO THE BUG REPORT:
+Preprocessed source(s) and associated run script(s) are located at:
+clang-16: note: diagnostic msg: /tmp/jet_top-402f46.cpp
+clang-16: note: diagnostic msg: /tmp/jet_top-402f46.sh
+clang-16: note: diagnostic msg: 
+
+********************
+error -> Front-end compiler returns an error during compilation 21
+

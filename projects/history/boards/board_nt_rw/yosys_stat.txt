@@ -1,0 +1,44 @@
+Printing statistics.
+
+=== top_uart ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    21693 wires
+   404421 wire bits
+    16198 public wires
+   392486 public wire bits
+        4 ports
+        4 port bits
+    26512 cells
+     3915   $scopeinfo
+     2074   CC_ADDF
+        6   CC_BRAM_20K
+        7   CC_BRAM_40K
+        1   CC_BUFG
+    10038   CC_DFF
+        2   CC_IBUF
+     3503   CC_L2T4
+      652   CC_L2T5
+      523   CC_LUT1
+      935   CC_LUT2
+        5   CC_MULT
+     2156   CC_MX2
+     2693   CC_MX4
+        2   CC_OBUF
+
+4.55. Executing CHECK pass (checking for obvious problems).
+Checking module top_uart...
+Found and reported 0 problems.
+
+4.56. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_uart..
+Removed 3915 unused cells and 15075 unused wires.
+<suppressed ~18990 debug messages>
+
+5. Executing JSON backend.
+
+Warnings: 13 unique messages, 13 total
+End of script. Logfile hash: b934326e19, time: 86.64s, user: 81.62s, system: 1.20s, MEM: 580.05 MB peak
+Yosys 0.68+206 (git sha1 72dc97739-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 54% 17x proc_mux (45 sec), 15% 43x opt_clean (12 sec), ...

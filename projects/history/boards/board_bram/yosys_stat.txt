@@ -1,0 +1,175 @@
+nel_i0.Datapath_i.array_504130_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.BRAM_MEMORY_instance_small.memory write port 1.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_504130_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.BRAM_MEMORY_instance_small.memory write port 2.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_504130_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.BRAM_MEMORY_instance_small.memory write port 3.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500950_0.ARRAY_1D_STD_BRAM_NN_instance.STD_NRNW_BRAM_GEN_instance.genblk1.genblk1.STD_DP_BRAM_instance.memory write port 0.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500270_0.ARRAY_1D_STD_BRAM_NN_instance.STD_NRNW_BRAM_GEN_instance.genblk1.genblk1.STD_DP_BRAM_instance.memory write port 0.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500270_0.ARRAY_1D_STD_BRAM_NN_instance.STD_NRNW_BRAM_GEN_instance.genblk1.genblk1.STD_DP_BRAM_instance.memory write port 1.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory write port 0.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory write port 1.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory write port 2.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory write port 3.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory write port 4.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory write port 5.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory write port 6.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory write port 7.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory write port 0.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory write port 1.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory write port 2.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory write port 3.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory write port 4.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory write port 5.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory write port 6.
+  Analyzing top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory write port 7.
+
+6.26.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+6.26.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+Checking read port `\core.mem'[0] in module `\top_uart': merging output FF to cell.
+    Write port 0: don't care on collision.
+Checking read port `\core.fk._forward_kernel_i0.Datapath_i.array_504130_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.BRAM_MEMORY_instance_small.memory'[0] in module `\top_uart': merging output FF to cell.
+    Write port 0: non-transparent.
+    Write port 1: non-transparent.
+    Write port 2: non-transparent.
+    Write port 3: non-transparent.
+Checking read port `\core.fk._forward_kernel_i0.Datapath_i.array_504130_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.BRAM_MEMORY_instance_small.memory'[0] in module `\top_uart': merging output FF to cell.
+    Write port 0: non-transparent.
+    Write port 1: non-transparent.
+    Write port 2: non-transparent.
+    Write port 3: non-transparent.
+Checking read port `\core.fk._forward_kernel_i0.Datapath_i.array_501104_0.ARRAY_1D_STD_BRAM_NN_instance.STD_NRNW_BRAM_GEN_instance.genblk1.STD_NR_BRAM_FB_instance.L1[1].genblk1.STD_SP_BRAM_instance.memory'[0] in module `\top_uart': merging output FF to cell.
+Checking read port `\core.fk._forward_kernel_i0.Datapath_i.array_501104_0.ARRAY_1D_STD_BRAM_NN_instance.STD_NRNW_BRAM_GEN_instance.genblk1.STD_NR_BRAM_FB_instance.L1[0].genblk1.STD_SP_BRAM_instance.memory'[0] in module `\top_uart': merging output FF to cell.
+Checking read port `\core.fk._forward_kernel_i0.Datapath_i.array_500950_0.ARRAY_1D_STD_BRAM_NN_instance.STD_NRNW_BRAM_GEN_instance.genblk1.genblk1.STD_DP_BRAM_instance.memory'[0] in module `\top_uart': merging output FF to cell.
+    Write port 0: non-transparent.
+Checking read port `\core.fk._forward_kernel_i0.Datapath_i.array_500950_0.ARRAY_1D_STD_BRAM_NN_instance.STD_NRNW_BRAM_GEN_instance.genblk1.genblk1.STD_DP_BRAM_instance.memory'[1] in module `\top_uart': merging output FF to cell.
+    Write port 0: non-transparent.
+Checking read port `\core.fk._forward_kernel_i0.Datapath_i.array_500270_0.ARRAY_1D_STD_BRAM_NN_instance.STD_NRNW_BRAM_GEN_instance.genblk1.genblk1.STD_DP_BRAM_instance.memory'[0] in module `\top_uart': merging output FF to cell.
+    Write port 0: non-transparent.
+    Write port 1: non-transparent.
+Checking read port `\core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory'[0] in module `\top_uart': merging output FF to cell.
+    Write port 0: non-transparent.
+    Write port 1: non-transparent.
+    Write port 2: non-transparent.
+    Write port 3: non-transparent.
+    Write port 4: non-transparent.
+    Write port 5: non-transparent.
+    Write port 6: non-transparent.
+    Write port 7: non-transparent.
+Checking read port `\core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory'[1] in module `\top_uart': merging output FF to cell.
+    Write port 0: non-transparent.
+    Write port 1: non-transparent.
+    Write port 2: non-transparent.
+    Write port 3: non-transparent.
+    Write port 4: non-transparent.
+    Write port 5: non-transparent.
+    Write port 6: non-transparent.
+    Write port 7: non-transparent.
+Checking read port `\core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory'[0] in module `\top_uart': merging output FF to cell.
+    Write port 0: non-transparent.
+    Write port 1: non-transparent.
+    Write port 2: non-transparent.
+    Write port 3: non-transparent.
+    Write port 4: non-transparent.
+    Write port 5: non-transparent.
+    Write port 6: non-transparent.
+    Write port 7: non-transparent.
+Checking read port `\core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory'[1] in module `\top_uart': merging output FF to cell.
+    Write port 0: non-transparent.
+    Write port 1: non-transparent.
+    Write port 2: non-transparent.
+    Write port 3: non-transparent.
+    Write port 4: non-transparent.
+    Write port 5: non-transparent.
+    Write port 6: non-transparent.
+    Write port 7: non-transparent.
+Checking read port `\core.fk._forward_kernel_i0.Datapath_i.__internal_expf_626_i0.Datapath_i.array_464725_0.memory'[0] in module `\top_uart': no output FF found.
+Checking read port `\core.fk._forward_kernel_i0.Datapath_i.__internal_expf_626_i0.Datapath_i.array_464659_0.memory'[0] in module `\top_uart': merging output FF to cell.
+Checking read port `\core.fk._forward_kernel_i0.Datapath_i.__internal_expf_626_i0.Datapath_i.array_464496_0.memory'[0] in module `\top_uart': no output FF found.
+Checking read port address `\core.fk._forward_kernel_i0.Datapath_i.__internal_expf_626_i0.Datapath_i.array_464725_0.memory'[0] in module `\top_uart': no address FF found.
+Checking read port address `\core.fk._forward_kernel_i0.Datapath_i.__internal_expf_626_i0.Datapath_i.array_464496_0.memory'[0] in module `\top_uart': no address FF found.
+
+6.26.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_uart..
+Removed 10 unused cells and 362 unused wires.
+<suppressed ~11 debug messages>
+
+6.26.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+Consolidating write ports of memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_504130_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.BRAM_MEMORY_instance_small.memory by address:
+Consolidating write ports of memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_504130_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.BRAM_MEMORY_instance_small.memory by address:
+Consolidating read ports of memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500950_0.ARRAY_1D_STD_BRAM_NN_instance.STD_NRNW_BRAM_GEN_instance.genblk1.genblk1.STD_DP_BRAM_instance.memory by address:
+Consolidating write ports of memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500270_0.ARRAY_1D_STD_BRAM_NN_instance.STD_NRNW_BRAM_GEN_instance.genblk1.genblk1.STD_DP_BRAM_instance.memory by address:
+Consolidating read ports of memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory by address:
+Consolidating write ports of memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory by address:
+  Merging ports 0, 1 (address \core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory_addr_b).
+  Merging ports 0, 2 (address \core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory_addr_b).
+  Merging ports 0, 3 (address \core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory_addr_b).
+  Merging ports 4, 5 (address \core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory_addr_a).
+  Merging ports 4, 6 (address \core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory_addr_a).
+  Merging ports 4, 7 (address \core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory_addr_a).
+Consolidating write ports of memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory by address:
+Consolidating read ports of memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory by address:
+Consolidating write ports of memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory by address:
+  Merging ports 0, 1 (address \core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory_addr_b).
+  Merging ports 0, 2 (address \core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory_addr_b).
+  Merging ports 0, 3 (address \core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory_addr_b).
+  Merging ports 4, 5 (address \core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory_addr_a).
+  Merging ports 4, 6 (address \core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory_addr_a).
+  Merging ports 4, 7 (address \core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory_addr_a).
+Consolidating write ports of memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory by address:
+Consolidating write ports of memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_504130_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.BRAM_MEMORY_instance_small.memory using sat-based resource sharing:
+  Checking group clocked with posedge \clk, width 32: ports 0, 1, 2, 3.
+  Common input cone for all EN signals: 20 cells.
+  Size of unconstrained SAT problem: 173 variables, 438 clauses
+  According to SAT solver sharing of port 0 with port 1 is not possible.
+  According to SAT solver sharing of port 0 with port 2 is not possible.
+  According to SAT solver sharing of port 0 with port 3 is not possible.
+  According to SAT solver sharing of port 1 with port 2 is not possible.
+  According to SAT solver sharing of port 1 with port 3 is not possible.
+  According to SAT solver sharing of port 2 with port 3 is not possible.
+Consolidating write ports of memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_504130_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.BRAM_MEMORY_instance_small.memory using sat-based resource sharing:
+  Checking group clocked with posedge \clk, width 32: ports 0, 1, 2, 3.
+  Common input cone for all EN signals: 20 cells.
+  Size of unconstrained SAT problem: 173 variables, 438 clauses
+  According to SAT solver sharing of port 0 with port 1 is not possible.
+  According to SAT solver sharing of port 0 with port 2 is not possible.
+  According to SAT solver sharing of port 0 with port 3 is not possible.
+  According to SAT solver sharing of port 1 with port 2 is not possible.
+  According to SAT solver sharing of port 1 with port 3 is not possible.
+  According to SAT solver sharing of port 2 with port 3 is not possible.
+Consolidating write ports of memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500270_0.ARRAY_1D_STD_BRAM_NN_instance.STD_NRNW_BRAM_GEN_instance.genblk1.genblk1.STD_DP_BRAM_instance.memory using sat-based resource sharing:
+  Checking group clocked with posedge \clk, width 32: ports 0, 1.
+  Common input cone for all EN signals: 15 cells.
+  Size of unconstrained SAT problem: 120 variables, 375 clauses
+  According to SAT solver sharing of port 0 with port 1 is not possible.
+Consolidating write ports of memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory using sat-based resource sharing:
+  Checking group clocked with posedge \clk, width 32: ports 0, 1.
+  Common input cone for all EN signals: 97 cells.
+  Size of unconstrained SAT problem: 3127 variables, 7730 clauses
+  Merging port 1 into port 0.
+Consolidating write ports of memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500112_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory using sat-based resource sharing:
+  Checking group clocked with posedge \clk, width 32: ports 0, 1.
+  Common input cone for all EN signals: 97 cells.
+  Size of unconstrained SAT problem: 3127 variables, 7730 clauses
+  Merging port 1 into port 0.
+
+6.26.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+6.26.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_uart..
+Removed 16 unused cells and 16 unused wires.
+<suppressed ~17 debug messages>
+
+6.26.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+6.27. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_uart..
+
+6.28. Executing MEMORY_LIBMAP pass (mapping memories to cells).
+using FF mapping for memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_504130_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.BRAM_MEMORY_instance_small.memory
+using FF mapping for memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_504130_0.ARRAY_1D_STD_BRAM_NN_instance.BRAM_MEMORY_NN_instance_a.genblk1.BRAM_MEMORY_instance_small.memory
+mapping memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_501104_0.ARRAY_1D_STD_BRAM_NN_instance.STD_NRNW_BRAM_GEN_instance.genblk1.STD_NR_BRAM_FB_instance.L1[1].genblk1.STD_SP_BRAM_instance.memory via $__CC_BRAM_TDP_
+found attribute 'ram_style = block' on memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500950_0.ARRAY_1D_STD_BRAM_NN_instance.STD_NRNW_BRAM_GEN_instance.genblk1.genblk1.STD_DP_BRAM_instance.memory, forced mapping to block RAM
+mapping memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500950_0.ARRAY_1D_STD_BRAM_NN_instance.STD_NRNW_BRAM_GEN_instance.genblk1.genblk1.STD_DP_BRAM_instance.memory via $__CC_BRAM_SDP_
+found attribute 'ram_style = block' on memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500270_0.ARRAY_1D_STD_BRAM_NN_instance.STD_NRNW_BRAM_GEN_instance.genblk1.genblk1.STD_DP_BRAM_instance.memory, forced mapping to block RAM
+<suppressed ~921 debug messages>
+ERROR: no valid mapping found for memory top_uart.core.fk._forward_kernel_i0.Datapath_i.array_500270_0.ARRAY_1D_STD_BRAM_NN_instance.STD_NRNW_BRAM_GEN_instance.genblk1.genblk1.STD_DP_BRAM_instance.memory

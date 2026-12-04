@@ -1,0 +1,506 @@
+ ==  Bambu executed with: bambu -v2 --compiler=I386_CLANG16 --target-file=/workspaces/soda-benchmarks/tutorials/pytorch/hw/gatemate_CCGM1A1.xml --clock-period=10 --experimental-setup=BAMBU-BALANCED-MP --channels-number=2 --memory-allocation-policy=ALL_BRAM --top-fname=forward /workspaces/soda-benchmarks/tutorials/pytorch/narrow_probe3/M16/05.ll 
+
+
+********************************************************************************
+                    ____                  _
+                   | __ )  __ _ _ __ ___ | |_   _   _
+                   |  _ \ / _` | '_ ` _ \| '_ \| | | |
+                   | |_) | (_| | | | | | | |_) | |_| |
+                   |____/ \__,_|_| |_| |_|_.__/ \__,_|
+
+********************************************************************************
+                         High-Level Synthesis Tool
+
+                         Politecnico di Milano - DEIB
+                          System Architectures Group
+********************************************************************************
+                Copyright (C) 2004-2024 Politecnico di Milano
+   Version: PandA 2024.10 - Revision c2ba6936ca2ed63137095fea0b630a1c66e20e63
+
+Parameters parsed in 0.00 seconds
+
+Library Name     : STD_FU
+  Total cells    : 3
+  - combinational: 0
+  - others: 3
+
+Library Name     : STD_FU
+  Total cells    : 10
+  - combinational: 0
+  - others: 10
+
+Library Name     : STD_FU
+  Total cells    : 33
+  - combinational: 0
+  - others: 33
+
+Library Name     : STD_FU
+  Total cells    : 8
+  - combinational: 0
+  - others: 8
+
+Library Name     : STD_FU
+  Total cells    : 56
+  - combinational: 0
+  - others: 56
+
+Library Name     : STD_FU
+  Total cells    : 1
+  - combinational: 0
+  - others: 1
+
+Library Name     : CS_COMPONENT
+  Total cells    : 16
+  - combinational: 0
+  - others: 16
+
+Library Name     : STD_FU
+  Total cells    : 2
+  - combinational: 0
+  - others: 2
+
+Library Name     : STD_FU
+  Total cells    : 0
+  - combinational: 0
+  - others: 0
+
+Library Name     : STD_FU
+  Total cells    : 3
+  - combinational: 0
+  - others: 3
+
+Library Name     : STD_FU
+  Total cells    : 21
+  - combinational: 0
+  - others: 21
+
+Library Name     : STD
+  Total cells    : 20
+  - combinational: 0
+  - others: 20
+
+Library Name     : STD_COMMON
+  Total cells    : 66
+  - combinational: 0
+  - others: 66
+
+Library Name     : STD_FU
+  Total cells    : 10
+  - combinational: 0
+  - others: 10
+
+Library Name     : STD_PC
+  Total cells    : 16
+  - combinational: 0
+  - others: 16
+
+Library Name     : STD_SOFT_FLOAT
+  Total cells    : 2
+  - combinational: 0
+  - others: 2
+
+Library Name     : STD
+  Total cells    : 98
+  - combinational: 0
+  - others: 98
+
+Library Name     : STD_FU
+  Total cells    : 2
+  - combinational: 0
+  - others: 2
+
+Library Name     : STD_FU
+  Total cells    : 9
+  - combinational: 0
+  - others: 9
+
+Library Name     : WBWrapper
+  Total cells    : 12
+  - combinational: 0
+  - others: 12
+
+Library Name     : STD_FU
+  Total cells    : 23
+  - combinational: 0
+  - others: 23
+
+Library Name     : STD_DATAFLOW
+  Total cells    : 1
+  - combinational: 0
+  - others: 1
+
+Available devices:
+ - 5CSEMA5F31C6
+ - 5SGXEA7N2F45C1
+ - EP2C70F896C6
+ - EP2C70F896C6-R
+ - EP4SGX530KH40C2
+ - LFE335EA8FN484C
+ - LFE5U85F8BG756C
+ - LFE5UM85F8BG756C
+ - asap7-BC
+ - asap7-TC
+ - asap7-WC
+ - nangate45
+ - nx1h140tsp
+ - nx1h35S
+ - nx2h540tsc
+ - xc4vlx100-10ff1513
+ - xc5vlx110t-1ff1136
+ - xc5vlx330t-2ff1738
+ - xc5vlx50-3ff1153
+ - xc6vlx240t-1ff1156
+ - xc7a100t-1csg324-VVD
+ - xc7vx330t-1ffg1157
+ - xc7vx485t-2ffg1761-VVD
+ - xc7vx690t-3ffg1930-VVD
+ - xc7z020-1clg484
+ - xc7z020-1clg484-VVD
+ - xc7z020-1clg484-YOSYS-VVD
+ - xc7z045-2ffg900-VVD
+ - xcku060-3ffva1156-VVD
+ - xcu280-2Lfsvh2892-VVD
+ - xcu55c-2Lfsvh2892-VVD
+Imported user data from file /workspaces/soda-benchmarks/tutorials/pytorch/hw/gatemate_CCGM1A1.xml
+Library Name     : STD
+  Total cells    : 6
+  - combinational: 0
+  - others: 6
+
+Library Name     : STD_FU
+  Total cells    : 3895
+  - combinational: 0
+  - others: 3895
+
+warning: overriding the module target triple with i386-unknown-linux-gnu [-Woverride-module]
+1 warning generated.
+Warning: Missing XML module architecture file.
+  Analyzing function forward
+    Parameter @428533 P0
+    Interface specification:
+      Parameter : P0
+      Protocol  : default
+      Direction : IN
+      Bundle    : P0
+      Bitwidth  : 32
+      Alignment : 4
+  Analyzed function forward
+  Bit Value Opt: plus_expr optimized, nbits = 5
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+Constraining function malloc with 1 resources
+Constraining function free with 1 resources
+
+  Functions to be synthesized:
+    __internal_malloc
+    __internal_free
+    forward
+
+
+  Memory allocation information:
+  Sparse memory alignment set to 524288 bytes
+    Internal variable: freep - 394369 - freep in function forward
+      Id: 394369
+      Base Address: 524288
+      Size: 4
+      Is a private memory
+      Has proxied accesses
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 2
+      Maximum number of references per function: 4
+      Maximum number of loads per function: 2
+    Internal variable: base - 394372 - base in function forward
+      Id: 394372
+      Base Address: 524288
+      Size: 8
+      Has proxied accesses
+      Used &(object)
+      Number of functions in which is used: 1
+      Maximum number of references per function: 2
+    Internal variable: SAMM_pool - 394377 - SAMM_pool in function forward
+      Id: 394377
+      Base Address: 1048576
+      Size: 393216
+      Has proxied accesses
+      Used &(object)
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+    Internal variable: SAMM_pool_free_pos - 395271 - SAMM_pool_free_pos in function forward
+      Id: 395271
+      Base Address: 524288
+      Size: 4
+      Is a private memory
+      Has proxied accesses
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 2
+      Maximum number of loads per function: 1
+    Internal variable: __constant_64x8xi8 - 428696 - __constant_64x8xi8 in function forward
+      Id: 428696
+      Base Address: 524288
+      Size: 512
+      Is a private memory
+      Is a Read Only Memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 8
+      Maximum number of loads per function: 8
+Warning: This function uses unknown addresses: forward
+    BRAM bitsize: 16
+    Spec may not exploit DATA bus width
+    Spec accesses data having an address unknown at compile time
+    Internal data is not externally accessible
+    DATA bus bitsize: 32
+    ADDRESS bus bitsize: 32
+    SIZE bus bitsize: 6
+    Internally allocated memory (no private memories): 1048576
+    Internally allocated memory: 1049096
+  Time to perform memory allocation: 0.00 seconds
+
+
+  Module allocation information for function __internal_free:
+    Number of complex operations: 11
+    Number of complex operations: 11
+  Time to perform module allocation: 0.01 seconds
+
+
+  Scheduling Information of function __internal_free:
+    Number of control steps: 27
+    Minimum slack: 0.20820000000000505
+    Estimated max frequency (MHz): 102.12626891889137
+  Time to perform scheduling: 0.00 seconds
+
+  Number of function call sites = 4
+
+  State Transition Graph Information of function __internal_free:
+    Number of operations: 54
+    Number of basic blocks: 12
+    Number of states: 28
+    Parameters are registered
+    Done port is registered
+  Time to perform creation of STG: 0.01 seconds
+
+
+  Easy binding information for function __internal_free:
+    Bound operations:31/54
+  Time to perform easy binding: 0.00 seconds
+
+
+  Storage Value Information of function __internal_free:
+    Number of storage values inserted: 22
+  Time to compute storage value information: 0.00 seconds
+
+  Slack computed in 0.00 seconds
+  Weight computation completed in 0.00 seconds
+  False-loop computation completed in 0.00 seconds
+  Iteration 0 completed in 0.00 seconds
+
+  Register binding information for function __internal_free:
+    Register allocation algorithm obtains a sub-optimal result: 15 registers(LB:9)
+  Time to perform register binding: 0.00 seconds
+
+  Iteration 1 completed in 0.00 seconds
+
+  Register binding information for function __internal_free:
+    Register allocation algorithm obtains a sub-optimal result: 15 registers(LB:9)
+  Time to perform register binding: 0.00 seconds
+
+  Iteration 2 completed in 0.00 seconds
+  Clique covering computation completed in 0.00 seconds
+
+  Module binding information for function __internal_free:
+    Number of modules instantiated: 43
+    Number of performance conflicts: 1
+    Estimated resources area (no Muxes and address logic): 747
+    Estimated area of MUX21: 243
+    Total estimated area: 990
+    Estimated number of DSPs: 0
+  Time to perform module binding: 0.00 seconds
+
+
+  Register binding information for function __internal_free:
+    Register allocation algorithm obtains a sub-optimal result: 15 registers(LB:9)
+  Time to perform register binding: 0.00 seconds
+
+
+  Connection Binding Information for function __internal_free:
+    Number of allocated multiplexers (2-to-1 equivalent): 12
+  Time to perform interconnection binding: 0.00 seconds
+
+  Total number of flip-flops in function __internal_free: 387
+
+  Module allocation information for function __internal_malloc:
+    Number of complex operations: 9
+    Number of complex operations: 9
+  Time to perform module allocation: 0.01 seconds
+
+
+  Scheduling Information of function __internal_malloc:
+    Number of control steps: 30
+    Minimum slack: 0
+    Estimated max frequency (MHz): 100
+  Time to perform scheduling: 0.01 seconds
+
+  Number of function call sites = 4
+
+  State Transition Graph Information of function __internal_malloc:
+    Number of operations: 106
+    Number of basic blocks: 16
+    Number of states: 30
+    Parameters are registered
+    Done port is registered
+  Time to perform creation of STG: 0.00 seconds
+
+
+  Easy binding information for function __internal_malloc:
+    Bound operations:72/106
+  Time to perform easy binding: 0.00 seconds
+
+
+  Storage Value Information of function __internal_malloc:
+    Number of storage values inserted: 41
+  Time to compute storage value information: 0.00 seconds
+
+  Slack computed in 0.00 seconds
+  Weight computation completed in 0.00 seconds
+  False-loop computation completed in 0.00 seconds
+  Iteration 0 completed in 0.00 seconds
+
+  Register binding information for function __internal_malloc:
+    Register allocation algorithm obtains a sub-optimal result: 31 registers(LB:13)
+  Time to perform register binding: 0.00 seconds
+
+  Iteration 1 completed in 0.00 seconds
+  Clique covering computation completed in 0.00 seconds
+
+  Module binding information for function __internal_malloc:
+    Number of modules instantiated: 95
+    Number of performance conflicts: 0
+    Estimated resources area (no Muxes and address logic): 2860
+    Estimated area of MUX21: 357
+    Total estimated area: 3217
+    Estimated number of DSPs: 0
+  Time to perform module binding: 0.00 seconds
+
+
+  Register binding information for function __internal_malloc:
+    Register allocation algorithm obtains a sub-optimal result: 31 registers(LB:13)
+  Time to perform register binding: 0.00 seconds
+
+
+  Connection Binding Information for function __internal_malloc:
+    Number of allocated multiplexers (2-to-1 equivalent): 20
+  Time to perform interconnection binding: 0.00 seconds
+
+  Total number of flip-flops in function __internal_malloc: 834
+
+  Module allocation information for function forward:
+    Number of complex operations: 74
+    Number of complex operations: 74
+  Time to perform module allocation: 0.03 seconds
+
+
+  Scheduling Information of function forward:
+    Number of control steps: 75
+    Minimum slack: 0
+    Estimated max frequency (MHz): 100
+  Time to perform scheduling: 0.02 seconds
+
+  Number of function call sites = 0
+
+  State Transition Graph Information of function forward:
+    Number of operations: 321
+    Number of basic blocks: 13
+    Number of states: 80
+    Done port is registered
+  Time to perform creation of STG: 0.00 seconds
+
+
+  Easy binding information for function forward:
+    Bound operations:120/321
+  Time to perform easy binding: 0.00 seconds
+
+
+  Storage Value Information of function forward:
+    Number of storage values inserted: 105
+  Time to compute storage value information: 0.00 seconds
+
+  Slack computed in 0.00 seconds
+  Weight computation completed in 0.01 seconds
+  False-loop computation completed in 0.00 seconds
+  Iteration 0 completed in 0.00 seconds
+
+  Register binding information for function forward:
+    Register allocation algorithm obtains a sub-optimal result: 92 registers(LB:30)
+  Time to perform register binding: 0.01 seconds
+
+  Iteration 1 completed in 0.00 seconds
+  Clique covering computation completed in 0.01 seconds
+
+  Module binding information for function forward:
+    Number of modules instantiated: 267
+    Number of performance conflicts: 138
+    Estimated resources area (no Muxes and address logic): 13505
+    Estimated area of MUX21: 1810
+    Total estimated area: 15315
+    Estimated number of DSPs: 16
+  Time to perform module binding: 0.03 seconds
+
+
+  Register binding information for function forward:
+    Register allocation algorithm obtains a sub-optimal result: 92 registers(LB:30)
+  Time to perform register binding: 0.01 seconds
+
+
+  Connection Binding Information for function forward:
+    Number of allocated multiplexers (2-to-1 equivalent): 86
+  Time to perform interconnection binding: 0.00 seconds
+
+  Total number of flip-flops in function forward: 2517
+[0m .:: Creating Lattice Backend Flow ::.
+
+  Summary of resources:
+     - ADDRESS_DECODING_LOGIC_NN: 2
+     - ARRAY_1D_STD_BRAM_NN: 2
+     - ARRAY_1D_STD_BRAM_NN_PMI: 2
+     - ARRAY_1D_STD_DISTRAM_NN_SDS: 6
+     - BMEMORY_CTRLN: 4
+     - BRAM_MEMORY_NN_PMI: 2
+     - DPROXY_CTRLN: 4
+     - IIdata_converter_FU: 17
+     - IUdata_converter_FU: 17
+     - MUX_GATE: 130
+     - OR_GATE: 2
+     - PROXY_CTRLN: 2
+     - SPROXY_CTRLN: 4
+     - UIdata_converter_FU: 17
+     - UUdata_converter_FU: 116
+     - addr_expr_FU: 7
+     - bus_merger: 30
+     - constant_value: 62
+     - flipflop_AR: 3
+     - join_signal: 65
+     - lut_expr_FU: 6
+     - read_cond_FU: 22
+     - register_SE: 112
+     - register_STD: 44
+     - split_signal: 30
+     - ui_bit_and_expr_FU: 5
+     - ui_bit_ior_concat_expr_FU: 2
+     - ui_bit_ior_expr_FU: 21
+     - ui_eq_expr_FU: 14
+     - ui_ge_expr_FU: 2
+     - ui_gt_expr_FU: 4
+     - ui_lshift_expr_FU: 42
+     - ui_lt_expr_FU: 3
+     - ui_max_expr_FU: 1
+     - ui_minus_expr_FU: 1
+     - ui_mult_expr_FU: 8
+     - ui_ne_expr_FU: 1
+     - ui_plus_expr_FU: 22
+     - ui_pointer_plus_expr_FU: 73
+     - ui_rshift_expr_FU: 9

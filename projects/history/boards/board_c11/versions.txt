@@ -1,0 +1,4 @@
+Yosys 0.68+206 (git sha1 72dc97739-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+KDIR=/home/ertat/soda-benchmarks/tutorials/pytorch/output/sim_11
+SYNTH_OPTS=-luttree -nomx8
+FORCE_BRAM=0

@@ -1,0 +1,12 @@
+
+
+  attribute \src "06_gm.v:3178.21-3178.30|/home/ertat/oss-cad-suite-new/lib/../share/yosys/gatemate/mul_map.v:58.6-62.5"
+  attribute \module_not_derived 1
+  cell \CC_MULT $mul$06_gm.v:3178$70
+    parameter \A_WIDTH 32
+    parameter \B_WIDTH 32
+    parameter \P_WIDTH 64
+    connect \A \in1
+    connect \B \in2
+    connect \P \out1
+  end

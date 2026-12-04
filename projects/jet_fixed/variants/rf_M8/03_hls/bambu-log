@@ -1,0 +1,978 @@
+ ==  Bambu executed with: bambu -v3 --compiler=I386_CLANG16 --device=nangate45 --clock-period=5 --experimental-setup=BAMBU-BALANCED-MP --channels-number=2 --memory-allocation-policy=ALL_BRAM --enable-function-proxy --top-fname=jet_top --generate-tb=/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/rf_M8/jet_tb.c --simulate --simulator=VERILATOR /workspaces/soda-benchmarks/tutorials/pytorch/output/jet/rf_M8/jet_top.c /workspaces/soda-benchmarks/tutorials/pytorch/output/jet/rf_M8/constraints.xml 
+
+
+********************************************************************************
+                    ____                  _
+                   | __ )  __ _ _ __ ___ | |_   _   _
+                   |  _ \ / _` | '_ ` _ \| '_ \| | | |
+                   | |_) | (_| | | | | | | |_) | |_| |
+                   |____/ \__,_|_| |_| |_|_.__/ \__,_|
+
+********************************************************************************
+                         High-Level Synthesis Tool
+
+                         Politecnico di Milano - DEIB
+                          System Architectures Group
+********************************************************************************
+                Copyright (C) 2004-2024 Politecnico di Milano
+   Version: PandA 2024.10 - Revision c2ba6936ca2ed63137095fea0b630a1c66e20e63
+
+Parameters parsed in 0.00 seconds
+
+Library Name     : STD_FU
+  Total cells    : 3
+  - combinational: 0
+  - others: 3
+
+Library Name     : STD_FU
+  Total cells    : 10
+  - combinational: 0
+  - others: 10
+
+Library Name     : STD_FU
+  Total cells    : 33
+  - combinational: 0
+  - others: 33
+
+Library Name     : STD_FU
+  Total cells    : 8
+  - combinational: 0
+  - others: 8
+
+Library Name     : STD_FU
+  Total cells    : 56
+  - combinational: 0
+  - others: 56
+
+Library Name     : STD_FU
+  Total cells    : 1
+  - combinational: 0
+  - others: 1
+
+Library Name     : CS_COMPONENT
+  Total cells    : 16
+  - combinational: 0
+  - others: 16
+
+Library Name     : STD_FU
+  Total cells    : 2
+  - combinational: 0
+  - others: 2
+
+Library Name     : STD_FU
+  Total cells    : 0
+  - combinational: 0
+  - others: 0
+
+Library Name     : STD_FU
+  Total cells    : 3
+  - combinational: 0
+  - others: 3
+
+Library Name     : STD_FU
+  Total cells    : 21
+  - combinational: 0
+  - others: 21
+
+Library Name     : STD
+  Total cells    : 20
+  - combinational: 0
+  - others: 20
+
+Library Name     : STD_COMMON
+  Total cells    : 66
+  - combinational: 0
+  - others: 66
+
+Library Name     : STD_FU
+  Total cells    : 10
+  - combinational: 0
+  - others: 10
+
+Library Name     : STD_PC
+  Total cells    : 16
+  - combinational: 0
+  - others: 16
+
+Library Name     : STD_SOFT_FLOAT
+  Total cells    : 2
+  - combinational: 0
+  - others: 2
+
+Library Name     : STD
+  Total cells    : 98
+  - combinational: 0
+  - others: 98
+
+Library Name     : STD_FU
+  Total cells    : 2
+  - combinational: 0
+  - others: 2
+
+Library Name     : STD_FU
+  Total cells    : 9
+  - combinational: 0
+  - others: 9
+
+Library Name     : WBWrapper
+  Total cells    : 12
+  - combinational: 0
+  - others: 12
+
+Library Name     : STD_FU
+  Total cells    : 23
+  - combinational: 0
+  - others: 23
+
+Library Name     : STD_DATAFLOW
+  Total cells    : 1
+  - combinational: 0
+  - others: 1
+
+Available devices:
+ - 5CSEMA5F31C6
+ - 5SGXEA7N2F45C1
+ - EP2C70F896C6
+ - EP2C70F896C6-R
+ - EP4SGX530KH40C2
+ - LFE335EA8FN484C
+ - LFE5U85F8BG756C
+ - LFE5UM85F8BG756C
+ - asap7-BC
+ - asap7-TC
+ - asap7-WC
+ - nangate45
+ - nx1h140tsp
+ - nx1h35S
+ - nx2h540tsc
+ - xc4vlx100-10ff1513
+ - xc5vlx110t-1ff1136
+ - xc5vlx330t-2ff1738
+ - xc5vlx50-3ff1153
+ - xc6vlx240t-1ff1156
+ - xc7a100t-1csg324-VVD
+ - xc7vx330t-1ffg1157
+ - xc7vx485t-2ffg1761-VVD
+ - xc7vx690t-3ffg1930-VVD
+ - xc7z020-1clg484
+ - xc7z020-1clg484-VVD
+ - xc7z020-1clg484-YOSYS-VVD
+ - xc7z045-2ffg900-VVD
+ - xcku060-3ffva1156-VVD
+ - xcu280-2Lfsvh2892-VVD
+ - xcu55c-2Lfsvh2892-VVD
+Library Name     : STD_FU
+  Total cells    : 4335
+  - combinational: 0
+  - others: 4335
+
+/opt/clang-16/lib/clang/16/include
+/usr/local/include
+/usr/include/x86_64-linux-gnu
+/usr/include
+
+
+  Analyzing function jet_top
+    Parameter @428533 in_raw
+    Interface specification:
+      Parameter : in_raw
+      Protocol  : default
+      Direction : IN
+      Bundle    : in_raw
+      Bitwidth  : 32
+      Alignment : 4
+    Parameter @428534 out_raw
+    Interface specification:
+      Parameter : out_raw
+      Protocol  : default
+      Direction : IN
+      Bundle    : out_raw
+      Bitwidth  : 32
+      Alignment : 4
+  Analyzed function jet_top
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: gt_expr optimized, nbits = 27
+  Bit Value Opt: bit_and_expr optimized, nbits = 2
+  Bit Value Opt: eq_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 6
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: gt_expr optimized, nbits = 25
+  Bit Value Opt: bit_and_expr optimized, nbits = 2
+  Bit Value Opt: eq_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 6
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: gt_expr optimized, nbits = 26
+  Bit Value Opt: bit_and_expr optimized, nbits = 2
+  Bit Value Opt: eq_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 4
+  Bit Value Opt: bit_and_expr optimized, nbits = 4
+  Bit Value Opt: bit_and_expr optimized, nbits = 4
+
+  Functions to be synthesized:
+    jet_top
+
+
+  Memory allocation information:
+  Sparse memory alignment set to 2048 bytes
+    Internal variable: internal_428575 - 428575 - internal_428575 in function jet_top
+      Id: 428575
+      Base Address: 2048
+      Size: 16
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 3
+      Maximum number of loads per function: 1
+    Internal variable: internal_428652 - 428652 - internal_428652 in function jet_top
+      Id: 428652
+      Base Address: 2048
+      Size: 16
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 3
+      Maximum number of loads per function: 1
+    Internal variable: internal_428846 - 428846 - internal_428846 in function jet_top
+      Id: 428846
+      Base Address: 2048
+      Size: 64
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 2
+      Maximum number of loads per function: 1
+    Internal variable: w2_p0 - 428953 - w2_p0 in function jet_top
+      Id: 428953
+      Base Address: 2048
+      Size: 1024
+      Is a private memory
+      Is a Read Only Memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+      Maximum number of loads per function: 1
+    Internal variable: w2_p1 - 429289 - w2_p1 in function jet_top
+      Id: 429289
+      Base Address: 2048
+      Size: 1024
+      Is a private memory
+      Is a Read Only Memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+      Maximum number of loads per function: 1
+    Internal variable: b2_acc - 429623 - b2_acc in function jet_top
+      Id: 429623
+      Base Address: 2048
+      Size: 512
+      Is a private memory
+      Is a Read Only Memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+      Maximum number of loads per function: 1
+    Internal variable: internal_429709 - 429709 - internal_429709 in function jet_top
+      Id: 429709
+      Base Address: 2048
+      Size: 64
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 2
+      Maximum number of loads per function: 1
+    Internal variable: internal_429749 - 429749 - internal_429749 in function jet_top
+      Id: 429749
+      Base Address: 2048
+      Size: 32
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 2
+      Maximum number of loads per function: 1
+    Internal variable: internal_429756 - 429756 - internal_429756 in function jet_top
+      Id: 429756
+      Base Address: 2048
+      Size: 32
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 2
+      Maximum number of loads per function: 1
+    Internal variable: internal_429760 - 429760 - internal_429760 in function jet_top
+      Id: 429760
+      Base Address: 2048
+      Size: 32
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 2
+      Maximum number of loads per function: 1
+    Internal variable: internal_429764 - 429764 - internal_429764 in function jet_top
+      Id: 429764
+      Base Address: 2048
+      Size: 32
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 2
+      Maximum number of loads per function: 1
+    Internal variable: w4_p0 - 429860 - w4_p0 in function jet_top
+      Id: 429860
+      Base Address: 2048
+      Size: 2048
+      Is a private memory
+      Is a Read Only Memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+      Maximum number of loads per function: 1
+    Internal variable: w4_p1 - 430238 - w4_p1 in function jet_top
+      Id: 430238
+      Base Address: 2048
+      Size: 2048
+      Is a private memory
+      Is a Read Only Memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+      Maximum number of loads per function: 1
+    Internal variable: b4_acc - 430664 - b4_acc in function jet_top
+      Id: 430664
+      Base Address: 2048
+      Size: 256
+      Is a private memory
+      Is a Read Only Memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+      Maximum number of loads per function: 1
+    Internal variable: w6_p0 - 430837 - w6_p0 in function jet_top
+      Id: 430837
+      Base Address: 2048
+      Size: 1024
+      Is a private memory
+      Is a Read Only Memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+      Maximum number of loads per function: 1
+    Internal variable: w6_p1 - 431086 - w6_p1 in function jet_top
+      Id: 431086
+      Base Address: 2048
+      Size: 1024
+      Is a private memory
+      Is a Read Only Memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+      Maximum number of loads per function: 1
+    Internal variable: b6_acc - 431384 - b6_acc in function jet_top
+      Id: 431384
+      Base Address: 2048
+      Size: 256
+      Is a private memory
+      Is a Read Only Memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+      Maximum number of loads per function: 1
+    Internal variable: w8_p0 - 431532 - w8_p0 in function jet_top
+      Id: 431532
+      Base Address: 2048
+      Size: 160
+      Is a private memory
+      Is a Read Only Memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+      Maximum number of loads per function: 1
+    Internal variable: w8_p1 - 431637 - w8_p1 in function jet_top
+      Id: 431637
+      Base Address: 2048
+      Size: 160
+      Is a private memory
+      Is a Read Only Memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+      Maximum number of loads per function: 1
+    Internal variable: b8_acc - 431800 - b8_acc in function jet_top
+      Id: 431800
+      Base Address: 2048
+      Size: 40
+      Is a private memory
+      Is a Read Only Memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+      Maximum number of loads per function: 1
+  This function performs unaligned accesses: jet_top
+Warning: This function uses unknown addresses: jet_top
+    BRAM bitsize: 64
+    Spec may not exploit DATA bus width
+    Spec accesses data having an address unknown at compile time
+    Internal data is not externally accessible
+    DATA bus bitsize: 64
+    ADDRESS bus bitsize: 32
+    SIZE bus bitsize: 7
+    Code has LOADs or STOREs with unaligned accesses
+    Internally allocated memory (no private memories): 0
+    Internally allocated memory: 9864
+  Time to perform memory allocation: 0.00 seconds
+
+
+  Module allocation information for function jet_top:
+    Number of complex operations: 47
+    Number of complex operations: 47
+  Time to perform module allocation: 0.09 seconds
+
+
+  Scheduling Information of function jet_top:
+    Number of control steps: 53
+    Minimum slack: 0.027491803595694364
+    Estimated max frequency (MHz): 201.10575196700827
+  Time to perform scheduling: 0.04 seconds
+
+  Number of function call sites = 0
+
+  State Transition Graph Information of function jet_top:
+    Number of operations: 692
+    Number of basic blocks: 31
+    Number of states: 51
+    Done port is registered
+  Time to perform creation of STG: 0.01 seconds
+
+
+  Easy binding information for function jet_top:
+    Bound operations:320/692
+  Time to perform easy binding: 0.00 seconds
+
+
+  Storage Value Information of function jet_top:
+    Number of storage values inserted: 183
+  Time to compute storage value information: 0.00 seconds
+
+  Slack computed in 0.00 seconds
+  Weight computation completed in 0.01 seconds
+  False-loop computation completed in 0.00 seconds
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 jet_top_ARRAY_1D_STD_BRAM_NN_SDS_2 with 2 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 jet_top_ARRAY_1D_STD_BRAM_NN_SDS_6 with 2 vertices
+  cdfc mux estimation 3 -- Number of cliques covering the graph: 1 jet_top_ARRAY_1D_STD_DISTRAM_NN_SDS_0 with 3 vertices
+  cdfc mux estimation 3 -- Number of cliques covering the graph: 1 jet_top_ARRAY_1D_STD_DISTRAM_NN_SDS_1 with 3 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 jet_top_ARRAY_1D_STD_DISTRAM_NN_SDS_7 with 2 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 jet_top_ARRAY_1D_STD_DISTRAM_NN_SDS_8 with 2 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 jet_top_ARRAY_1D_STD_DISTRAM_NN_SDS_9 with 2 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 jet_top_ARRAY_1D_STD_DISTRAM_NN_SDS_10 with 2 vertices
+  cdfc mux estimation 16 -- Number of cliques covering the graph: 2 jet_top_BMEMORY_CTRLN_292 with 17 vertices
+  cdfc mux estimation 48 -- Number of cliques covering the graph: 8 jet_top_mult_expr_FU_16_16_16_0_294 with 32 vertices
+  Iteration 0 completed in 0.00 seconds
+
+  Register binding information for function jet_top:
+    Register allocation algorithm obtains a sub-optimal result: 160 registers(LB:46)
+  Time to perform register binding: 0.01 seconds
+
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 jet_top_ARRAY_1D_STD_BRAM_NN_SDS_2 with 2 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 jet_top_ARRAY_1D_STD_BRAM_NN_SDS_6 with 2 vertices
+  cdfc mux estimation 3 -- Number of cliques covering the graph: 1 jet_top_ARRAY_1D_STD_DISTRAM_NN_SDS_0 with 3 vertices
+  cdfc mux estimation 3 -- Number of cliques covering the graph: 1 jet_top_ARRAY_1D_STD_DISTRAM_NN_SDS_1 with 3 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 jet_top_ARRAY_1D_STD_DISTRAM_NN_SDS_7 with 2 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 jet_top_ARRAY_1D_STD_DISTRAM_NN_SDS_8 with 2 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 jet_top_ARRAY_1D_STD_DISTRAM_NN_SDS_9 with 2 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 jet_top_ARRAY_1D_STD_DISTRAM_NN_SDS_10 with 2 vertices
+  cdfc mux estimation 16 -- Number of cliques covering the graph: 2 jet_top_BMEMORY_CTRLN_292 with 17 vertices
+  cdfc mux estimation 48 -- Number of cliques covering the graph: 8 jet_top_mult_expr_FU_16_16_16_0_294 with 32 vertices
+  Iteration 1 completed in 0.00 seconds
+  Clique covering computation completed in 0.01 seconds
+
+  Module binding information for function jet_top:
+    Number of modules instantiated: 643
+    Number of performance conflicts: 997
+    Estimated resources area (no Muxes and address logic): 928803
+    Estimated area of MUX21: 79324
+    Total estimated area: 1008127
+    Estimated number of DSPs: 0
+  Time to perform module binding: 0.03 seconds
+
+
+  Register binding information for function jet_top:
+    Register allocation algorithm obtains a sub-optimal result: 160 registers(LB:46)
+  Time to perform register binding: 0.01 seconds
+
+
+  Connection Binding Information for function jet_top:
+    Number of allocated multiplexers (2-to-1 equivalent): 90
+    Total number of bit-level multiplexers: 2370
+  Time to perform interconnection binding: 0.01 seconds
+
+  Total number of flip-flops in function jet_top: 4546
+[0m .:: Creating Generic Bash Backend Flow ::.
+  C-based testbench generation for function jet_top
+  Prepared testbench
+
+  Summary of resources:
+     - ARRAY_1D_STD_BRAM_NN_SDS: 4
+     - ARRAY_1D_STD_BRAM_NN_SDS_BASE: 4
+     - ARRAY_1D_STD_DISTRAM_NN_SDS: 16
+     - BMEMORY_CTRLN: 1
+     - IIdata_converter_FU: 24
+     - IUdata_converter_FU: 5
+     - MUX_GATE: 90
+     - STD_DP_BRAM: 4
+     - STD_NRNW_BRAM_GEN: 4
+     - STD_NRNW_BRAM_XOR: 4
+     - STD_NR_BRAM: 4
+     - STD_SP_BRAM: 4
+     - STD_SP_BRAMFW: 4
+     - UIdata_converter_FU: 68
+     - UUdata_converter_FU: 131
+     - addr_expr_FU: 20
+     - constant_value: 50
+     - gt_expr_FU: 3
+     - mult_expr_FU: 8
+     - plus_expr_FU: 4
+     - read_cond_FU: 14
+     - register_SE: 98
+     - register_STD: 62
+     - rshift_expr_FU: 68
+     - ternary_plus_expr_FU: 12
+     - truth_and_expr_FU: 6
+     - ui_bit_and_expr_FU: 9
+     - ui_bit_ior_concat_expr_FU: 6
+     - ui_bit_ior_expr_FU: 18
+     - ui_cond_expr_FU: 6
+     - ui_eq_expr_FU: 13
+     - ui_lshift_expr_FU: 71
+     - ui_lt_expr_FU: 3
+     - ui_ne_expr_FU: 3
+     - ui_plus_expr_FU: 17
+     - ui_pointer_plus_expr_FU: 52
+     - ui_rshift_expr_FU: 50
+Compiling libmdpi.so
+Compiling jet_top.c
+Compiling mdpi_driver.cpp
+Compiling mdpi_wrapper.cpp
+Compiling testbench jet_tb.c
+Linking libmdpi_driver.so
+Linking testbench
+make: Entering directory '/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/rf_M8/bambu/HLS_output/beh_sim/verilator_obj'
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation     -Os -c -o sim_main.o HLS_output/beh_sim/sim_main.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation     -Os -c -o verilated.o /usr/share/verilator/include/verilated.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation     -Os -c -o verilated_dpi.o /usr/share/verilator/include/verilated_dpi.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation     -Os -c -o verilated_threads.o /usr/share/verilator/include/verilated_threads.cpp
+/usr/bin/python3 /usr/share/verilator/bin/verilator_includer -DVL_INCLUDE_OPT=include Vbambu_testbench.cpp Vbambu_testbench___024root__DepSet_h7321823f__0.cpp Vbambu_testbench___024root__DepSet_hb4350c9a__0.cpp Vbambu_testbench__Dpi.cpp Vbambu_testbench___024root__Slow.cpp Vbambu_testbench___024root__DepSet_h7321823f__0__Slow.cpp Vbambu_testbench___024root__DepSet_hb4350c9a__0__Slow.cpp Vbambu_testbench___024unit__Slow.cpp Vbambu_testbench___024unit__DepSet_he63e5f61__0__Slow.cpp Vbambu_testbench__Syms.cpp > Vbambu_testbench__ALL.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation     -Os -c -o Vbambu_testbench__ALL.o Vbambu_testbench__ALL.cpp
+echo "" > Vbambu_testbench__ALL.verilator_deplist.tmp
+Archive ar -rcs Vbambu_testbench__ALL.a Vbambu_testbench__ALL.o
+g++    sim_main.o verilated.o verilated_dpi.o verilated_threads.o Vbambu_testbench__ALL.a   HLS_output/beh_sim/libmdpi.so HLS_output/beh_sim/libmdpi.so  -pthread -lpthread -latomic   -o Vbambu_testbench
+rm Vbambu_testbench__ALL.verilator_deplist.tmp
+make: Leaving directory '/workspaces/soda-benchmarks/tutorials/pytorch/output/jet/rf_M8/bambu/HLS_output/beh_sim/verilator_obj'
+Launch user testbench with args: 
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 0 1981563 1421205 -2023543 -667839 -994007
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 1 -660598 2238911 -2782666 658970 300311
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 2 -219649 288967 1916921 -4644405 -4724028
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 3 -2733814 -1900544 4438372 -4412470 -3687033
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 4 -838661 -983689 4951846 -8254894 -7009195
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 5 -214910 368462 799813 -3362335 -2505088
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 6 -180409 1356203 -827684 -914600 -287029
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 7 2781674 154961 -1183486 -875221 -1318173
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 8 -844703 1699680 -2426628 629297 493177
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 9 -5054892 -2040336 1104160 6153867 241890
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 10 -1093555 1787235 -1665651 734715 51309
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 11 -307695 163404 -939867 627745 273464
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 12 -4692964 -1418802 1100877 6053089 -443725
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 13 -1943526 -718791 393257 -4034723 2241898
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 14 -372460 -451719 3391686 -6554158 -5644485
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 15 2945657 -881341 358359 -3455337 -5270669
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 16 -3251378 -1503191 752907 4534697 -296544
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 17 -2260958 -1360887 -1406458 -280121 3617831
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 18 -2267384 -933072 -429343 -1493938 2872060
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 19 917139 795486 -2045498 -67012 -66988
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 20 -2131166 -1070733 4165617 -5810477 -5481251
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 21 -623425 2105571 -2752437 591433 308751
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 22 878896 1163721 -2145505 -139523 -202134
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 23 -1845025 178379 211476 -3298625 -1091483
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 24 599847 1414621 -2042249 -298613 -326657
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 25 -4330173 -1501264 1225607 5582718 -478336
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 26 2378289 806266 -1439965 -1009476 -1198238
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 27 -1182366 1369764 -1110296 934763 183550
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 28 -1536371 -576027 3250339 -4608654 -5657113
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 29 -234105 1165163 -2052164 254770 225847
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 30 -40064 1717596 -1132684 113223 -593849
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 31 -1211346 2856085 -2738687 413236 255593
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 32 -2585747 -568344 892269 3336861 -695392
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 33 -2148081 -1521567 4509676 -5498299 -4465625
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 34 190487 2103151 -2299808 -37779 -266203
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 35 -2291789 -3158086 911217 3418130 1001548
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 36 -1403152 584619 1765654 -6340712 -4637974
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 37 197785 -183840 560526 -3414266 -3435854
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 38 -1261794 2402380 -2625953 603637 412929
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 39 -2928277 -1777270 856862 4891457 -699174
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 40 -1708642 1103182 436738 -4160387 -3293755
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 41 -2948216 -1232004 -1270968 -915972 4229684
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 42 -4891033 -1746074 1344598 5408307 -32286
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 43 -1427843 213055 1754451 -4802747 -4332551
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 44 3380113 297198 -1284926 -1531239 -1484615
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 45 -2287852 -1632140 4260731 -4550590 -4370672
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 46 -450467 2511254 -2617787 57092 -174671
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 47 -53463 -510630 -1223559 1807259 -715063
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 48 69086 1818344 -1927043 -198356 -274814
+MDPI driver: Memory size for parameter 0 set to 32 bytes.
+MDPI driver: Memory size for parameter 1 set to 40 bytes.
+MDPI driver: Address 0xFFFD78FC mapped at 0x40000000 (32 bytes)
+MDPI driver: Address 0xFFFD78D0 mapped at 0x40000020 (40 bytes)
+MDPI driver: Pointer parameter 0xFFFD78FC mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFFD78D0 mapped at 0x40000020
+JET_OUT 49 -754541 1989292 -2364550 361687 245100
+Results file: results.txt
+Reset active: LOW
+Sim: Testbench returned: 0
+- HLS_output/simulation/bambu_testbench.v:302: Verilog $finish
+File "results.txt" opened
+Run 1 execution time 2949 cycles;
+Run 2 execution time 2949 cycles;
+Run 3 execution time 2949 cycles;
+Run 4 execution time 2949 cycles;
+Run 5 execution time 2949 cycles;
+Run 6 execution time 2949 cycles;
+Run 7 execution time 2949 cycles;
+Run 8 execution time 2949 cycles;
+Run 9 execution time 2949 cycles;
+Run 10 execution time 2949 cycles;
+Run 11 execution time 2949 cycles;
+Run 12 execution time 2949 cycles;
+Run 13 execution time 2949 cycles;
+Run 14 execution time 2949 cycles;
+Run 15 execution time 2949 cycles;
+Run 16 execution time 2949 cycles;
+Run 17 execution time 2949 cycles;
+Run 18 execution time 2949 cycles;
+Run 19 execution time 2949 cycles;
+Run 20 execution time 2949 cycles;
+Run 21 execution time 2949 cycles;
+Run 22 execution time 2949 cycles;
+Run 23 execution time 2949 cycles;
+Run 24 execution time 2949 cycles;
+Run 25 execution time 2949 cycles;
+Run 26 execution time 2949 cycles;
+Run 27 execution time 2949 cycles;
+Run 28 execution time 2949 cycles;
+Run 29 execution time 2949 cycles;
+Run 30 execution time 2949 cycles;
+Run 31 execution time 2949 cycles;
+Run 32 execution time 2949 cycles;
+Run 33 execution time 2949 cycles;
+Run 34 execution time 2949 cycles;
+Run 35 execution time 2949 cycles;
+Run 36 execution time 2949 cycles;
+Run 37 execution time 2949 cycles;
+Run 38 execution time 2949 cycles;
+Run 39 execution time 2949 cycles;
+Run 40 execution time 2949 cycles;
+Run 41 execution time 2949 cycles;
+Run 42 execution time 2949 cycles;
+Run 43 execution time 2949 cycles;
+Run 44 execution time 2949 cycles;
+Run 45 execution time 2949 cycles;
+Run 46 execution time 2949 cycles;
+Run 47 execution time 2949 cycles;
+Run 48 execution time 2949 cycles;
+Run 49 execution time 2949 cycles;
+Run 50 execution time 2949 cycles;
+  Total cycles             : 147450 cycles
+  Number of executions     : 50
+  Average execution        : 2949 cycles

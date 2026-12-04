@@ -1,0 +1,44 @@
+Printing statistics.
+
+=== top_jetf ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    13792 wires
+   218374 wire bits
+     9252 public wires
+   207765 public wire bits
+        4 ports
+        4 port bits
+    16029 cells
+     1898   $scopeinfo
+     1621   CC_ADDF
+       15   CC_BRAM_20K
+        5   CC_BRAM_40K
+        1   CC_BUFG
+     5344   CC_DFF
+        2   CC_IBUF
+     2099   CC_L2T4
+      359   CC_L2T5
+      298   CC_LUT1
+      742   CC_LUT2
+        1   CC_MULT
+     2124   CC_MX2
+     1518   CC_MX4
+        2   CC_OBUF
+
+5.55. Executing CHECK pass (checking for obvious problems).
+Checking module top_jetf...
+Found and reported 0 problems.
+
+5.56. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_jetf..
+Removed 1898 unused cells and 8632 unused wires.
+<suppressed ~10530 debug messages>
+
+6. Executing JSON backend.
+
+Warnings: 6 unique messages, 6 total
+End of script. Logfile hash: 22a0b0bdf0, time: 25.32s, user: 24.74s, system: 0.91s, MEM: 351.79 MB peak
+Yosys 0.68+206 (git sha1 72dc97739-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 24% 14x proc_mux (6 sec), 20% 33x opt_clean (5 sec), ...

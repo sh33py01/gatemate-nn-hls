@@ -1,0 +1,45 @@
+Printing statistics.
+
+=== top_pll ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     8225 wires
+   152319 wire bits
+     5655 public wires
+   144884 public wire bits
+        4 ports
+        4 port bits
+    10396 cells
+      798   $scopeinfo
+     1474   CC_ADDF
+        7   CC_BRAM_20K
+        5   CC_BRAM_40K
+        1   CC_BUFG
+     3577   CC_DFF
+        2   CC_IBUF
+     1459   CC_L2T4
+      197   CC_L2T5
+       46   CC_LUT1
+      452   CC_LUT2
+        1   CC_MULT
+     1640   CC_MX2
+      734   CC_MX4
+        2   CC_OBUF
+        1   CC_PLL
+
+6.55. Executing CHECK pass (checking for obvious problems).
+Checking module top_pll...
+Found and reported 0 problems.
+
+6.56. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_pll..
+Removed 798 unused cells and 5216 unused wires.
+<suppressed ~6014 debug messages>
+
+7. Executing JSON backend.
+
+Warnings: 2 unique messages, 2 total
+End of script. Logfile hash: 225428ac6b, time: 13.26s, user: 12.44s, system: 0.50s, MEM: 256.37 MB peak
+Yosys 0.68+206 (git sha1 72dc97739-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 23% 33x opt_clean (3 sec), 14% 1x share (2 sec), ...

@@ -1,0 +1,5 @@
+<?xml version="1.0"?>
+<bambu_results bambu_args="bambu -v3 -lm --soft-float --compiler=I386_CLANG16 --target-file=/workspaces/soda-benchmarks/tutorials/pytorch/hw/gatemate_CCGM1A1.xml --clock-period=11 --experimental-setup=BAMBU-BALANCED-MP --channels-number=2 --memory-allocation-policy=ALL_BRAM --generate-tb=/workspaces/soda-benchmarks/tutorials/pytorch/output/mynet_n8g/forward_kernel_testbench.c --simulate --simulator=VERILATOR --top-fname=forward_kernel /workspaces/soda-benchmarks/tutorials/pytorch/output/mynet_n8g/var_gatemate_c11/05.ll /workspaces/soda-benchmarks/tutorials/pytorch/output/mynet_n8g/var_gatemate_c11/constraints.xml " bambu_version="Version: PandA 2024.10 - Revision c2ba6936ca2ed63137095fea0b630a1c66e20e63" timestamp="2026-12-01T22:17:27" benchmark_name="forward_kernel_0">
+  <CYCLES value="113167"/>
+  <HLS_execution_time value="11.4899999999999999998"/>
+</bambu_results>

@@ -1,0 +1,7 @@
+Yosys 0.68+206 (git sha1 72dc97739-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+KDIR=/home/ertat/soda-benchmarks/tutorials/pytorch/output/mynet_n8g/var_nangate_c11
+FREQ=10
+SYNTH_OPTS=-luttree -nomx8
+FORCE_BRAM=0
+PATCH_RW=1
+TOP=top_n8 KMOD=

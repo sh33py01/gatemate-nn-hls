@@ -1,0 +1,113 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2026  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.68+206 (git sha1 72dc97739-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+
+-- Running command `read_verilog 06_verilog.v /home/ertat/soda-benchmarks/tutorials/pytorch/hw/nn_core.v /home/ertat/soda-benchmarks/tutorials/pytorch/hw/top_uart.v;   synth_gatemate -top top_uart -luttree -nomx8; write_json /home/ertat/soda-benchmarks/tutorials/pytorch/output/board/top_uart.json' --
+
+1. Executing Verilog-2005 frontend: 06_verilog.v
+Parsing Verilog input from `06_verilog.v' to AST representation.
+Generating RTLIL representation for module `\constant_value'.
+Generating RTLIL representation for module `\register_SE'.
+Generating RTLIL representation for module `\register_STD'.
+Generating RTLIL representation for module `\ADDRESS_DECODING_LOGIC_NN'.
+06_verilog.v:301: Warning: Range [31:0] select out of bounds on signal `\dout_a': Setting 30 MSB bits to undef.
+06_verilog.v:301: Warning: Range [31:0] select out of bounds on signal `\dout_b': Setting 30 MSB bits to undef.
+06_verilog.v:302: Warning: Range [31:0] select out of bounds on signal `\dout_b': Setting 30 MSB bits to undef.
+06_verilog.v:302: Warning: Range [31:0] select out of bounds on signal `\dout_a': Setting 30 MSB bits to undef.
+06_verilog.v:301: Warning: Range select [63:32] out of bounds on signal `\dout_a': Setting all 32 result bits to undef.
+06_verilog.v:301: Warning: Range select [63:32] out of bounds on signal `\dout_b': Setting all 32 result bits to undef.
+06_verilog.v:302: Warning: Range select [63:32] out of bounds on signal `\dout_b': Setting all 32 result bits to undef.
+06_verilog.v:302: Warning: Range select [63:32] out of bounds on signal `\dout_a': Setting all 32 result bits to undef.
+06_verilog.v:306: Warning: Range select out of bounds on signal `\relative_addr': Setting result bit to undef.
+06_verilog.v:329: Warning: Range [2:0] select out of bounds on signal `\S_addr_ram': Setting 1 MSB bits to undef.
+06_verilog.v:329: Warning: Range [3:1] select out of bounds on signal `\S_addr_ram': Setting 2 MSB bits to undef.
+06_verilog.v:358: Warning: Range [2:1] select out of bounds on signal `\relative_addr': Setting 1 MSB bits to undef.
+06_verilog.v:358: Warning: Range [2:1] select out of bounds on signal `\tmp_addr': Setting 1 MSB bits to undef.
+06_verilog.v:358: Warning: Range [2:1] select out of bounds on signal `\S_addr_ram': Setting 1 MSB bits to undef.
+06_verilog.v:358: Warning: Ignoring assignment to constant bits:
+    old assignment: { 1'x \relative_addr [1] } = $ternary$06_verilog.v:358$72_Y
+    new assignment: \relative_addr [1] = $ternary$06_verilog.v:358$72_Y [0].
+06_verilog.v:373: Warning: Range [31:0] select out of bounds on signal `\memory_addr_a': Setting 30 MSB bits to undef.
+06_verilog.v:373: Warning: Range select [33:2] out of bounds on signal `\relative_addr': Setting all 32 result bits to undef.
+06_verilog.v:373: Warning: Range [33:1] select out of bounds on signal `\relative_addr': Setting 32 MSB bits to undef.
+06_verilog.v:373: Warning: Ignoring assignment to constant bits:
+    old assignment: { 30'x \memory_addr_a } = $ternary$06_verilog.v:373$77_Y [31:0]
+    new assignment: \memory_addr_a = $ternary$06_verilog.v:373$77_Y [1:0].
+06_verilog.v:373: Warning: Range select [63:32] out of bounds on signal `\memory_addr_a': Setting all 32 result bits to undef.
+06_verilog.v:373: Warning: Range select out of bounds on signal `\relative_addr': Setting result bit to undef.
+06_verilog.v:373: Warning: Range select [34:3] out of bounds on signal `\relative_addr': Setting all 32 result bits to undef.
+06_verilog.v:373: Warning: Range select [34:2] out of bounds on signal `\relative_addr': Setting all 33 result bits to undef.
+06_verilog.v:373: Warning: Ignoring assignment to constant bits:
+    old assignment: 32'x = $ternary$06_verilog.v:373$82_Y [31:0]
+    new assignment: { } = { }.
+06_verilog.v:383: Warning: Range [31:0] select out of bounds on signal `\memory_addr_b': Setting 30 MSB bits to undef.
+06_verilog.v:383: Warning: Range [33:1] select out of bounds on signal `\relative_addr': Setting 32 MSB bits to undef.
+06_verilog.v:383: Warning: Range select [33:2] out of bounds on signal `\relative_addr': Setting all 32 result bits to undef.
+06_verilog.v:383: Warning: Ignoring assignment to constant bits:
+    old assignment: { 30'x \memory_addr_b } = $ternary$06_verilog.v:383$87_Y [31:0]
+    new assignment: \memory_addr_b = $ternary$06_verilog.v:383$87_Y [1:0].
+06_verilog.v:383: Warning: Range select [63:32] out of bounds on signal `\memory_addr_b': Setting all 32 result bits to undef.
+06_verilog.v:383: Warning: Range select out of bounds on signal `\relative_addr': Setting result bit to undef.
+06_verilog.v:383: Warning: Range select [34:2] out of bounds on signal `\relative_addr': Setting all 33 result bits to undef.
+06_verilog.v:383: Warning: Range select [34:3] out of bounds on signal `\relative_addr': Setting all 32 result bits to undef.
+06_verilog.v:383: Warning: Ignoring assignment to constant bits:
+    old assignment: 32'x = $ternary$06_verilog.v:383$92_Y [31:0]
+    new assignment: { } = { }.
+06_verilog.v:404: Warning: Range [3:0] select out of bounds on signal `\proxy_in3': Setting 2 MSB bits to undef.
+06_verilog.v:404: Warning: Range [3:0] select out of bounds on signal `\in3': Setting 2 MSB bits to undef.
+06_verilog.v:404: Warning: Range [3:0] select out of bounds on signal `\S_data_ram_size': Setting 2 MSB bits to undef.
+06_verilog.v:404: Warning: Range [4:1] select out of bounds on signal `\proxy_in3': Setting 3 MSB bits to undef.
+06_verilog.v:404: Warning: Range [4:1] select out of bounds on signal `\in3': Setting 3 MSB bits to undef.
+06_verilog.v:404: Warning: Range [4:1] select out of bounds on signal `\S_data_ram_size': Setting 3 MSB bits to undef.
+06_verilog.v:423: Warning: Range select out of bounds on signal `\be_swapped': Setting result bit to undef.
+06_verilog.v:423: Warning: Ignoring assignment to constant bits:
+    old assignment: 1'x = $ternary$06_verilog.v:423$112_Y
+    new assignment: { } = { }.
+06_verilog.v:423: Warning: Range select out of bounds on signal `\be_swapped': Setting result bit to undef.
+06_verilog.v:423: Warning: Ignoring assignment to constant bits:
+    old assignment: 1'x = $ternary$06_verilog.v:423$116_Y
+    new assignment: { } = { }.
+06_verilog.v:422: Warning: Range select out of bounds on signal `\be_swapped': Setting result bit to undef.
+06_verilog.v:422: Warning: Range select out of bounds on signal `\relative_addr': Setting result bit to undef.
+06_verilog.v:422: Warning: Ignoring assignment to constant bits:
+    old assignment: 1'x = $ternary$06_verilog.v:422$118_Y
+    new assignment: { } = { }.
+06_verilog.v:423: Warning: Range select out of bounds on signal `\be_swapped': Setting result bit to undef.
+06_verilog.v:423: Warning: Range select out of bounds on signal `\relative_addr': Setting result bit to undef.
+06_verilog.v:423: Warning: Ignoring assignment to constant bits:
+    old assignment: 1'x = $ternary$06_verilog.v:423$120_Y
+    new assignment: { } = { }.
+06_verilog.v:422: Warning: Range select out of bounds on signal `\be_swapped': Setting result bit to undef.
+06_verilog.v:422: Warning: Range select out of bounds on signal `\relative_addr': Setting result bit to undef.
+06_verilog.v:422: Warning: Ignoring assignment to constant bits:
+    old assignment: 1'x = $ternary$06_verilog.v:422$122_Y
+    new assignment: { } = { }.
+06_verilog.v:423: Warning: Range select out of bounds on signal `\be_swapped': Setting result bit to undef.
+06_verilog.v:423: Warning: Range select out of bounds on signal `\relative_addr': Setting result bit to undef.
+06_verilog.v:423: Warning: Ignoring assignment to constant bits:
+    old assignment: 1'x = $ternary$06_verilog.v:423$124_Y
+    new assignment: { } = { }.
+06_verilog.v:453: Warning: Range [31:0] select out of bounds on signal `\din_value_aggregated_swapped': Setting 30 MSB bits to undef.
+06_verilog.v:453: Warning: Ignoring assignment to constant bits:
+    old assignment: { 30'x \din_value_aggregated_swapped } = $ternary$06_verilog.v:453$142_Y
+    new assignment: \din_value_aggregated_swapped = $ternary$06_verilog.v:453$142_Y [1:0].
+06_verilog.v:454: Warning: Range select [63:32] out of bounds on signal `\din_value_aggregated_swapped': Setting all 32 result bits to undef.
+06_verilog.v:454: Warning: Ignoring assignment to constant bits:
+    old assignment: 32'x = $ternary$06_verilog.v:454$144_Y
+    new assignment: { } = { }.
+06_verilog.v:453: Warning: Range select [95:64] out of bounds on signal `\din_value_aggregated_swapped': Setting all 32 result bits to undef.
+06_verilog.v:453: Warning: Range select out of bounds on signal `\relative_addr': Setting result bit to undef.
+06_verilog.v:453: Warning: Ignoring assignment to constant bits:
+    old assignment: 32'x = $ternary$06_verilog.v:453$146_Y
+    new assignment: { } = { }.
+06_verilog.v:454: Warning: Range select [127:96] out of bounds on signal `\din_value_aggregated_swapped': Setting all 32 result bits to undef.
+06_verilog.v:454: Warning: Range select out of bounds on signal `\relative_addr': Setting result bit to undef.
+06_verilog.v:454: Warning: Ignoring assignment to constant bits:
+    old assignment: 32'x = $ternary$06_verilog.v:454$148_Y
+    new assignment: { } = { }.
+Generating RTLIL representation for module `\BRAM_MEMORY_CORE_SMALL'.
+06_verilog.v:618: ERROR: Can not open file `array.mem` for \$readmemb.

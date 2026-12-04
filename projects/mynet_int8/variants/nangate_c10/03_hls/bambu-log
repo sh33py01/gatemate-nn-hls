@@ -1,0 +1,711 @@
+ ==  Bambu executed with: bambu -v3 -lm --soft-float --compiler=I386_CLANG16 --device=nangate45 --clock-period=10 --experimental-setup=BAMBU-BALANCED-MP --channels-number=2 --memory-allocation-policy=ALL_BRAM --generate-tb=/workspaces/soda-benchmarks/tutorials/pytorch/output/mynet_n8g/forward_kernel_testbench.c --simulate --simulator=VERILATOR --top-fname=forward_kernel /workspaces/soda-benchmarks/tutorials/pytorch/output/mynet_n8g/var_nangate_c10/05.ll /workspaces/soda-benchmarks/tutorials/pytorch/output/mynet_n8g/var_nangate_c10/constraints.xml 
+
+
+********************************************************************************
+                    ____                  _
+                   | __ )  __ _ _ __ ___ | |_   _   _
+                   |  _ \ / _` | '_ ` _ \| '_ \| | | |
+                   | |_) | (_| | | | | | | |_) | |_| |
+                   |____/ \__,_|_| |_| |_|_.__/ \__,_|
+
+********************************************************************************
+                         High-Level Synthesis Tool
+
+                         Politecnico di Milano - DEIB
+                          System Architectures Group
+********************************************************************************
+                Copyright (C) 2004-2024 Politecnico di Milano
+   Version: PandA 2024.10 - Revision c2ba6936ca2ed63137095fea0b630a1c66e20e63
+
+Parameters parsed in 0.00 seconds
+
+Library Name     : STD_FU
+  Total cells    : 3
+  - combinational: 0
+  - others: 3
+
+Library Name     : STD_FU
+  Total cells    : 10
+  - combinational: 0
+  - others: 10
+
+Library Name     : STD_FU
+  Total cells    : 33
+  - combinational: 0
+  - others: 33
+
+Library Name     : STD_FU
+  Total cells    : 8
+  - combinational: 0
+  - others: 8
+
+Library Name     : STD_FU
+  Total cells    : 56
+  - combinational: 0
+  - others: 56
+
+Library Name     : STD_FU
+  Total cells    : 1
+  - combinational: 0
+  - others: 1
+
+Library Name     : CS_COMPONENT
+  Total cells    : 16
+  - combinational: 0
+  - others: 16
+
+Library Name     : STD_FU
+  Total cells    : 2
+  - combinational: 0
+  - others: 2
+
+Library Name     : STD_FU
+  Total cells    : 0
+  - combinational: 0
+  - others: 0
+
+Library Name     : STD_FU
+  Total cells    : 3
+  - combinational: 0
+  - others: 3
+
+Library Name     : STD_FU
+  Total cells    : 21
+  - combinational: 0
+  - others: 21
+
+Library Name     : STD
+  Total cells    : 20
+  - combinational: 0
+  - others: 20
+
+Library Name     : STD_COMMON
+  Total cells    : 66
+  - combinational: 0
+  - others: 66
+
+Library Name     : STD_FU
+  Total cells    : 10
+  - combinational: 0
+  - others: 10
+
+Library Name     : STD_PC
+  Total cells    : 16
+  - combinational: 0
+  - others: 16
+
+Library Name     : STD_SOFT_FLOAT
+  Total cells    : 2
+  - combinational: 0
+  - others: 2
+
+Library Name     : STD
+  Total cells    : 98
+  - combinational: 0
+  - others: 98
+
+Library Name     : STD_FU
+  Total cells    : 2
+  - combinational: 0
+  - others: 2
+
+Library Name     : STD_FU
+  Total cells    : 9
+  - combinational: 0
+  - others: 9
+
+Library Name     : WBWrapper
+  Total cells    : 12
+  - combinational: 0
+  - others: 12
+
+Library Name     : STD_FU
+  Total cells    : 23
+  - combinational: 0
+  - others: 23
+
+Library Name     : STD_DATAFLOW
+  Total cells    : 1
+  - combinational: 0
+  - others: 1
+
+Available devices:
+ - 5CSEMA5F31C6
+ - 5SGXEA7N2F45C1
+ - EP2C70F896C6
+ - EP2C70F896C6-R
+ - EP4SGX530KH40C2
+ - LFE335EA8FN484C
+ - LFE5U85F8BG756C
+ - LFE5UM85F8BG756C
+ - asap7-BC
+ - asap7-TC
+ - asap7-WC
+ - nangate45
+ - nx1h140tsp
+ - nx1h35S
+ - nx2h540tsc
+ - xc4vlx100-10ff1513
+ - xc5vlx110t-1ff1136
+ - xc5vlx330t-2ff1738
+ - xc5vlx50-3ff1153
+ - xc6vlx240t-1ff1156
+ - xc7a100t-1csg324-VVD
+ - xc7vx330t-1ffg1157
+ - xc7vx485t-2ffg1761-VVD
+ - xc7vx690t-3ffg1930-VVD
+ - xc7z020-1clg484
+ - xc7z020-1clg484-VVD
+ - xc7z020-1clg484-YOSYS-VVD
+ - xc7z045-2ffg900-VVD
+ - xcku060-3ffva1156-VVD
+ - xcu280-2Lfsvh2892-VVD
+ - xcu55c-2Lfsvh2892-VVD
+Library Name     : STD_FU
+  Total cells    : 4335
+  - combinational: 0
+  - others: 4335
+
+warning: overriding the module target triple with i386-unknown-linux-gnu [-Woverride-module]
+1 warning generated.
+warning: overriding the module target triple with i386-unknown-linux-gnu [-Woverride-module]
+1 warning generated.
+Warning: Missing XML module architecture file.
+/opt/clang-16/lib/clang/16/include
+/usr/local/include
+/usr/include/x86_64-linux-gnu
+/usr/include
+
+
+  Analyzing function forward_kernel
+    Parameter @500073 P0
+    Interface specification:
+      Parameter : P0
+      Protocol  : default
+      Direction : IN
+      Bundle    : P0
+      Bitwidth  : 32
+      Alignment : 4
+    Parameter @500074 P1
+    Interface specification:
+      Parameter : P1
+      Protocol  : default
+      Direction : IN
+      Bundle    : P1
+      Bitwidth  : 32
+      Alignment : 4
+  Analyzed function forward_kernel
+  Bit Value Opt: plus_expr optimized, nbits = 5
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: mult_expr/widen_mult_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 5
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 6
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: mult_expr/widen_mult_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 5
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 6
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 5
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: mult_expr/widen_mult_expr optimized, nbits = 1
+  Bit Value Opt: mult_expr/widen_mult_expr optimized, nbits = 2
+  Bit Value Opt: mult_expr/widen_mult_expr optimized, nbits = 1
+  Bit Value Opt: mult_expr/widen_mult_expr optimized, nbits = 3
+  Bit Value Opt: mult_expr/widen_mult_expr optimized, nbits = 3
+  Bit Value Opt: mult_expr/widen_mult_expr optimized, nbits = 2
+  Bit Value Opt: mult_expr/widen_mult_expr optimized, nbits = 3
+  Bit Value Opt: mult_expr/widen_mult_expr optimized, nbits = 3
+  Bit Value Opt: mult_expr/widen_mult_expr optimized, nbits = 1
+  Bit Value Opt: mult_expr/widen_mult_expr optimized, nbits = 1
+  Bit Value Opt: mult_expr/widen_mult_expr optimized, nbits = 1
+  Bit Value Opt: mult_expr/widen_mult_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: mult_expr/widen_mult_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: mult_expr/widen_mult_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 5
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: minus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 5
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 4
+  Bit Value Opt: bit_and_expr optimized, nbits = 4
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+
+  Functions to be synthesized:
+    forward_kernel
+
+
+  Memory allocation information:
+  Sparse memory alignment set to 16384 bytes
+    Internal variable: internal_500150 - 500150 - internal_500150 in function forward_kernel
+      Id: 500150
+      Base Address: 16384
+      Size: 2048
+      Is a private memory
+      Number of functions in which is used: 1
+      Maximum number of references per function: 2
+      Maximum number of loads per function: 1
+    Internal variable: internal_500190 - 500190 - internal_500190 in function forward_kernel
+      Id: 500190
+      Base Address: 16384
+      Size: 2592
+      Is a private memory
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+    Internal variable: __constant_80xi32 - 500294 - __constant_80xi32 in function forward_kernel
+      Id: 500294
+      Base Address: 16384
+      Size: 320
+      Is a private memory
+      Is a Read Only Memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 2
+      Maximum number of loads per function: 2
+    Internal variable: internal_500420 - 500420 - internal_500420 in function forward_kernel
+      Id: 500420
+      Base Address: 16384
+      Size: 5760
+      Is a private memory
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+    Internal variable: internal_500490 - 500490 - internal_500490 in function forward_kernel
+      Id: 500490
+      Base Address: 16384
+      Size: 12800
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 6
+      Maximum number of loads per function: 5
+    Internal variable: internal_500645 - 500645 - internal_500645 in function forward_kernel
+      Id: 500645
+      Base Address: 16384
+      Size: 50
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 30
+      Maximum number of loads per function: 5
+    Internal variable: internal_500777 - 500777 - internal_500777 in function forward_kernel
+      Id: 500777
+      Base Address: 16384
+      Size: 12800
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 30
+      Maximum number of loads per function: 25
+    Internal variable: internal_500904 - 500904 - internal_500904 in function forward_kernel
+      Id: 500904
+      Base Address: 16384
+      Size: 5120
+      Is a private memory
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+    Internal variable: internal_501546 - 501546 - internal_501546 in function forward_kernel
+      Id: 501546
+      Base Address: 16384
+      Size: 1024
+      Is a private memory
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+    Internal variable: internal_502314 - 502314 - internal_502314 in function forward_kernel
+      Id: 502314
+      Base Address: 16384
+      Size: 1024
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 2
+      Maximum number of loads per function: 1
+    Internal variable: internal_502337 - 502337 - internal_502337 in function forward_kernel
+      Id: 502337
+      Base Address: 16384
+      Size: 1024
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 4
+      Maximum number of loads per function: 2
+    Internal variable: internal_502363 - 502363 - internal_502363 in function forward_kernel
+      Id: 502363
+      Base Address: 16384
+      Size: 1024
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 2
+      Maximum number of loads per function: 1
+    Internal variable: internal_502401 - 502401 - internal_502401 in function forward_kernel
+      Id: 502401
+      Base Address: 16384
+      Size: 256
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 2
+      Maximum number of loads per function: 1
+    Internal variable: __constant_256x8xi8 - 502420 - __constant_256x8xi8 in function forward_kernel
+      Id: 502420
+      Base Address: 16384
+      Size: 2048
+      Is a private memory
+      Is a Read Only Memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 8
+      Maximum number of loads per function: 8
+    Internal variable: internal_502974 - 502974 - internal_502974 in function forward_kernel
+      Id: 502974
+      Base Address: 16384
+      Size: 4096
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 16
+      Maximum number of loads per function: 8
+    Internal variable: internal_503119 - 503119 - internal_503119 in function forward_kernel
+      Id: 503119
+      Base Address: 16384
+      Size: 512
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 2
+      Maximum number of loads per function: 1
+    Internal variable: internal_503150 - 503150 - internal_503150 in function forward_kernel
+      Id: 503150
+      Base Address: 16384
+      Size: 4096
+      Is a private memory
+      The variable is always accessed with the same data size
+      Number of functions in which is used: 1
+      Maximum number of references per function: 16
+      Maximum number of loads per function: 8
+    Internal variable: internal_504031 - 504031 - internal_504031 in function forward_kernel
+      Id: 504031
+      Base Address: 16384
+      Size: 8
+      Is a private memory
+      Number of functions in which is used: 1
+      Maximum number of references per function: 3
+      Maximum number of loads per function: 1
+Warning: This function uses unknown addresses: forward_kernel
+    BRAM bitsize: 32
+    Spec may not exploit DATA bus width
+    Spec accesses data having an address unknown at compile time
+    Internal data is not externally accessible
+    DATA bus bitsize: 64
+    ADDRESS bus bitsize: 32
+    SIZE bus bitsize: 7
+    Internally allocated memory (no private memories): 0
+    Internally allocated memory: 56602
+  Time to perform memory allocation: 0.00 seconds
+
+
+  Module allocation information for function forward_kernel:
+    Number of complex operations: 193
+    Number of complex operations: 193
+  Time to perform module allocation: 0.22 seconds
+
+
+  Scheduling Information of function forward_kernel:
+    Number of control steps: 122
+    Minimum slack: 0.48495626256362812
+    Estimated max frequency (MHz): 105.09673182747018
+  Time to perform scheduling: 0.15 seconds
+
+  Number of function call sites = 0
+
+  State Transition Graph Information of function forward_kernel:
+    Number of operations: 1776
+    Number of basic blocks: 25
+    Number of states: 122
+    Done port is registered
+  Time to perform creation of STG: 0.01 seconds
+
+
+  Easy binding information for function forward_kernel:
+    Bound operations:521/1776
+  Time to perform easy binding: 0.01 seconds
+
+
+  Storage Value Information of function forward_kernel:
+    Number of storage values inserted: 515
+  Time to compute storage value information: 0.00 seconds
+
+  Slack computed in 0.01 seconds
+  Weight computation completed in 0.11 seconds
+  False-loop computation completed in 0.05 seconds
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_0 with 2 vertices
+  cdfc mux estimation 3 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_1 with 3 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_3 with 2 vertices
+  cdfc mux estimation 29 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_7 with 27 vertices
+  cdfc mux estimation 33 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_8 with 34 vertices
+  cdfc mux estimation 2 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_17 with 3 vertices
+  cdfc mux estimation 4 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_4 with 6 vertices
+  cdfc mux estimation 50 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_5 with 30 vertices
+  cdfc mux estimation 31 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_6 with 30 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_9 with 2 vertices
+  cdfc mux estimation 4 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_10 with 4 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_11 with 2 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_12 with 2 vertices
+  cdfc mux estimation 6 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_13 with 8 vertices
+  cdfc mux estimation 20 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_14 with 16 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_15 with 2 vertices
+  cdfc mux estimation 20 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_16 with 16 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_DISTRAM_NN_SDS_2 with 2 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_BMEMORY_CTRLN_486 with 2 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_ui_mult_expr_FU_32_32_32_0_583 with 2 vertices
+  cdfc mux estimation 39 -- Number of cliques covering the graph: 2 forward_kernel_ui_mult_expr_FU_16_16_16_0_582 with 27 vertices
+  cdfc mux estimation 28 -- Number of cliques covering the graph: 5 forward_kernel_plus_expr_FU_32_32_32_514 with 19 vertices
+  cdfc mux estimation 185 -- Number of cliques covering the graph: 6 forward_kernel_ui_plus_expr_FU_32_32_32_591 with 136 vertices
+  cdfc mux estimation 40 -- Number of cliques covering the graph: 4 forward_kernel_plus_expr_FU_16_16_16_513 with 24 vertices
+  cdfc mux estimation 2 -- Number of cliques covering the graph: 4 forward_kernel_mult_expr_FU_8_8_8_0_512 with 5 vertices
+  cdfc mux estimation 16 -- Number of cliques covering the graph: 2 forward_kernel_ui_mult_expr_FU_8_8_8_0_584 with 10 vertices
+  Iteration 0 completed in 0.21 seconds
+
+  Register binding information for function forward_kernel:
+    Register allocation algorithm obtains a sub-optimal result: 463 registers(LB:80)
+  Time to perform register binding: 0.10 seconds
+
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_0 with 2 vertices
+  cdfc mux estimation 3 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_1 with 3 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_3 with 2 vertices
+  cdfc mux estimation 25 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_7 with 27 vertices
+  cdfc mux estimation 33 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_8 with 34 vertices
+  cdfc mux estimation 2 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_17 with 3 vertices
+  cdfc mux estimation 4 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_4 with 6 vertices
+  cdfc mux estimation 50 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_5 with 30 vertices
+  cdfc mux estimation 29 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_6 with 30 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_9 with 2 vertices
+  cdfc mux estimation 4 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_10 with 4 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_11 with 2 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_12 with 2 vertices
+  cdfc mux estimation 6 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_13 with 8 vertices
+  cdfc mux estimation 20 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_14 with 16 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_15 with 2 vertices
+  cdfc mux estimation 16 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_SDS_16 with 16 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_ARRAY_1D_STD_DISTRAM_NN_SDS_2 with 2 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_BMEMORY_CTRLN_486 with 2 vertices
+  cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_ui_mult_expr_FU_32_32_32_0_583 with 2 vertices
+  cdfc mux estimation 42 -- Number of cliques covering the graph: 2 forward_kernel_ui_mult_expr_FU_16_16_16_0_582 with 27 vertices
+  cdfc mux estimation 28 -- Number of cliques covering the graph: 5 forward_kernel_plus_expr_FU_32_32_32_514 with 19 vertices
+  cdfc mux estimation 185 -- Number of cliques covering the graph: 6 forward_kernel_ui_plus_expr_FU_32_32_32_591 with 136 vertices
+  cdfc mux estimation 40 -- Number of cliques covering the graph: 4 forward_kernel_plus_expr_FU_16_16_16_513 with 24 vertices
+  cdfc mux estimation 2 -- Number of cliques covering the graph: 4 forward_kernel_mult_expr_FU_8_8_8_0_512 with 5 vertices
+  cdfc mux estimation 16 -- Number of cliques covering the graph: 2 forward_kernel_ui_mult_expr_FU_8_8_8_0_584 with 10 vertices
+  Iteration 1 completed in 0.20 seconds
+  Clique covering computation completed in 0.51 seconds
+
+  Module binding information for function forward_kernel:
+    Number of modules instantiated: 1411
+    Number of performance conflicts: 422
+    Estimated resources area (no Muxes and address logic): 3323857
+    Estimated area of MUX21: 318663.66666666663
+    Total estimated area: 3642520.6666666665
+    Estimated number of DSPs: 0
+  Time to perform module binding: 0.70 seconds
+
+
+  Register binding information for function forward_kernel:
+    Register allocation algorithm obtains a sub-optimal result: 463 registers(LB:80)
+  Time to perform register binding: 0.11 seconds
+
+
+  Connection Binding Information for function forward_kernel:
+    Number of allocated multiplexers (2-to-1 equivalent): 570
+    Total number of bit-level multiplexers: 12684
+  Time to perform interconnection binding: 0.03 seconds
+
+  Total number of flip-flops in function forward_kernel: 11092
+[0m .:: Creating Generic Bash Backend Flow ::.
+  C-based testbench generation for function forward_kernel
+  Prepared testbench
+
+  Summary of resources:
+     - ADDRESS_DECODING_LOGIC_NN: 6
+     - ARRAY_1D_STD_BRAM_NN: 6
+     - ARRAY_1D_STD_BRAM_NN_SDS: 11
+     - ARRAY_1D_STD_BRAM_NN_SDS_BASE: 11
+     - ARRAY_1D_STD_BRAM_NN_SP: 6
+     - ARRAY_1D_STD_DISTRAM_NN_SDS: 1
+     - ASSIGN_SIGNED_FU: 3
+     - ASSIGN_UNSIGNED_FU: 33
+     - BMEMORY_CTRLN: 1
+     - BRAM_MEMORY_CORE_SMALL: 6
+     - BRAM_MEMORY_NN_CORE: 6
+     - IIdata_converter_FU: 132
+     - IUdata_converter_FU: 60
+     - MUX_GATE: 570
+     - STD_DP_BRAM: 11
+     - STD_NRNW_BRAM_GEN: 11
+     - STD_NRNW_BRAM_XOR: 11
+     - STD_NR_BRAM: 11
+     - STD_SP_BRAM: 11
+     - STD_SP_BRAMFW: 11
+     - TRUE_DUAL_PORT_BYTE_ENABLING_RAM: 6
+     - UIdata_converter_FU: 97
+     - UUdata_converter_FU: 301
+     - addr_expr_FU: 18
+     - bit_and_expr_FU: 27
+     - bit_ior_concat_expr_FU: 25
+     - cond_expr_FU: 1
+     - constant_value: 122
+     - lshift_expr_FU: 32
+     - lt_expr_FU: 1
+     - max_expr_FU: 13
+     - min_expr_FU: 13
+     - minus_expr_FU: 1
+     - mult_expr_FU: 4
+     - multi_read_cond_FU: 6
+     - plus_expr_FU: 10
+     - read_cond_FU: 6
+     - register_SE: 365
+     - register_STD: 98
+     - rshift_expr_FU: 47
+     - ternary_plus_expr_FU: 3
+     - truth_and_expr_FU: 8
+     - truth_not_expr_FU: 7
+     - ui_bit_and_expr_FU: 60
+     - ui_bit_ior_concat_expr_FU: 62
+     - ui_bit_ior_expr_FU: 51
+     - ui_eq_expr_FU: 14
+     - ui_lshift_expr_FU: 228
+     - ui_minus_expr_FU: 3
+     - ui_mult_expr_FU: 5
+     - ui_ne_expr_FU: 5
+     - ui_negate_expr_FU: 3
+     - ui_plus_expr_FU: 8
+     - ui_pointer_plus_expr_FU: 172
+     - ui_rshift_expr_FU: 108
+     - ui_ternary_plus_expr_FU: 5
+Compiling libmdpi.so
+Compiling 05.ll
+Compiling mdpi_driver.cpp
+Compiling mdpi_wrapper.cpp
+Compiling testbench forward_kernel_testbench.c
+clang-16: warning: -lm: 'linker' input unused [-Wunused-command-line-argument]
+clang-16: warning: -lm: 'linker' input unused [-Wunused-command-line-argument]
+clang-16: warning: argument unused during compilation: '-isystem /opt/panda/share/panda/libmdpi/include' [-Wunused-command-line-argument]
+warning: overriding the module target triple with i386-unknown-linux-gnu [-Woverride-module]
+clang-16: warning: -lm: 'linker' input unused [-Wunused-command-line-argument]
+1 warning generated.
+Linking libmdpi_driver.so
+Linking testbench
+make: Entering directory '/workspaces/soda-benchmarks/tutorials/pytorch/output/mynet_n8g/var_nangate_c10/HLS_output/beh_sim/verilator_obj'
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation     -Os -c -o sim_main.o HLS_output/beh_sim/sim_main.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation     -Os -c -o verilated.o /usr/share/verilator/include/verilated.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation     -Os -c -o verilated_dpi.o /usr/share/verilator/include/verilated_dpi.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation     -Os -c -o verilated_threads.o /usr/share/verilator/include/verilated_threads.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation     -Os -c -o Vbambu_testbench.o Vbambu_testbench.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation     -Os -c -o Vbambu_testbench___024root__DepSet_h7321823f__0.o Vbambu_testbench___024root__DepSet_h7321823f__0.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation     -Os -c -o Vbambu_testbench___024root__DepSet_hb4350c9a__0.o Vbambu_testbench___024root__DepSet_hb4350c9a__0.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation     -Os -c -o Vbambu_testbench___024root__DepSet_hb4350c9a__1.o Vbambu_testbench___024root__DepSet_hb4350c9a__1.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation     -Os -c -o Vbambu_testbench___024root__DepSet_hb4350c9a__2.o Vbambu_testbench___024root__DepSet_hb4350c9a__2.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation     -Os -c -o Vbambu_testbench__Dpi.o Vbambu_testbench__Dpi.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation      -c -o Vbambu_testbench___024root__Slow.o Vbambu_testbench___024root__Slow.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation      -c -o Vbambu_testbench___024root__DepSet_h7321823f__0__Slow.o Vbambu_testbench___024root__DepSet_h7321823f__0__Slow.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation      -c -o Vbambu_testbench___024root__DepSet_hb4350c9a__0__Slow.o Vbambu_testbench___024root__DepSet_hb4350c9a__0__Slow.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation      -c -o Vbambu_testbench___024root__DepSet_hb4350c9a__1__Slow.o Vbambu_testbench___024root__DepSet_hb4350c9a__1__Slow.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation      -c -o Vbambu_testbench___024unit__Slow.o Vbambu_testbench___024unit__Slow.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation      -c -o Vbambu_testbench___024unit__DepSet_he63e5f61__0__Slow.o Vbambu_testbench___024unit__DepSet_he63e5f61__0__Slow.cpp
+g++  -I.  -MMD -I/usr/share/verilator/include -I/usr/share/verilator/include/vltstd -DVM_COVERAGE=0 -DVM_SC=0 -DVM_TRACE=0 -DVM_TRACE_FST=0 -DVM_TRACE_VCD=0 -faligned-new -fcf-protection=none -Wno-bool-operation -Wno-sign-compare -Wno-uninitialized -Wno-unused-but-set-variable -Wno-unused-parameter -Wno-unused-variable -Wno-shadow  -fstrict-aliasing -DVCD_OUT_DIR=HLS_output/simulation      -c -o Vbambu_testbench__Syms.o Vbambu_testbench__Syms.cpp
+echo "" > Vbambu_testbench__ALL.verilator_deplist.tmp
+Archive ar -rcs Vbambu_testbench__ALL.a Vbambu_testbench.o Vbambu_testbench___024root__DepSet_h7321823f__0.o Vbambu_testbench___024root__DepSet_hb4350c9a__0.o Vbambu_testbench___024root__DepSet_hb4350c9a__1.o Vbambu_testbench___024root__DepSet_hb4350c9a__2.o Vbambu_testbench__Dpi.o Vbambu_testbench___024root__Slow.o Vbambu_testbench___024root__DepSet_h7321823f__0__Slow.o Vbambu_testbench___024root__DepSet_hb4350c9a__0__Slow.o Vbambu_testbench___024root__DepSet_hb4350c9a__1__Slow.o Vbambu_testbench___024unit__Slow.o Vbambu_testbench___024unit__DepSet_he63e5f61__0__Slow.o Vbambu_testbench__Syms.o
+g++    sim_main.o verilated.o verilated_dpi.o verilated_threads.o Vbambu_testbench__ALL.a   HLS_output/beh_sim/libmdpi.so HLS_output/beh_sim/libmdpi.so  -pthread -lpthread -latomic   -o Vbambu_testbench
+rm Vbambu_testbench__ALL.verilator_deplist.tmp
+make: Leaving directory '/workspaces/soda-benchmarks/tutorials/pytorch/output/mynet_n8g/var_nangate_c10/HLS_output/beh_sim/verilator_obj'
+Launch user testbench with args: 
+MDPI driver: Memory size for parameter 0 set to 1024 bytes.
+MDPI driver: Memory size for parameter 1 set to 8 bytes.
+MDPI driver: Address 0xFFBF1544 mapped at 0x40000000 (1024 bytes)
+MDPI driver: Address 0xFFBF1538 mapped at 0x40000400 (8 bytes)
+MDPI driver: Pointer parameter 0xFFBF1544 mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFBF1538 mapped at 0x40000400
+RTL_OUT 634 103
+Results file: results.txt
+Reset active: LOW
+Sim: Testbench returned: 0
+- HLS_output/simulation/bambu_testbench.v:302: Verilog $finish
+File "results.txt" opened
+Run 1 execution time 57707 cycles;
+  Total cycles             : 57707 cycles
+  Number of executions     : 1
+  Average execution        : 57707 cycles

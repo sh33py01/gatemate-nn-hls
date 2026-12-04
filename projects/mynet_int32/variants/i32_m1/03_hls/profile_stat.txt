@@ -1,0 +1,5961 @@
+
+5. Printing statistics.
+
+=== $paramod\constant_value\BITSIZE_out1=s32'00000000000000000000000000000001\value=1'0 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        1 wire bits
+        1 public wires
+        1 public wire bits
+        1 ports
+        1 port bits
+
+=== $paramod$cbf7f134c26d23bbb816c33e4a22376abe3a876a\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        8 wire bits
+        1 public wires
+        8 public wire bits
+        1 ports
+        8 port bits
+
+=== $paramod$c39463a5e329c1d73cf408bbc0cd8ca9346b920b\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        4 wire bits
+        1 public wires
+        4 public wire bits
+        1 ports
+        4 port bits
+
+=== $paramod$a8ba4303ab2ab1377883d0904d612ecd84e6bc69\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        5 wire bits
+        1 public wires
+        5 public wire bits
+        1 ports
+        5 port bits
+
+=== $paramod$346f410f5cdf1d2b41ccd84b761e8f3cd85f487a\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        6 wire bits
+        1 public wires
+        6 public wire bits
+        1 ports
+        6 port bits
+
+=== $paramod$35255290fe1251b47bba1e98ec802b9d3c4f5f79\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        8 wire bits
+        1 public wires
+        8 public wire bits
+        1 ports
+        8 port bits
+
+=== $paramod$2159bb21d504b6960a77dcc8902d312b82cf6814\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        9 wire bits
+        1 public wires
+        9 public wire bits
+        1 ports
+        9 port bits
+
+=== $paramod$c2e6dd8d8880aaebc6f620b776d30be1528bd751\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       12 wire bits
+        1 public wires
+       12 public wire bits
+        1 ports
+       12 port bits
+
+=== $paramod$8d156137434d0f08d820d0d35986e940e3d9a586\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        9 wire bits
+        1 public wires
+        9 public wire bits
+        1 ports
+        9 port bits
+
+=== $paramod$9e2dc9c0c2b5e3fcc61923485689944fb7818b95\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        9 wire bits
+        1 public wires
+        9 public wire bits
+        1 ports
+        9 port bits
+
+=== $paramod$8ad395c14b20d875357cfab78f86438257268c25\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        4 wire bits
+        1 public wires
+        4 public wire bits
+        1 ports
+        4 port bits
+
+=== $paramod$66092f923e950aacb67b4aa98bc5339b1163be6d\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        8 wire bits
+        1 public wires
+        8 public wire bits
+        1 ports
+        8 port bits
+
+=== $paramod$9e068765c0c35836900550ca864fcb853b741562\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        5 wire bits
+        1 public wires
+        5 public wire bits
+        1 ports
+        5 port bits
+
+=== $paramod$36ce9b7d35b4f1e3d7f24602b0204a6f7edd88d7\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       10 wire bits
+        1 public wires
+       10 public wire bits
+        1 ports
+       10 port bits
+
+=== $paramod$30e7708cc2366d0393e38e123243fd20ff5e7bd2\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        5 wire bits
+        1 public wires
+        5 public wire bits
+        1 ports
+        5 port bits
+
+=== $paramod$200ec4a854461caeb2edc6095273b5b851bbfbdb\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        3 wire bits
+        1 public wires
+        3 public wire bits
+        1 ports
+        3 port bits
+
+=== $paramod$22e2baa4a1bf20aebea83f63469185c3c8c7547b\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        4 wire bits
+        1 public wires
+        4 public wire bits
+        1 ports
+        4 port bits
+
+=== $paramod$db41a743c6a7afb05684393c4acd2f690e74e858\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       13 wire bits
+        1 public wires
+       13 public wire bits
+        1 ports
+       13 port bits
+
+=== $paramod$c534c0c43cc6209a7910b638536476900ef70928\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        4 wire bits
+        1 public wires
+        4 public wire bits
+        1 ports
+        4 port bits
+
+=== $paramod$471d7317bc6108b15d03af13e558246d3c55afa1\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        7 wire bits
+        1 public wires
+        7 public wire bits
+        1 ports
+        7 port bits
+
+=== $paramod$51f32c29f13d36f63f949c527e81e917a5e94bc0\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        9 wire bits
+        1 public wires
+        9 public wire bits
+        1 ports
+        9 port bits
+
+=== $paramod$80c0ec2ede5446ed1cf583dc0eca4f2bd1cf1f58\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        8 wire bits
+        1 public wires
+        8 public wire bits
+        1 ports
+        8 port bits
+
+=== $paramod$1832814b11b8e26bc966785939bc08e4aec65e41\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        9 wire bits
+        1 public wires
+        9 public wire bits
+        1 ports
+        9 port bits
+
+=== $paramod$8eef565c484191fa60acc9219d0dbf17a8049f5d\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        7 wire bits
+        1 public wires
+        7 public wire bits
+        1 ports
+        7 port bits
+
+=== $paramod$6e37fe2f223807473d4ae6b034d13e94d074c07c\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        2 wire bits
+        1 public wires
+        2 public wire bits
+        1 ports
+        2 port bits
+
+=== $paramod$31377c15e065a4408eb9d0409cb4778b9f7b4bc1\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        3 wire bits
+        1 public wires
+        3 public wire bits
+        1 ports
+        3 port bits
+
+=== $paramod$a14ab04785bd4fc3bd09a07c9a6977c20bb0b142\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        4 wire bits
+        1 public wires
+        4 public wire bits
+        1 ports
+        4 port bits
+
+=== $paramod$af05bcd9fbaef4c73f1f976e99e22e8f5d51bf81\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        5 wire bits
+        1 public wires
+        5 public wire bits
+        1 ports
+        5 port bits
+
+=== $paramod$898106cc6b0ac2b367efc6c4508c4023b5e9a1d5\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        9 wire bits
+        1 public wires
+        9 public wire bits
+        1 ports
+        9 port bits
+
+=== $paramod$cfdbf5176767facef232de3fcabe02d4276811c6\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        6 wire bits
+        1 public wires
+        6 public wire bits
+        1 ports
+        6 port bits
+
+=== $paramod$10d669d14f4cd518cfcf7d6ea78907c8cdb81bb4\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        4 wire bits
+        1 public wires
+        4 public wire bits
+        1 ports
+        4 port bits
+
+=== $paramod$377dfa95f9152ea67c5616f95e3d8049e52c4e1c\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        3 wire bits
+        1 public wires
+        3 public wire bits
+        1 ports
+        3 port bits
+
+=== $paramod$68e21b922d35df422b8637e461c9b16753d90a1f\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        4 wire bits
+        1 public wires
+        4 public wire bits
+        1 ports
+        4 port bits
+
+=== $paramod$cc69513191db2877fdb9ba7f1300d88d9183aecb\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        8 wire bits
+        1 public wires
+        8 public wire bits
+        1 ports
+        8 port bits
+
+=== $paramod$d91192ea49ba5c5045ed122f17c8a5e6578fff66\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        8 wire bits
+        1 public wires
+        8 public wire bits
+        1 ports
+        8 port bits
+
+=== $paramod$7831458411b0b97b5acbddb0a5a3c5e6f23fb390\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        8 wire bits
+        1 public wires
+        8 public wire bits
+        1 ports
+        8 port bits
+
+=== $paramod$d700cfc7474227edbdb5d05be95998e1b8d32437\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        6 wire bits
+        1 public wires
+        6 public wire bits
+        1 ports
+        6 port bits
+
+=== $paramod$ecab3637654a61270fa44fd07a178e6bf9b439e0\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        4 wire bits
+        1 public wires
+        4 public wire bits
+        1 ports
+        4 port bits
+
+=== $paramod$f1f4f50adec82ae8af50677b34dde29b99e43377\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        8 wire bits
+        1 public wires
+        8 public wire bits
+        1 ports
+        8 port bits
+
+=== $paramod$ed0dab909f31a0f41fb83974042e3c4e8d190592\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        9 wire bits
+        1 public wires
+        9 public wire bits
+        1 ports
+        9 port bits
+
+=== $paramod$8372e39439a77a31b7180698a9c898bb9fa1dae8\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        6 wire bits
+        1 public wires
+        6 public wire bits
+        1 ports
+        6 port bits
+
+=== $paramod$9a57d83e04ebd57890bf8fb376d1ef0e2eb0bb45\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        7 wire bits
+        1 public wires
+        7 public wire bits
+        1 ports
+        7 port bits
+
+=== $paramod$f672e1050d024a1df4700c068a0c471c555d995e\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       10 wire bits
+        1 public wires
+       10 public wire bits
+        1 ports
+       10 port bits
+
+=== $paramod$1277c8d676336a5744466088f2c145f704c705ed\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       11 wire bits
+        1 public wires
+       11 public wire bits
+        1 ports
+       11 port bits
+
+=== $paramod$9874539181a5e7d23c6fa84a9c02f7d25eb1caea\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       12 wire bits
+        1 public wires
+       12 public wire bits
+        1 ports
+       12 port bits
+
+=== $paramod$7c5c8122cc300185632693528fbde5f10a9e8eb1\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        5 wire bits
+        1 public wires
+        5 public wire bits
+        1 ports
+        5 port bits
+
+=== $paramod$89eab28fc0bd40a94e46aa5fedc13a974c0071e6\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       13 wire bits
+        1 public wires
+       13 public wire bits
+        1 ports
+       13 port bits
+
+=== $paramod$7fab82333decaee98679434fa6f4eebc2d3bb7a3\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       14 wire bits
+        1 public wires
+       14 public wire bits
+        1 ports
+       14 port bits
+
+=== $paramod$f5ea35b57c82ae142c2a6bbb0673b2ac157ee482\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       22 wire bits
+        1 public wires
+       22 public wire bits
+        1 ports
+       22 port bits
+
+=== $paramod$a27e8087d6d42d9300d458b9bf5052c394e85947\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       22 wire bits
+        1 public wires
+       22 public wire bits
+        1 ports
+       22 port bits
+
+=== $paramod$3a16599c15b80c70ec24377b6208213a5ac8dd34\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       22 wire bits
+        1 public wires
+       22 public wire bits
+        1 ports
+       22 port bits
+
+=== $paramod$d16cb8725026468d9c015269a89ca88feb19f7aa\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       19 wire bits
+        1 public wires
+       19 public wire bits
+        1 ports
+       19 port bits
+
+=== $paramod$f03c4e65111da57e528a6d808a094190378c7167\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       20 wire bits
+        1 public wires
+       20 public wire bits
+        1 ports
+       20 port bits
+
+=== $paramod$00a4aee8f3497eb6ccfcd4ea09e6a5fbc03feef1\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       22 wire bits
+        1 public wires
+       22 public wire bits
+        1 ports
+       22 port bits
+
+=== $paramod$742271240ba16d3db2d0dc65a112cc24af1e78fc\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       31 wire bits
+        1 public wires
+       31 public wire bits
+        1 ports
+       31 port bits
+
+=== $paramod$29372535b1d38b155f82f0ada23885a1859b15a4\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       32 wire bits
+        1 public wires
+       32 public wire bits
+        1 ports
+       32 port bits
+
+=== $paramod$e03d3161de9a29083bcb01932cc7b853203f53c0\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       11 wire bits
+        1 public wires
+       11 public wire bits
+        1 ports
+       11 port bits
+
+=== $paramod$6d7b52bf37eaa3f82ae866b65f5b42d2729f2a89\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       31 wire bits
+        1 public wires
+       31 public wire bits
+        1 ports
+       31 port bits
+
+=== $paramod$1a4309d654349cbda8923c3e006da1cd2d9f72f0\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       29 wire bits
+        1 public wires
+       29 public wire bits
+        1 ports
+       29 port bits
+
+=== $paramod$d2e1f26c7a453d4b4fccadbecdd387f711898f49\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       30 wire bits
+        1 public wires
+       30 public wire bits
+        1 ports
+       30 port bits
+
+=== $paramod$2146e0e3cf2fb4e09c83da563aea36dd3fdf3459\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       31 wire bits
+        1 public wires
+       31 public wire bits
+        1 ports
+       31 port bits
+
+=== $paramod$60586792ee84e0ca99493313beae33a5b29111c3\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       31 wire bits
+        1 public wires
+       31 public wire bits
+        1 ports
+       31 port bits
+
+=== $paramod$59035894a6cd0145a24d2dfe218e8f637b1d5d6d\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       30 wire bits
+        1 public wires
+       30 public wire bits
+        1 ports
+       30 port bits
+
+=== $paramod$37e0aa8ac05c6167385b8f7e8cb02ae731b7f0fa\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       29 wire bits
+        1 public wires
+       29 public wire bits
+        1 ports
+       29 port bits
+
+=== $paramod$369f0e5bc30963fa1b58b33bc4b2acee72a52dcf\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       31 wire bits
+        1 public wires
+       31 public wire bits
+        1 ports
+       31 port bits
+
+=== $paramod$bceb15beb0a4c0a71d2315e5bedd16ec23a7fde5\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       64 wire bits
+        1 public wires
+       64 public wire bits
+        1 ports
+       64 port bits
+
+=== $paramod$fdf0aea0eedea3c5821396f95b89f8923ab5e44d\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       64 wire bits
+        1 public wires
+       64 public wire bits
+        1 ports
+       64 port bits
+
+=== $paramod\constant_value\BITSIZE_out1=s32'00000000000000000000000000000001\value=1'1 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        1 wire bits
+        1 public wires
+        1 public wire bits
+        1 ports
+        1 port bits
+
+=== $paramod$2c7c77e34706f903a5528d21a76141b02c7d39be\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       64 wire bits
+        1 public wires
+       64 public wire bits
+        1 ports
+       64 port bits
+
+=== $paramod$a77d099c99519e7fee619b7476aebe1066c214f5\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       64 wire bits
+        1 public wires
+       64 public wire bits
+        1 ports
+       64 port bits
+
+=== $paramod$e9cb3daa684ed9831ca9a4748380ec6360c33d26\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       64 wire bits
+        1 public wires
+       64 public wire bits
+        1 ports
+       64 port bits
+
+=== $paramod$c78ff9476117f12d41505574927c933840cc5df6\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       64 wire bits
+        1 public wires
+       64 public wire bits
+        1 ports
+       64 port bits
+
+=== $paramod$338d1c85e5382ec569bc3792466a7593effd3a9d\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        2 wire bits
+        1 public wires
+        2 public wire bits
+        1 ports
+        2 port bits
+
+=== $paramod$ea51d75dd5152dfc5734aa24006e0c8d22aaf039\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+       14 wire bits
+        1 public wires
+       14 public wire bits
+        1 ports
+       14 port bits
+
+=== $paramod$8a01078a8f379acae9563ec7f228672db0a8c759\constant_value ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        1 wires
+        3 wire bits
+        1 public wires
+        3 public wire bits
+        1 ports
+        3 port bits
+
+=== $paramod$b0b63a608f8ff13f57533132ae679045f11a487a\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       33 wire bits
+        2 public wires
+       33 public wire bits
+        2 ports
+       33 port bits
+
+=== $paramod$e71eb4a0273976e97e800942a241600012696ea1\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       65 wire bits
+        2 public wires
+       65 public wire bits
+        2 ports
+       65 port bits
+
+=== $paramod$a01325c5f481d4af3e51e135c9f3a26605638d44\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       40 wire bits
+        2 public wires
+       40 public wire bits
+        2 ports
+       40 port bits
+
+=== $paramod$57930a3a7b515b4d51f25972992bcd076a54461a\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       73 wire bits
+        2 public wires
+       73 public wire bits
+        2 ports
+       73 port bits
+
+=== $paramod$a08efec8f74f33a9e7039e455d6c73ff164a797e\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       12 wire bits
+        2 public wires
+       12 public wire bits
+        2 ports
+       12 port bits
+
+=== $paramod$8d999d2ccd66c4813ffd10cddf24e3a4fa4800a2\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       13 wire bits
+        2 public wires
+       13 public wire bits
+        2 ports
+       13 port bits
+
+=== $paramod$92f10ddf623167eb5335bd9367bbc341b11285bd\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       37 wire bits
+        2 public wires
+       37 public wire bits
+        2 ports
+       37 port bits
+
+=== $paramod$7d2952ea9df9bb27b45fa93151fd6624c3d6ffb5\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       15 wire bits
+        2 public wires
+       15 public wire bits
+        2 ports
+       15 port bits
+
+=== $paramod$a42329889b636a1850c8c63c0c806d245fe821b1\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       15 wire bits
+        2 public wires
+       15 public wire bits
+        2 ports
+       15 port bits
+
+=== $paramod$f9dd7385c19b6b2d065a372c40279877e20d2719\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       95 wire bits
+        2 public wires
+       95 public wire bits
+        2 ports
+       95 port bits
+
+=== $paramod$9749c44212d41855d63845a6e6ba519c32396446\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       94 wire bits
+        2 public wires
+       94 public wire bits
+        2 ports
+       94 port bits
+
+=== $paramod$50af4945c962d343234c3c0cb53fa84d143e0df1\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       93 wire bits
+        2 public wires
+       93 public wire bits
+        2 ports
+       93 port bits
+
+=== $paramod$505e3dff213acb7743af79f1d56ad0a5d9d9548a\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       46 wire bits
+        2 public wires
+       46 public wire bits
+        2 ports
+       46 port bits
+
+=== $paramod$7fa071c106a0d1d45126015ceefd78a741fd561c\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       63 wire bits
+        2 public wires
+       63 public wire bits
+        2 ports
+       63 port bits
+
+=== $paramod$01d2d38093048c7a0d0d549a599f2d7063546743\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       58 wire bits
+        2 public wires
+       58 public wire bits
+        2 ports
+       58 port bits
+
+=== $paramod$7da24dc8df61cb3db874c83642cfd276d9d8e82c\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       61 wire bits
+        2 public wires
+       61 public wire bits
+        2 ports
+       61 port bits
+
+=== $paramod$b705c15808354e555c670db30d2b3286684fde36\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       61 wire bits
+        2 public wires
+       61 public wire bits
+        2 ports
+       61 port bits
+
+=== $paramod$8573d5e7822d1063e5533f5fc1ef11b06e1099b6\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       62 wire bits
+        2 public wires
+       62 public wire bits
+        2 ports
+       62 port bits
+
+=== $paramod$c82a1b88c1abb07e55de323751681abab3d6ddea\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       63 wire bits
+        2 public wires
+       63 public wire bits
+        2 ports
+       63 port bits
+
+=== $paramod$ce9e41174e099caec5c42675666cd9c8ca9559b7\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       72 wire bits
+        2 public wires
+       72 public wire bits
+        2 ports
+       72 port bits
+
+=== $paramod$1c8b41650ea67b92c0b5b051c2cc2823240348d1\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       40 wire bits
+        2 public wires
+       40 public wire bits
+        2 ports
+       40 port bits
+
+=== $paramod$0f2a523bfdd791ffda91abb697717c4d0401920d\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       71 wire bits
+        4 public wires
+       71 public wire bits
+        4 ports
+       71 port bits
+
+=== $paramod$bb97d79b7bf68935ea75db3a7a9cc3ee250ce698\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       65 wire bits
+        3 public wires
+       65 public wire bits
+        3 ports
+       65 port bits
+       32 cells
+        1   CC_LUT2
+       31   CC_MX2
+
+=== $paramod$8d55e9d715aa9ef4d0392869e1f4de60d4883848\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       65 wire bits
+        4 public wires
+       65 public wire bits
+        4 ports
+       65 port bits
+
+=== $paramod$48413c44d1b1b05af34ce7c5b320eb643656dc07\ternary_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       71 wires
+      575 wire bits
+        4 public wires
+      256 public wire bits
+        4 ports
+      256 port bits
+      254 cells
+       64   CC_ADDF
+      190   CC_L2T4
+
+=== $paramod$32ef487bd3c8cdf2666bbf5f648b0b8b01c19a2f\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      122 wire bits
+        3 public wires
+       62 public wire bits
+        3 ports
+       62 port bits
+       30 cells
+       30   CC_ADDF
+
+=== $paramod$8573d5e7822d1063e5533f5fc1ef11b06e1099b6\ASSIGN_UNSIGNED_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       62 wire bits
+        2 public wires
+       62 public wire bits
+        2 ports
+       62 port bits
+
+=== $paramod$937248015bc3ba80d808fedc26baee90762069de\ui_mult_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       65 wire bits
+        4 public wires
+       65 public wire bits
+        4 ports
+       65 port bits
+        1 cells
+        1   CC_MULT
+
+=== $paramod$3503a4e7192851b7bae94d1a23a034bd039ea313\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       63 wire bits
+        3 public wires
+       63 public wire bits
+        3 ports
+       63 port bits
+       30 cells
+        1   CC_LUT2
+       29   CC_MX2
+
+=== $paramod$3bc558083eb6eb9f37b4281d4a83978bd7a86cd7\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       64 wire bits
+        4 public wires
+       64 public wire bits
+        4 ports
+       64 port bits
+
+=== $paramod$4a1dfdfacf1e4658251c3c91344399091344e8db\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      121 wire bits
+        3 public wires
+       61 public wire bits
+        3 ports
+       61 port bits
+       30 cells
+       30   CC_ADDF
+
+=== $paramod$de25ea7d89ce85a9d5c27ac37e5263e1dbbab74c\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       62 wire bits
+        4 public wires
+       62 public wire bits
+        4 ports
+       62 port bits
+
+=== $paramod$5455fd4fe51c7d4b8114fa952a2fdf178b712e2b\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       63 wires
+      124 wire bits
+        3 public wires
+       64 public wire bits
+        3 ports
+       64 port bits
+       89 cells
+        3   CC_L2T4
+        2   CC_LUT1
+        4   CC_LUT2
+       80   CC_MX2
+
+=== $paramod$4aee726d6030f4b05aa30c65e0cc35c2b3250dbb\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       69 wires
+      133 wire bits
+        3 public wires
+       67 public wire bits
+        3 ports
+       67 port bits
+       98 cells
+        3   CC_L2T4
+        2   CC_LUT1
+        4   CC_LUT2
+       89   CC_MX2
+
+=== $paramod$ddeb683bfd0a85ecabb055e069559b091f8673a4\ui_bit_ior_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       66 wire bits
+        3 public wires
+       66 public wire bits
+        3 ports
+       66 port bits
+        4 cells
+        4   CC_LUT2
+
+=== $paramod$1b43dd5c8826731ac22026fac4833bde76bcac29\rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      114 wires
+      170 wire bits
+        3 public wires
+       59 public wire bits
+        3 ports
+       59 port bits
+      133 cells
+        2   CC_L2T4
+        4   CC_LUT1
+        1   CC_LUT2
+      117   CC_MX2
+        9   CC_MX4
+
+=== $paramod$954600d312a820d4b282603fd4f7941b8327fd3b\ui_pointer_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      160 wire bits
+        3 public wires
+       96 public wire bits
+        3 ports
+       96 port bits
+       32 cells
+       32   CC_ADDF
+
+=== $paramod$2116ef1e45d0bcadf0761ca17ae79ec7d5d349c0\ui_bit_ior_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       63 wire bits
+        3 public wires
+       63 public wire bits
+        3 ports
+       63 port bits
+        1 cells
+        1   CC_LUT2
+
+=== $paramod$94418b2aa8ddf62a94da5a2c314c13e2a575fb84\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       34 wires
+       95 wire bits
+        3 public wires
+       64 public wire bits
+        3 ports
+       64 port bits
+       61 cells
+        1   CC_L2T4
+        1   CC_LUT1
+        2   CC_LUT2
+       57   CC_MX2
+
+=== $paramod$f0ee684a1967aa630655d717f24764bc9632bc11\ui_bit_ior_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       64 wire bits
+        3 public wires
+       64 public wire bits
+        3 ports
+       64 port bits
+        2 cells
+        2   CC_LUT2
+
+=== $paramod$41966528d7d261415cf82e1b683f7e8fd2768e45\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      320 wire bits
+        3 public wires
+      192 public wire bits
+        3 ports
+      192 port bits
+       64 cells
+       64   CC_ADDF
+
+=== $paramod$1496bef1894acb2be2c4c901d2077c2b487295cf\ui_bit_ior_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       65 wire bits
+        3 public wires
+       65 public wire bits
+        3 ports
+       65 port bits
+        3 cells
+        3   CC_LUT2
+
+=== $paramod$1244ffb1f73da70fb702c665a122c4b1666378e6\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      129 wire bits
+        3 public wires
+       65 public wire bits
+        3 ports
+       65 port bits
+       32 cells
+       32   CC_ADDF
+
+=== $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\IIdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       64 wire bits
+        2 public wires
+       64 public wire bits
+        2 ports
+       64 port bits
+
+=== $paramod$4511c04e2ee06e04229c0d2448983a1b534cfff1\ui_pointer_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      156 wire bits
+        3 public wires
+       96 public wire bits
+        3 ports
+       96 port bits
+       30 cells
+       30   CC_ADDF
+
+=== $paramod$fc3fa4d18590dca89fecb28708dcece7161e0e58\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+        2 wire bits
+        2 public wires
+        2 public wire bits
+        2 ports
+        2 port bits
+
+=== $paramod\read_cond_FU\BITSIZE_in1=s32'00000000000000000000000000000001 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+        2 wire bits
+        2 public wires
+        2 public wire bits
+        2 ports
+        2 port bits
+
+=== $paramod$67679d561afc7ba83cf25c539193c8dce5376a3b\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       81 wire bits
+        4 public wires
+       81 public wire bits
+        4 ports
+       81 port bits
+
+=== $paramod$75029fe1c7c594919be95a58fd1fe042ea7c7656\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       96 wire bits
+        2 public wires
+       96 public wire bits
+        2 ports
+       96 port bits
+
+=== $paramod$8207d7b8d55ad9cb277c1589c9e24a87aefaa7ac\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       80 wire bits
+        4 public wires
+       80 public wire bits
+        4 ports
+       80 port bits
+
+=== $paramod$fcd9e8bede1f335a35312a185f15f3bf47ee0ce9\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       42 wire bits
+        2 public wires
+       42 public wire bits
+        2 ports
+       42 port bits
+
+=== $paramod$80d9ee7e68b3979fe729e2a7c5580f9180954f5d\ui_mult_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       82 wire bits
+        4 public wires
+       82 public wire bits
+        4 ports
+       82 port bits
+        1 cells
+        1   CC_MULT
+
+=== $paramod$066e18c3caffa731b80f0d62dbaa3451d735b00b\ui_pointer_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      132 wire bits
+        3 public wires
+       68 public wire bits
+        3 ports
+       68 port bits
+       32 cells
+       32   CC_ADDF
+
+=== $paramod$392c405e58333601113a233d51a6d6ac678339d0\ui_mult_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       80 wire bits
+        4 public wires
+       80 public wire bits
+        4 ports
+       80 port bits
+        1 cells
+        1   CC_MULT
+
+=== $paramod$7f72cb72ae640187ca8b8ea428d44215e61ecbdd\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      157 wire bits
+        3 public wires
+       93 public wire bits
+        3 ports
+       93 port bits
+       32 cells
+       32   CC_ADDF
+
+=== $paramod$5e567bc1f24086dd8eefb1ece4d88a0c5bb6306e\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      160 wire bits
+        3 public wires
+       96 public wire bits
+        3 ports
+       96 port bits
+       32 cells
+       32   CC_ADDF
+
+=== $paramod$ea1556871de9af701db4189d1a9936891ab86e69\ui_mult_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       51 wire bits
+        4 public wires
+       51 public wire bits
+        4 ports
+       51 port bits
+        1 cells
+        1   CC_MULT
+
+=== $paramod$d92aee586f8a6a26cd448535e39d3e7cf7ea7c90\ui_mult_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       63 wire bits
+        4 public wires
+       63 public wire bits
+        4 ports
+       63 port bits
+        1 cells
+        1   CC_MULT
+
+=== $paramod$a41cbf2eb8bcf5710a81c092492ff9b718c6c353\ui_ternary_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       33 wires
+      273 wire bits
+        4 public wires
+      120 public wire bits
+        4 ports
+      120 port bits
+      119 cells
+       32   CC_ADDF
+       75   CC_L2T4
+       12   CC_LUT2
+
+=== $paramod$ed2464eb41c52d5c7ec794901f242f3ba85b91a6\ui_pointer_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      133 wire bits
+        3 public wires
+       69 public wire bits
+        3 ports
+       69 port bits
+       32 cells
+       32   CC_ADDF
+
+=== $paramod$db7e746dfd9da5fe2ec3829be96a0bc8f1bc016c\ui_mult_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       55 wire bits
+        4 public wires
+       55 public wire bits
+        4 ports
+       55 port bits
+        1 cells
+        1   CC_MULT
+
+=== $paramod$3782f7bf3b719a58bf86a9fbb067c9d94f5bd98e\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      155 wire bits
+        3 public wires
+       91 public wire bits
+        3 ports
+       91 port bits
+       32 cells
+       32   CC_ADDF
+
+=== $paramod$fe1c112b0171b85d16907d3af302dbe4f9a74b23\ui_negate_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      156 wire bits
+        2 public wires
+       60 public wire bits
+        2 ports
+       60 port bits
+       60 cells
+       32   CC_ADDF
+       28   CC_LUT1
+
+=== $paramod$d2efc0908a2a7722990bcc84364a4277e2f7eb15\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       69 wire bits
+        4 public wires
+       69 public wire bits
+        4 ports
+       69 port bits
+
+=== $paramod$5d6f97e0c4be8b38f91093e87c82c0036117b955\ui_mult_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       57 wire bits
+        4 public wires
+       57 public wire bits
+        4 ports
+       57 port bits
+        1 cells
+        1   CC_MULT
+
+=== $paramod$31245cba250fceb2950a5d141d8b025e3894dd64\ui_ternary_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       36 wires
+      280 wire bits
+        4 public wires
+      124 public wire bits
+        4 ports
+      124 port bits
+      123 cells
+       32   CC_ADDF
+       84   CC_L2T4
+        7   CC_LUT2
+
+=== $paramod$1c37aed310255d5c196d13e47b2d6b1103ef15b9\ui_mult_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       59 wire bits
+        4 public wires
+       59 public wire bits
+        4 ports
+       59 port bits
+        1 cells
+        1   CC_MULT
+
+=== $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       64 wire bits
+        2 public wires
+       64 public wire bits
+        2 ports
+       64 port bits
+
+=== $paramod$71d5bdaf681c384c4cfeb6e40cd1b2d7fe65e545\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       82 wire bits
+        4 public wires
+       82 public wire bits
+        4 ports
+       82 port bits
+
+=== $paramod$1244ffb1f73da70fb702c665a122c4b1666378e6\max_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       33 wires
+      219 wire bits
+        3 public wires
+       65 public wire bits
+        3 ports
+       65 port bits
+       91 cells
+       32   CC_ADDF
+       20   CC_L2T4
+        5   CC_L2T5
+        1   CC_LUT1
+       33   CC_MX2
+
+=== $paramod$128de7f164681db063f562e568858ea376598552\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       95 wires
+      148 wire bits
+        3 public wires
+       56 public wire bits
+        3 ports
+       56 port bits
+      113 cells
+       10   CC_L2T4
+        3   CC_L2T5
+        3   CC_LUT1
+        4   CC_LUT2
+       93   CC_MX2
+
+=== $paramod$d36462a96c8cde81e478635da392a778bfbeb0cf\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       76 wire bits
+        4 public wires
+       76 public wire bits
+        4 ports
+       76 port bits
+
+=== $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\ui_negate_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      160 wire bits
+        2 public wires
+       64 public wire bits
+        2 ports
+       64 port bits
+       64 cells
+       32   CC_ADDF
+       32   CC_LUT1
+
+=== $paramod$29f52ef91f392d334b3e4b84fabbd214a4de5cdc\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       66 wire bits
+        4 public wires
+       66 public wire bits
+        4 ports
+       66 port bits
+
+=== $paramod$d7e559ab73125cb94ad2b0098b8f269c016faf7e\ui_mult_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       61 wire bits
+        4 public wires
+       61 public wire bits
+        4 ports
+       61 port bits
+        1 cells
+        1   CC_MULT
+
+=== $paramod$debf4b896cd789cfdce3c20a1e038d9ee39e6e47\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      158 wire bits
+        3 public wires
+       94 public wire bits
+        3 ports
+       94 port bits
+       32 cells
+       32   CC_ADDF
+
+=== $paramod$905c8a78b60bac05aa9d59e330571daf21c371bb\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       78 wire bits
+        4 public wires
+       78 public wire bits
+        4 ports
+       78 port bits
+
+=== $paramod$b84f23cd4b5f8a38422eb2e2d37d9e01080c1cd8\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       79 wire bits
+        4 public wires
+       79 public wire bits
+        4 ports
+       79 port bits
+
+=== $paramod$a44e7122206695b82f4f23cf4bfed655a3afc228\ui_pointer_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      131 wire bits
+        3 public wires
+       67 public wire bits
+        3 ports
+       67 port bits
+       32 cells
+       32   CC_ADDF
+
+=== $paramod$58e21e3261d5f55a0bc05143d3ea2660b12bd249\ui_ne_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       24 wires
+       67 wire bits
+        3 public wires
+       46 public wire bits
+        3 ports
+       46 port bits
+       22 cells
+       12   CC_L2T4
+        5   CC_L2T5
+        5   CC_LUT2
+
+=== $paramod$093be3b0f5c71b8834e7faa1d1b69744f7903726\ui_ne_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+       57 wire bits
+        3 public wires
+       41 public wire bits
+        3 ports
+       41 port bits
+       17 cells
+       13   CC_L2T4
+        4   CC_LUT2
+
+=== $paramod$f6fe36b113bc330ced21dfa1c65d1b1965e2debb\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       32 wires
+       91 wire bits
+        3 public wires
+       62 public wire bits
+        3 ports
+       62 port bits
+       57 cells
+        1   CC_L2T4
+        1   CC_LUT1
+        2   CC_LUT2
+       53   CC_MX2
+
+=== $paramod$ca078f3ceb9f3cc6061f00703ec8c05ec5165d1c\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       61 wire bits
+        4 public wires
+       61 public wire bits
+        4 ports
+       61 port bits
+
+=== $paramod$17e30c9e2aefc05ce17e7def5bdd4c1df876586e\ui_eq_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       15 wires
+       51 wire bits
+        3 public wires
+       39 public wire bits
+        3 ports
+       39 port bits
+       13 cells
+       10   CC_L2T4
+        3   CC_L2T5
+
+=== $paramod$d92610a528a1cf757689a7a86b1dd7a6cd4764f4\ui_ne_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+       72 wire bits
+        3 public wires
+       45 public wire bits
+        3 ports
+       45 port bits
+       28 cells
+       13   CC_L2T4
+        2   CC_L2T5
+       13   CC_LUT2
+
+=== $paramod$19fc4528250a855d914caab4c1d1f2a15d5f18ae\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       34 wires
+       94 wire bits
+        3 public wires
+       63 public wire bits
+        3 ports
+       63 port bits
+       63 cells
+        2   CC_L2T4
+        1   CC_LUT1
+        4   CC_LUT2
+       56   CC_MX2
+
+=== $paramod$4f0b0aa15a2b9157c95adfbc8b7871134a02954a\lt_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+      162 wire bits
+        3 public wires
+       34 public wire bits
+        3 ports
+       34 port bits
+       34 cells
+       32   CC_ADDF
+        1   CC_L2T4
+        1   CC_LUT1
+
+=== $paramod$d200dbf05f107fd5feb5b01bc501f91e78cb7a5b\plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      139 wire bits
+        3 public wires
+       75 public wire bits
+        3 ports
+       75 port bits
+       32 cells
+       32   CC_ADDF
+
+=== $paramod$0362f195110a48064634ec05d0fc8641aaeb1e14\cond_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       97 wire bits
+        4 public wires
+       97 public wire bits
+        4 ports
+       97 port bits
+       32 cells
+       32   CC_MX2
+
+=== $paramod$b14f621e0995469dff3a4a817c82db19ed50857e\IUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       54 wire bits
+        2 public wires
+       54 public wire bits
+        2 ports
+       54 port bits
+
+=== $paramod$98da4e3e00d7d8acc8ff5d9da2c65fa939d6a158\ui_eq_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       13 wires
+       48 wire bits
+        3 public wires
+       38 public wire bits
+        3 ports
+       38 port bits
+       11 cells
+        8   CC_L2T4
+        3   CC_L2T5
+
+=== $paramod$17e30c9e2aefc05ce17e7def5bdd4c1df876586e\ui_ne_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       21 wires
+       57 wire bits
+        3 public wires
+       39 public wire bits
+        3 ports
+       39 port bits
+       19 cells
+       10   CC_L2T4
+        3   CC_L2T5
+        6   CC_LUT2
+
+=== $paramod$0818a2e2f3ae1faff05775b3b570184e515b4b20\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       68 wire bits
+        4 public wires
+       68 public wire bits
+        4 ports
+       68 port bits
+
+=== $paramod$f0799ee500c44b0234b58c716617b1bee8275c75\ui_eq_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       13 wires
+       46 wire bits
+        3 public wires
+       36 public wire bits
+        3 ports
+       36 port bits
+       11 cells
+        8   CC_L2T4
+        3   CC_L2T5
+
+=== $paramod$0cf4e1451774bb1d0b8af1650912819bb1fcfd58\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       36 wires
+       99 wire bits
+        3 public wires
+       66 public wire bits
+        3 ports
+       66 port bits
+       65 cells
+        1   CC_L2T4
+        1   CC_LUT1
+        2   CC_LUT2
+       61   CC_MX2
+
+=== $paramod$059e13e0c994db2bc03932ed7f4724fa249490b8\IUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+      128 wire bits
+        2 public wires
+      128 public wire bits
+        2 ports
+      128 port bits
+
+=== $paramod$8a538b17db97a30633c9a22b6f6be5aabc38bd9c\ui_eq_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       14 wires
+       53 wire bits
+        3 public wires
+       42 public wire bits
+        3 ports
+       42 port bits
+       12 cells
+        5   CC_L2T4
+        7   CC_L2T5
+
+=== $paramod$1e795791dde7799758baf06f6cf0924e31f86558\ui_minus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+      196 wire bits
+        3 public wires
+      112 public wire bits
+        3 ports
+      112 port bits
+       49 cells
+       28   CC_ADDF
+       21   CC_LUT1
+
+=== $paramod$f29c389775264f87eb27611174ba661e4d3747bc\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       44 wire bits
+        3 public wires
+       44 public wire bits
+        3 ports
+       44 port bits
+       22 cells
+        2   CC_LUT2
+       20   CC_MX2
+
+=== $paramod$1e65649b27e2f58d28af01136bd920069ea4d941\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       28 wires
+       75 wire bits
+        3 public wires
+       50 public wire bits
+        3 ports
+       50 port bits
+       50 cells
+        1   CC_L2T4
+        1   CC_LUT1
+        4   CC_LUT2
+       44   CC_MX2
+
+=== $paramod$606a2e1aabe9aa38e18c6d006e3473f874fe8f50\ui_minus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+      183 wire bits
+        3 public wires
+      108 public wire bits
+        3 ports
+      108 port bits
+       46 cells
+       25   CC_ADDF
+       21   CC_LUT1
+
+=== $paramod$cb24ba7d36caa2efbbc2742001828febef525481\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+      128 wire bits
+        3 public wires
+      128 public wire bits
+        3 ports
+      128 port bits
+       64 cells
+        2   CC_LUT2
+       62   CC_MX2
+
+=== $paramod$5be25196d2184162b17622b90a893f61b7259b46\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       50 wires
+       97 wire bits
+        3 public wires
+       50 public wire bits
+        3 ports
+       50 port bits
+       73 cells
+        5   CC_L2T4
+        2   CC_LUT1
+        8   CC_LUT2
+       58   CC_MX2
+
+=== $paramod$6dc71da14843c62797fbc089222b986f5b2f296c\ui_minus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+      192 wire bits
+        3 public wires
+      111 public wire bits
+        3 ports
+      111 port bits
+       48 cells
+       27   CC_ADDF
+       21   CC_LUT1
+
+=== $paramod$75029fe1c7c594919be95a58fd1fe042ea7c7656\ASSIGN_UNSIGNED_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       96 wire bits
+        2 public wires
+       96 public wire bits
+        2 ports
+       96 port bits
+
+=== $paramod$347acadadd88be4b2c77421c831ebcef329e76cf\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       26 wires
+       70 wire bits
+        3 public wires
+       47 public wire bits
+        3 ports
+       47 port bits
+       47 cells
+        2   CC_L2T4
+        1   CC_LUT1
+        4   CC_LUT2
+       40   CC_MX2
+
+=== $paramod$c7e40121f971ba2529ee921fff2b7d898e105c78\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       55 wire bits
+        4 public wires
+       55 public wire bits
+        4 ports
+       55 port bits
+
+=== $paramod$3ca18a5cde01059935cfc5d1244aac10f7ea76bf\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+       82 wire bits
+        3 public wires
+       55 public wire bits
+        3 ports
+       55 port bits
+       55 cells
+        2   CC_L2T4
+        1   CC_LUT1
+        4   CC_LUT2
+       48   CC_MX2
+
+=== $paramod$b7b08b5930a30abd13c2d9948365be68d72aab04\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       51 wires
+       99 wire bits
+        3 public wires
+       51 public wire bits
+        3 ports
+       51 port bits
+       75 cells
+        5   CC_L2T4
+        2   CC_LUT1
+        8   CC_LUT2
+       60   CC_MX2
+
+=== $paramod$24e2c9400f752c33b36a747ba7f35cf8d27dbde0\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       65 wire bits
+        4 public wires
+       65 public wire bits
+        4 ports
+       65 port bits
+
+=== $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\UIdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       64 wire bits
+        2 public wires
+       64 public wire bits
+        2 ports
+       64 port bits
+
+=== $paramod$c82a1b88c1abb07e55de323751681abab3d6ddea\IUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       63 wire bits
+        2 public wires
+       63 public wire bits
+        2 ports
+       63 port bits
+
+=== $paramod$d7e9e2b45c177365a384cebcfd9763fbad113efb\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       44 wire bits
+        3 public wires
+       44 public wire bits
+        3 ports
+       44 port bits
+       22 cells
+        2   CC_LUT2
+       20   CC_MX2
+
+=== $paramod$239adadebff1fd574306033ebdcd3ec8c14765c3\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       48 wire bits
+        4 public wires
+       48 public wire bits
+        4 ports
+       48 port bits
+
+=== $paramod$313df75cb48785491fa17b95a610cc74666042be\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       82 wires
+      137 wire bits
+        3 public wires
+       58 public wire bits
+        3 ports
+       58 port bits
+      110 cells
+       20   CC_L2T4
+        3   CC_L2T5
+        3   CC_LUT1
+       10   CC_LUT2
+       74   CC_MX2
+
+=== $paramod$1862422129befe3c47a0d7ef4c0373675df616ff\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       50 wires
+       97 wire bits
+        3 public wires
+       50 public wire bits
+        3 ports
+       50 port bits
+       73 cells
+        5   CC_L2T4
+        2   CC_LUT1
+        8   CC_LUT2
+       58   CC_MX2
+
+=== $paramod$7e6c3ba683d74af2641ca1362cd2f86c8b6c9c0b\ui_minus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+      160 wire bits
+        3 public wires
+       79 public wire bits
+        3 ports
+       79 port bits
+       48 cells
+       27   CC_ADDF
+       21   CC_LUT1
+
+=== $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\addr_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       64 wire bits
+        2 public wires
+       64 public wire bits
+        2 ports
+       64 port bits
+
+=== $paramod$3a8997195611265a529fb05ff21eea8da69b4545\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       31 wires
+       83 wire bits
+        3 public wires
+       55 public wire bits
+        3 ports
+       55 port bits
+       53 cells
+        1   CC_LUT1
+       52   CC_MX2
+
+=== $paramod$cefaf4fb9ea5c86b8aa49db5bc4ce29cb9da5b4d\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       31 wires
+       87 wire bits
+        3 public wires
+       59 public wire bits
+        3 ports
+       59 port bits
+       53 cells
+        1   CC_LUT1
+       52   CC_MX2
+
+=== $paramod$d082da26527f1075818de1a076f53e4f104e9668\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+       82 wire bits
+        3 public wires
+       55 public wire bits
+        3 ports
+       55 port bits
+       55 cells
+        2   CC_L2T4
+        1   CC_LUT1
+        4   CC_LUT2
+       48   CC_MX2
+
+=== $paramod$a5cbe612d21bd57ecc334b291333b188eade7bdb\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       69 wires
+      129 wire bits
+        3 public wires
+       63 public wire bits
+        3 ports
+       63 port bits
+       94 cells
+        6   CC_L2T4
+        1   CC_L2T5
+        2   CC_LUT1
+       85   CC_MX2
+
+=== $paramod$ef0d1420a953f4a93e6a4067b704b16b97a1829c\ui_bit_ior_concat_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       58 wire bits
+        4 public wires
+       58 public wire bits
+        4 ports
+       58 port bits
+
+=== $paramod$dda000875c5edd9eb907d88bca30f6fb79d6417f\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       64 wires
+      124 wire bits
+        3 public wires
+       63 public wire bits
+        3 ports
+       63 port bits
+       93 cells
+        5   CC_L2T4
+        2   CC_LUT1
+        7   CC_LUT2
+       79   CC_MX2
+
+=== $paramod$a007885dc90d788e813840b249e662b8cbf4e1e5\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       63 wires
+      117 wire bits
+        3 public wires
+       57 public wire bits
+        3 ports
+       57 port bits
+       85 cells
+        6   CC_L2T4
+        1   CC_L2T5
+        2   CC_LUT1
+       76   CC_MX2
+
+=== $paramod$c213e2c54203966136be2c97701ec56c9b151e63\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       65 wires
+      122 wire bits
+        3 public wires
+       60 public wire bits
+        3 ports
+       60 port bits
+       87 cells
+        2   CC_LUT1
+       85   CC_MX2
+
+=== $paramod$f025187476ec4bcc79d07185f97aa8eefc6bf24d\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      125 wire bits
+        3 public wires
+       75 public wire bits
+        3 ports
+       75 port bits
+       25 cells
+       25   CC_ADDF
+
+=== $paramod$b018f5e03bfb945dea4f54ccbf3c9968d64a6583\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       58 wires
+      112 wire bits
+        3 public wires
+       57 public wire bits
+        3 ports
+       57 port bits
+       84 cells
+        5   CC_L2T4
+        2   CC_LUT1
+        7   CC_LUT2
+       70   CC_MX2
+
+=== $paramod$c50bb2f869fbc5803b06e9bd830f843eda91b9a9\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       40 wire bits
+        3 public wires
+       40 public wire bits
+        3 ports
+       40 port bits
+        4 cells
+        4   CC_LUT2
+
+=== $paramod$94418b2aa8ddf62a94da5a2c314c13e2a575fb84\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       36 wires
+       97 wire bits
+        3 public wires
+       64 public wire bits
+        3 ports
+       64 port bits
+       63 cells
+        1   CC_LUT1
+        1   CC_LUT2
+       61   CC_MX2
+
+=== $paramod$93a0c8d7101c049bfb20b4b27c4dd338c5eab10e\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       35 wires
+       96 wire bits
+        3 public wires
+       64 public wire bits
+        3 ports
+       64 port bits
+       64 cells
+        1   CC_L2T4
+        1   CC_LUT1
+        4   CC_LUT2
+       58   CC_MX2
+
+=== $paramod$f146a996b37abf5092ebae2db0989544a1104c33\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       62 wire bits
+        3 public wires
+       62 public wire bits
+        3 ports
+       62 port bits
+       29 cells
+       29   CC_MX2
+
+=== $paramod$3dcc16f3b45bcbfe0ec2002525a5ea385f3e2ceb\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       60 wire bits
+        3 public wires
+       60 public wire bits
+        3 ports
+       60 port bits
+       29 cells
+       29   CC_MX2
+
+=== $paramod$ab7f3fc81aef6cb8b85638fc75f07e6cd1c46b48\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      117 wire bits
+        3 public wires
+       59 public wire bits
+        3 ports
+       59 port bits
+       29 cells
+       29   CC_ADDF
+
+=== $paramod$8600bb52af4bbbad3feb4fee156b683c5951e1f8\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       60 wire bits
+        3 public wires
+       60 public wire bits
+        3 ports
+       60 port bits
+       30 cells
+        2   CC_LUT2
+       28   CC_MX2
+
+=== $paramod$2ffe91d42a344585170da73f63b49f3854755caa\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       32 wire bits
+        3 public wires
+       32 public wire bits
+        3 ports
+       32 port bits
+        1 cells
+        1   CC_LUT2
+
+=== $paramod$f6fe36b113bc330ced21dfa1c65d1b1965e2debb\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       34 wires
+       93 wire bits
+        3 public wires
+       62 public wire bits
+        3 ports
+       62 port bits
+       59 cells
+        1   CC_LUT1
+       58   CC_MX2
+
+=== $paramod$1c4c4215c57e7ba15d78b2917619bbb41eef022e\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+        3 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        1 cells
+        1   CC_LUT2
+
+=== $paramod$50ae625d1ef9deaa52fde82557b8fc4985b2b4ce\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       34 wires
+       91 wire bits
+        3 public wires
+       60 public wire bits
+        3 ports
+       60 port bits
+       59 cells
+        1   CC_LUT1
+        1   CC_LUT2
+       57   CC_MX2
+
+=== $paramod$28cece0fb75e243e9e43a793f846b5ced1f4a420\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      113 wire bits
+        3 public wires
+       57 public wire bits
+        3 ports
+       57 port bits
+       28 cells
+       28   CC_ADDF
+
+=== $paramod$11711a7746327629ab039fd38447a1f9e5cc5e92\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       33 wires
+       90 wire bits
+        3 public wires
+       60 public wire bits
+        3 ports
+       60 port bits
+       60 cells
+        1   CC_L2T4
+        1   CC_LUT1
+        4   CC_LUT2
+       54   CC_MX2
+
+=== $paramod$5f5abef83411d44061ae0b3ed499cf0bfa26f4cd\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       34 wire bits
+        3 public wires
+       34 public wire bits
+        3 ports
+       34 port bits
+        2 cells
+        2   CC_LUT2
+
+=== $paramod$01cb43fa2d0a469f72b4f0508c06421ebb46d951\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       96 wires
+      148 wire bits
+        3 public wires
+       55 public wire bits
+        3 ports
+       55 port bits
+      112 cells
+        2   CC_L2T4
+        3   CC_L2T5
+        3   CC_LUT1
+        4   CC_LUT2
+      100   CC_MX2
+
+=== $paramod$78e31d2dc06295a2ec2fc5d8eb52cf24adb29f43\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       95 wire bits
+        3 public wires
+       57 public wire bits
+        3 ports
+       57 port bits
+       19 cells
+       19   CC_ADDF
+
+=== $paramod$eee987585eff652b70b1857d20a62e326c584be2\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       73 wires
+      125 wire bits
+        3 public wires
+       55 public wire bits
+        3 ports
+       55 port bits
+      102 cells
+       11   CC_L2T4
+        3   CC_LUT1
+       18   CC_LUT2
+       70   CC_MX2
+
+=== $paramod$a6c46d7b447b3480a988893f90220679caace088\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       58 wire bits
+        3 public wires
+       58 public wire bits
+        3 ports
+       58 port bits
+       13 cells
+       13   CC_LUT2
+
+=== $paramod$57d69141ce42370e8c5ea3837e424c23293c1134\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      100 wire bits
+        3 public wires
+       60 public wire bits
+        3 ports
+       60 port bits
+       20 cells
+       20   CC_ADDF
+
+=== $paramod$2d57279e8bdb1a09c22b3458be7891585536abdd\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       89 wire bits
+        3 public wires
+       47 public wire bits
+        3 ports
+       47 port bits
+       21 cells
+       21   CC_ADDF
+
+=== $paramod$a89c0e734ca28b90457e8cbdb23043cbc9938ce3\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       88 wire bits
+        3 public wires
+       46 public wire bits
+        3 ports
+       46 port bits
+       21 cells
+       21   CC_ADDF
+
+=== $paramod$d814fd5a91e0422f57e0f2f9c3c332bc593865aa\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       81 wire bits
+        3 public wires
+       41 public wire bits
+        3 ports
+       41 port bits
+       20 cells
+       20   CC_ADDF
+
+=== $paramod$0e2c2ddbed2cb55d6b986292d4ca8baaef1e4dae\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       97 wires
+      150 wire bits
+        3 public wires
+       56 public wire bits
+        3 ports
+       56 port bits
+      114 cells
+        5   CC_L2T4
+        2   CC_L2T5
+        3   CC_LUT1
+        1   CC_LUT2
+      103   CC_MX2
+
+=== $paramod$3f2d1f2e5db336d9c605e5097d79f5491b01661b\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       84 wire bits
+        3 public wires
+       44 public wire bits
+        3 ports
+       44 port bits
+       20 cells
+       20   CC_ADDF
+
+=== $paramod$f5e83b25aad61ef19828e70078f999039149a70b\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       75 wires
+      128 wire bits
+        3 public wires
+       56 public wire bits
+        3 ports
+       56 port bits
+      104 cells
+       11   CC_L2T4
+        3   CC_LUT1
+       17   CC_LUT2
+       73   CC_MX2
+
+=== $paramod$0353d0730365e1d2972e83dd764a59689ea4c836\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       56 wire bits
+        3 public wires
+       56 public wire bits
+        3 ports
+       56 port bits
+       12 cells
+       12   CC_LUT2
+
+=== $paramod$ecf24e0d317ccc8c16e9163d4f3c2ea9151c0ff2\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       32 wires
+       88 wire bits
+        3 public wires
+       59 public wire bits
+        3 ports
+       59 port bits
+       59 cells
+        2   CC_L2T4
+        1   CC_LUT1
+        4   CC_LUT2
+       52   CC_MX2
+
+=== $paramod$35e8288764f8e2c2a676568b8c118117dcd7c2b9\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       33 wires
+       89 wire bits
+        3 public wires
+       59 public wire bits
+        3 ports
+       59 port bits
+       57 cells
+        1   CC_LUT1
+       56   CC_MX2
+
+=== $paramod$69c3e3522a05eabfd7efdee24b0ec879ec93b39b\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      143 wire bits
+        3 public wires
+       85 public wire bits
+        3 ports
+       85 port bits
+       29 cells
+       29   CC_ADDF
+
+=== $paramod$41d8a1432fcaee703b1c8e8779a10148818e9a91\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      150 wire bits
+        3 public wires
+       90 public wire bits
+        3 ports
+       90 port bits
+       30 cells
+       30   CC_ADDF
+
+=== $paramod$160311113131cd13cec14c7b8de9259350e3b2e1\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       44 wire bits
+        3 public wires
+       44 public wire bits
+        3 ports
+       44 port bits
+       21 cells
+       21   CC_MX2
+
+=== $paramod$82a301868c3e1866b09701171dd8768bcab53e7a\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       42 wire bits
+        3 public wires
+       42 public wire bits
+        3 ports
+       42 port bits
+       20 cells
+       20   CC_MX2
+
+=== $paramod$40b45fc8f4d956f83493f09755f43c8d62caab6c\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       46 wire bits
+        3 public wires
+       46 public wire bits
+        3 ports
+       46 port bits
+       23 cells
+        2   CC_LUT2
+       21   CC_MX2
+
+=== $paramod$de80d698a1b4175d667af97dac88908b3308f30f\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       29 wires
+       76 wire bits
+        3 public wires
+       50 public wire bits
+        3 ports
+       50 port bits
+       49 cells
+        1   CC_LUT1
+        1   CC_LUT2
+       47   CC_MX2
+
+=== $paramod$9710ce7877359fa49c42a7b8241ed559f5ee48d6\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      143 wire bits
+        3 public wires
+       83 public wire bits
+        3 ports
+       83 port bits
+       30 cells
+       30   CC_ADDF
+
+=== $paramod$af12c012277ec3571103bb18243153bff98f4bc0\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       60 wire bits
+        3 public wires
+       60 public wire bits
+        3 ports
+       60 port bits
+       30 cells
+        2   CC_LUT2
+       28   CC_MX2
+
+=== $paramod$f6cacf93bf919d681a064a56366fed8884fe1f3b\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       60 wire bits
+        3 public wires
+       60 public wire bits
+        3 ports
+       60 port bits
+       29 cells
+       29   CC_MX2
+
+=== $paramod$80428b765c8b7e11ed76b0b7828b4b3d0eeb36e1\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      153 wire bits
+        3 public wires
+       91 public wire bits
+        3 ports
+       91 port bits
+       31 cells
+       31   CC_ADDF
+
+=== $paramod$faea96af088c960d6a5b1e59cac80a3a545178be\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       27 wires
+       71 wire bits
+        3 public wires
+       47 public wire bits
+        3 ports
+       47 port bits
+       45 cells
+        1   CC_LUT1
+       44   CC_MX2
+
+=== $paramod$5bdcb09aedaf619651549d2eb2e604929b50d9ae\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       24 wires
+       62 wire bits
+        3 public wires
+       41 public wire bits
+        3 ports
+       41 port bits
+       39 cells
+        1   CC_LUT1
+       38   CC_MX2
+
+=== $paramod$77122074ac61eccd2ce385108b6f0a28cf09c647\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      105 wire bits
+        3 public wires
+       61 public wire bits
+        3 ports
+       61 port bits
+       22 cells
+       22   CC_ADDF
+
+=== $paramod$7c7de9a07ed35b407acdf908930428e4f9e9d5da\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       27 wires
+       73 wire bits
+        3 public wires
+       49 public wire bits
+        3 ports
+       49 port bits
+       49 cells
+        2   CC_L2T4
+        1   CC_LUT1
+        4   CC_LUT2
+       42   CC_MX2
+
+=== $paramod$dd9cae760c8df7b17745f652eeb1bd71adea919f\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       27 wire bits
+        3 public wires
+       27 public wire bits
+        3 ports
+       27 port bits
+        3 cells
+        3   CC_LUT2
+
+=== $paramod$debf38abd91f3d1fcd5dc49e1b37c44fe07cdbfe\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       35 wires
+       95 wire bits
+        3 public wires
+       63 public wire bits
+        3 ports
+       63 port bits
+       61 cells
+        1   CC_LUT1
+       60   CC_MX2
+
+=== $paramod$a92e3b8d9d91f43e2bd680a988ddf533a18c4563\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      145 wire bits
+        3 public wires
+       87 public wire bits
+        3 ports
+       87 port bits
+       29 cells
+       29   CC_ADDF
+
+=== $paramod$f16dd63454c47d61b25e8cd62665cb1c85e8fa7b\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       34 wires
+       94 wire bits
+        3 public wires
+       63 public wire bits
+        3 ports
+       63 port bits
+       63 cells
+        2   CC_L2T4
+        1   CC_LUT1
+        4   CC_LUT2
+       56   CC_MX2
+
+=== $paramod$e524531e93ec870d88981d2d5e4a96c23df6064f\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       38 wire bits
+        3 public wires
+       38 public wire bits
+        3 ports
+       38 port bits
+        3 cells
+        3   CC_LUT2
+
+=== $paramod$46a41eea3bcd8af0bc1806c792fcd2dc379e18bb\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       33 wires
+       90 wire bits
+        3 public wires
+       60 public wire bits
+        3 ports
+       60 port bits
+       60 cells
+        1   CC_L2T4
+        1   CC_LUT1
+        4   CC_LUT2
+       54   CC_MX2
+
+=== $paramod$93abdc916fab641665d64b53c7648aa4b1555a06\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       34 wires
+       91 wire bits
+        3 public wires
+       60 public wire bits
+        3 ports
+       60 port bits
+       59 cells
+        1   CC_LUT1
+        1   CC_LUT2
+       57   CC_MX2
+
+=== $paramod$4917231605ef0f11ef95396bb756b326fcfe09d6\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      148 wire bits
+        3 public wires
+       88 public wire bits
+        3 ports
+       88 port bits
+       30 cells
+       30   CC_ADDF
+
+=== $paramod$8b722bbd984799655380f8a211004fc1324e0112\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       62 wire bits
+        3 public wires
+       62 public wire bits
+        3 ports
+       62 port bits
+       31 cells
+        2   CC_LUT2
+       29   CC_MX2
+
+=== $paramod$fdb31b93ce6213d3b339d7b9591b473e27a89ccf\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       62 wire bits
+        3 public wires
+       62 public wire bits
+        3 ports
+       62 port bits
+       30 cells
+       30   CC_MX2
+
+=== $paramod$955fa3edff02319f657e8e5a9cc0bda4e00f927f\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       64 wire bits
+        3 public wires
+       64 public wire bits
+        3 ports
+       64 port bits
+       31 cells
+       31   CC_MX2
+
+=== $paramod$96621aa5c89930d743112c5710f2ebc094c7d9d4\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       64 wire bits
+        3 public wires
+       64 public wire bits
+        3 ports
+       64 port bits
+       32 cells
+        2   CC_LUT2
+       30   CC_MX2
+
+=== $paramod$d9baf058981e6a6abcbf0f36120a2c38774abcd3\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       57 wires
+      105 wire bits
+        3 public wires
+       51 public wire bits
+        3 ports
+       51 port bits
+       75 cells
+        2   CC_LUT1
+        1   CC_LUT2
+       72   CC_MX2
+
+=== $paramod$9ce2c8e5879425e29b349a45e16a4e361ab79b34\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       45 wires
+       81 wire bits
+        3 public wires
+       39 public wire bits
+        3 ports
+       39 port bits
+       57 cells
+        2   CC_LUT1
+        1   CC_LUT2
+       54   CC_MX2
+
+=== $paramod$92f69c14e9da5dde8d0b11b1fb2614a44c259024\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      102 wire bits
+        3 public wires
+       58 public wire bits
+        3 ports
+       58 port bits
+       22 cells
+       22   CC_ADDF
+
+=== $paramod$588f059d8ee5ee286d8005e92ed5e2f45b3ae3bd\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       53 wires
+      103 wire bits
+        3 public wires
+       53 public wire bits
+        3 ports
+       53 port bits
+       78 cells
+        5   CC_L2T4
+        2   CC_LUT1
+        8   CC_LUT2
+       63   CC_MX2
+
+=== $paramod$294cb6d834877c8330371a278a33ca89cdc2b173\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       33 wire bits
+        3 public wires
+       33 public wire bits
+        3 ports
+       33 port bits
+        6 cells
+        6   CC_LUT2
+
+=== $paramod$e4556a37b30b5c5e84271b9b5cb6d07545c32dd0\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       34 wires
+       93 wire bits
+        3 public wires
+       62 public wire bits
+        3 ports
+       62 port bits
+       62 cells
+        1   CC_L2T4
+        1   CC_LUT1
+        4   CC_LUT2
+       56   CC_MX2
+
+=== $paramod$188147780a6d78886e9d0409a955ca99c1b06827\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       35 wires
+       94 wire bits
+        3 public wires
+       62 public wire bits
+        3 ports
+       62 port bits
+       61 cells
+        1   CC_LUT1
+        1   CC_LUT2
+       59   CC_MX2
+
+=== $paramod$389e0763ad7351e5f03d2b85c46b655f8da57a85\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       36 wires
+       97 wire bits
+        3 public wires
+       64 public wire bits
+        3 ports
+       64 port bits
+       63 cells
+        1   CC_LUT1
+        1   CC_LUT2
+       61   CC_MX2
+
+=== $paramod$1c871f265fddbdeaffd1d7e3ac684670f23e5241\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      149 wire bits
+        3 public wires
+       89 public wire bits
+        3 ports
+       89 port bits
+       30 cells
+       30   CC_ADDF
+
+=== $paramod$baac01bd14972c5025c8681f3fbd66dbc73833bb\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       35 wires
+       96 wire bits
+        3 public wires
+       64 public wire bits
+        3 ports
+       64 port bits
+       64 cells
+        1   CC_L2T4
+        1   CC_LUT1
+        4   CC_LUT2
+       58   CC_MX2
+
+=== $paramod$907ad41a7ffefb88ad581288bdf3f19a35842f27\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       36 wire bits
+        3 public wires
+       36 public wire bits
+        3 ports
+       36 port bits
+        2 cells
+        2   CC_LUT2
+
+=== $paramod$06c8643effdd0cd76ce24a7c22bdb199dc0e7f2d\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       94 wires
+      145 wire bits
+        3 public wires
+       54 public wire bits
+        3 ports
+       54 port bits
+      109 cells
+        1   CC_L2T4
+        3   CC_LUT1
+        1   CC_LUT2
+      104   CC_MX2
+
+=== $paramod$1297c5ce6d50f411e8f1875f2f24cd67dfdd801c\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       75 wire bits
+        3 public wires
+       39 public wire bits
+        3 ports
+       39 port bits
+       18 cells
+       18   CC_ADDF
+
+=== $paramod$d595b65dd420ddfd7e977712d0f18315aa5a21c9\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       71 wires
+      122 wire bits
+        3 public wires
+       54 public wire bits
+        3 ports
+       54 port bits
+      100 cells
+       12   CC_L2T4
+        3   CC_LUT1
+       17   CC_LUT2
+       68   CC_MX2
+
+=== $paramod$1602a87b04905d5e0a118d326cbc7b1d116277ef\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       60 wire bits
+        3 public wires
+       60 public wire bits
+        3 ports
+       60 port bits
+       14 cells
+       14   CC_LUT2
+
+=== $paramod$5fb838679cdd2225614f932c1495ec48a778c007\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      110 wire bits
+        3 public wires
+       66 public wire bits
+        3 ports
+       66 port bits
+       22 cells
+       22   CC_ADDF
+
+=== $paramod$4c62172df12211ea2b7b1367d9993ddc6ebe0a0e\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       44 wire bits
+        3 public wires
+       44 public wire bits
+        3 ports
+       44 port bits
+       21 cells
+       21   CC_MX2
+
+=== $paramod$8145d724c19e230c081e90e84aad7d48488a4962\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       42 wire bits
+        3 public wires
+       42 public wire bits
+        3 ports
+       42 port bits
+       20 cells
+       20   CC_MX2
+
+=== $paramod$81674494d6d442e751f64079faf1f8eb293ff62e\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      107 wire bits
+        3 public wires
+       63 public wire bits
+        3 ports
+       63 port bits
+       22 cells
+       22   CC_ADDF
+
+=== $paramod$42294f4bbcdf80361a199a9d8941986bb334fa26\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       46 wire bits
+        3 public wires
+       46 public wire bits
+        3 ports
+       46 port bits
+       23 cells
+        2   CC_LUT2
+       21   CC_MX2
+
+=== $paramod$ac0d9b13e7c7ddcd8fac49a47d2e9bc2b7bc4864\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       23 wire bits
+        3 public wires
+       23 public wire bits
+        3 ports
+       23 port bits
+        1 cells
+        1   CC_LUT2
+
+=== $paramod$7747a25d00d6fda6812c0e7bcf83a5a1517c1e7c\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       97 wires
+      152 wire bits
+        3 public wires
+       58 public wire bits
+        3 ports
+       58 port bits
+      117 cells
+       10   CC_L2T4
+        3   CC_L2T5
+        3   CC_LUT1
+        4   CC_LUT2
+       97   CC_MX2
+
+=== $paramod$1fb33379dbaa6050f05f34c6ac352fcdca80fc46\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      118 wire bits
+        3 public wires
+       70 public wire bits
+        3 ports
+       70 port bits
+       24 cells
+       24   CC_ADDF
+
+=== $paramod$bc15765e5209ef2bf6daed28cbb08282c585082b\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       86 wires
+      143 wire bits
+        3 public wires
+       60 public wire bits
+        3 ports
+       60 port bits
+      115 cells
+       12   CC_L2T4
+        1   CC_L2T5
+        3   CC_LUT1
+       13   CC_LUT2
+       86   CC_MX2
+
+=== $paramod$24a69854e61373d2ef76792c01c114488d4b5ca6\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       21 wire bits
+        3 public wires
+       21 public wire bits
+        3 ports
+       21 port bits
+        7 cells
+        7   CC_LUT2
+
+=== $paramod$c7991a72f5aa2edac4a221f3c290674355ed2d5c\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       62 wire bits
+        3 public wires
+       62 public wire bits
+        3 ports
+       62 port bits
+       31 cells
+        2   CC_LUT2
+       29   CC_MX2
+
+=== $paramod$244a6e4da4f3f7cf0a4e130880f00e7419ea0bf4\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       62 wire bits
+        3 public wires
+       62 public wire bits
+        3 ports
+       62 port bits
+       30 cells
+       30   CC_MX2
+
+=== $paramod$778dafb8b6dc143ff864f3679958129ba00b134f\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      154 wire bits
+        3 public wires
+       92 public wire bits
+        3 ports
+       92 port bits
+       31 cells
+       31   CC_ADDF
+
+=== $paramod$80718e8e174a3f66160ebf9655f08ff4bc306b50\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       64 wire bits
+        3 public wires
+       64 public wire bits
+        3 ports
+       64 port bits
+       31 cells
+       31   CC_MX2
+
+=== $paramod$430163ebc37ae1fc0596f75961f78fd4e280a3f4\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      155 wire bits
+        3 public wires
+       93 public wire bits
+        3 ports
+       93 port bits
+       31 cells
+       31   CC_ADDF
+
+=== $paramod$33bac67e2f8afcaffc95dce931d9ea5d0727dc6f\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       64 wire bits
+        3 public wires
+       64 public wire bits
+        3 ports
+       64 port bits
+       32 cells
+        2   CC_LUT2
+       30   CC_MX2
+
+=== $paramod$4f0b0aa15a2b9157c95adfbc8b7871134a02954a\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       34 wire bits
+        3 public wires
+       34 public wire bits
+        3 ports
+       34 port bits
+        1 cells
+        1   CC_LUT2
+
+=== $paramod$4392d1ac01b0321a1c349410894b6ad18393ed53\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       98 wires
+      153 wire bits
+        3 public wires
+       58 public wire bits
+        3 ports
+       58 port bits
+      117 cells
+       10   CC_L2T4
+        3   CC_L2T5
+        3   CC_LUT1
+        4   CC_LUT2
+       97   CC_MX2
+
+=== $paramod$1b9bc16b7ae5eaf9d6e3b42e1345182891f8ac83\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       97 wire bits
+        3 public wires
+       53 public wire bits
+        3 ports
+       53 port bits
+       22 cells
+       22   CC_ADDF
+
+=== $paramod$69429d251114be45791d75627f87e47deb54c1d6\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       80 wires
+      135 wire bits
+        3 public wires
+       58 public wire bits
+        3 ports
+       58 port bits
+      109 cells
+       11   CC_L2T4
+        3   CC_LUT1
+       15   CC_LUT2
+       80   CC_MX2
+
+=== $paramod$464b905a3c18542b7fe426921c8c2007afff9772\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       52 wire bits
+        3 public wires
+       52 public wire bits
+        3 ports
+       52 port bits
+       10 cells
+       10   CC_LUT2
+
+=== $paramod$a699639aca5b671e28bc79aca8626f572dc0d329\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       97 wires
+      151 wire bits
+        3 public wires
+       57 public wire bits
+        3 ports
+       57 port bits
+      115 cells
+       13   CC_L2T4
+        3   CC_L2T5
+        3   CC_LUT1
+        2   CC_LUT2
+       94   CC_MX2
+
+=== $paramod$10f26fe74eab2f35dc0e1f1bc1f318082af3e61e\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       92 wire bits
+        3 public wires
+       50 public wire bits
+        3 ports
+       50 port bits
+       21 cells
+       21   CC_ADDF
+
+=== $paramod$5d59dae1af652119eb5b010dc50f0abd59e2d4aa\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       77 wires
+      131 wire bits
+        3 public wires
+       57 public wire bits
+        3 ports
+       57 port bits
+      106 cells
+       11   CC_L2T4
+        3   CC_LUT1
+       16   CC_LUT2
+       76   CC_MX2
+
+=== $paramod$d9ca2d0fb40d8d843a72af7f5a66f60420e92cef\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       54 wire bits
+        3 public wires
+       54 public wire bits
+        3 ports
+       54 port bits
+       11 cells
+       11   CC_LUT2
+
+=== $paramod$2eb7383b4a46fe610f059f4936f64a576a77fa91\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       56 wire bits
+        3 public wires
+       56 public wire bits
+        3 ports
+       56 port bits
+       27 cells
+       27   CC_MX2
+
+=== $paramod$df8c23bf23ccf504b3270d3153c1167df38752bf\ui_plus_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      112 wire bits
+        3 public wires
+       58 public wire bits
+        3 ports
+       58 port bits
+       27 cells
+       27   CC_ADDF
+
+=== $paramod$03cf0e4f24d5da60abf57699f2bcd6271de6ea7e\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       56 wire bits
+        3 public wires
+       56 public wire bits
+        3 ports
+       56 port bits
+       28 cells
+        2   CC_LUT2
+       26   CC_MX2
+
+=== $paramod$9bcf126665ed412456f1cffef05e17a5ca101e31\ui_bit_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       30 wire bits
+        3 public wires
+       30 public wire bits
+        3 ports
+       30 port bits
+        1 cells
+        1   CC_LUT2
+
+=== $paramod$0d18c5bfdace3f8ff2e8550f0daa49f1e21c7b44\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       34 wire bits
+        3 public wires
+       34 public wire bits
+        3 ports
+       34 port bits
+        1 cells
+        1   CC_MX2
+
+=== $paramod$d11567004e403ad92b924e37f863647048d3f984\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+        4 wire bits
+        3 public wires
+        4 public wire bits
+        3 ports
+        4 port bits
+        2 cells
+        2   CC_LUT2
+
+=== $paramod$4270aac886c79b732ba33cc05f1706c1c2188203\ui_rshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       39 wire bits
+        3 public wires
+       39 public wire bits
+        3 ports
+       39 port bits
+        7 cells
+        7   CC_MX2
+
+=== $paramod$dda2e6ee79a4e70685941592bc1fa205da30d65b\ui_lshift_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+       16 wire bits
+        3 public wires
+       16 public wire bits
+        3 ports
+       16 port bits
+        8 cells
+        2   CC_LUT2
+        6   CC_MX2
+
+=== $paramod$ff668bebfc74a6157eecaa7fe3b6732549bae970\multi_read_cond_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+        4 wire bits
+        2 public wires
+        4 public wire bits
+        2 ports
+        4 port bits
+
+=== $paramod$fc3fa4d18590dca89fecb28708dcece7161e0e58\truth_not_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+        2 wire bits
+        2 public wires
+        2 public wire bits
+        2 ports
+        2 port bits
+        1 cells
+        1   CC_LUT1
+
+=== $paramod$1c4c4215c57e7ba15d78b2917619bbb41eef022e\truth_and_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        3 wires
+        3 wire bits
+        3 public wires
+        3 public wire bits
+        3 ports
+        3 port bits
+        1 cells
+        1   CC_LUT2
+
+=== $paramod$fcd9e8bede1f335a35312a185f15f3bf47ee0ce9\ASSIGN_UNSIGNED_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       42 wire bits
+        2 public wires
+       42 public wire bits
+        2 ports
+       42 port bits
+
+=== $paramod$11063e3f0d9517c3138d2b86e851aa9109ef8baa\mult_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+      129 wire bits
+        4 public wires
+      129 public wire bits
+        4 ports
+      129 port bits
+        1 cells
+        1   CC_MULT
+
+=== $paramod$f3f991b736dcf5f0e7f91ec30556fb2d7e5ebd48\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       51 wire bits
+        5 public wires
+       51 public wire bits
+        5 ports
+       51 port bits
+       24 cells
+       24   CC_DFF
+
+=== $paramod$84a1bb3ad0ddb1287ae38b6af10b06734a36e7ae\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       55 wire bits
+        5 public wires
+       55 public wire bits
+        5 ports
+       55 port bits
+       26 cells
+       26   CC_DFF
+
+=== $paramod$9b623c32e657e98e8c0ad109025014cb68c06d62\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        7 wire bits
+        5 public wires
+        7 public wire bits
+        5 ports
+        7 port bits
+        2 cells
+        2   CC_DFF
+
+=== $paramod$5330b8d36dee2afb1daeda8e7d20434b376c96fa\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       43 wire bits
+        5 public wires
+       43 public wire bits
+        5 ports
+       43 port bits
+       20 cells
+       20   CC_DFF
+
+=== $paramod$527fe07ef272be019aa3af8293f735c911738e94\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       39 wire bits
+        5 public wires
+       39 public wire bits
+        5 ports
+       39 port bits
+       18 cells
+       18   CC_DFF
+
+=== $paramod$d269154361666cdf41973ac5c6766dc7fbfab2e7\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        9 wire bits
+        5 public wires
+        9 public wire bits
+        5 ports
+        9 port bits
+        3 cells
+        3   CC_DFF
+
+=== $paramod$cf0ed8b6045be653a14503e9615576dda2ef4860\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       33 wire bits
+        5 public wires
+       33 public wire bits
+        5 ports
+       33 port bits
+       15 cells
+       15   CC_DFF
+
+=== $paramod$c8c51ea0df5c23c36d96827051119d3d6ebe9567\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       15 wire bits
+        5 public wires
+       15 public wire bits
+        5 ports
+       15 port bits
+        6 cells
+        6   CC_DFF
+
+=== $paramod$fcd9e8bede1f335a35312a185f15f3bf47ee0ce9\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       45 wire bits
+        5 public wires
+       45 public wire bits
+        5 ports
+       45 port bits
+       21 cells
+       21   CC_DFF
+
+=== $paramod$4eb46b699aa2e4275c7371628ad5bb621d31ec20\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       53 wire bits
+        5 public wires
+       53 public wire bits
+        5 ports
+       53 port bits
+       25 cells
+       25   CC_DFF
+
+=== $paramod$acbecbd1c8b84e6bebe50ba2b148f5dab9cdf339\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       57 wire bits
+        5 public wires
+       57 public wire bits
+        5 ports
+       57 port bits
+       27 cells
+       27   CC_DFF
+
+=== $paramod$acbecbd1c8b84e6bebe50ba2b148f5dab9cdf339\register_STD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       57 wire bits
+        5 public wires
+       57 public wire bits
+        5 ports
+       57 port bits
+       27 cells
+       27   CC_DFF
+
+=== $paramod$630811e55a688d04f1ab9fa97329f2f5112cc698\register_STD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       61 wire bits
+        5 public wires
+       61 public wire bits
+        5 ports
+       61 port bits
+       29 cells
+       29   CC_DFF
+
+=== $paramod$958610c6648ed4f99a69c014699f4e405bbfe000\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       49 wire bits
+        5 public wires
+       49 public wire bits
+        5 ports
+       49 port bits
+       23 cells
+       23   CC_DFF
+
+=== $paramod$0c834b1b8a92718df42fea9de6b6bd344f9fe094\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       59 wire bits
+        5 public wires
+       59 public wire bits
+        5 ports
+       59 port bits
+       28 cells
+       28   CC_DFF
+
+=== $paramod$630811e55a688d04f1ab9fa97329f2f5112cc698\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       61 wire bits
+        5 public wires
+       61 public wire bits
+        5 ports
+       61 port bits
+       29 cells
+       29   CC_DFF
+
+=== $paramod$9b623c32e657e98e8c0ad109025014cb68c06d62\register_STD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        7 wire bits
+        5 public wires
+        7 public wire bits
+        5 ports
+        7 port bits
+        2 cells
+        2   CC_DFF
+
+=== $paramod$527fe07ef272be019aa3af8293f735c911738e94\register_STD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       39 wire bits
+        5 public wires
+       39 public wire bits
+        5 ports
+       39 port bits
+       18 cells
+       18   CC_DFF
+
+=== $paramod$547f715a253eae4c688fa5ef2da99c781a75b5a2\register_STD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       31 wire bits
+        5 public wires
+       31 public wire bits
+        5 ports
+       31 port bits
+       14 cells
+       14   CC_DFF
+
+=== $paramod$f15d0286d6b80be5fda7850c230b56edc1003bfb\register_STD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       47 wire bits
+        5 public wires
+       47 public wire bits
+        5 ports
+       47 port bits
+       22 cells
+       22   CC_DFF
+
+=== $paramod$99663b4d1c15e0e64b0079132f5ebc8831d58db7\register_STD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       23 wire bits
+        5 public wires
+       23 public wire bits
+        5 ports
+       23 port bits
+       10 cells
+       10   CC_DFF
+
+=== $paramod$17ee67bc8ba965367dd31e1d72cca514ff6a5a4e\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       63 wire bits
+        5 public wires
+       63 public wire bits
+        5 ports
+       63 port bits
+       30 cells
+       30   CC_DFF
+
+=== $paramod$958610c6648ed4f99a69c014699f4e405bbfe000\register_STD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       49 wire bits
+        5 public wires
+       49 public wire bits
+        5 ports
+       49 port bits
+       23 cells
+       23   CC_DFF
+
+=== $paramod$6fd4dde1eadd81c81d9f9d0a0687e6b27661e2fa\register_STD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       19 wire bits
+        5 public wires
+       19 public wire bits
+        5 ports
+       19 port bits
+        8 cells
+        8   CC_DFF
+
+=== $paramod$142e2a1170f87e6188b5b90a7ce3201c3c00788a\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       65 wire bits
+        5 public wires
+       65 public wire bits
+        5 ports
+       65 port bits
+       31 cells
+       31   CC_DFF
+
+=== $paramod$fc3fa4d18590dca89fecb28708dcece7161e0e58\register_STD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        5 wire bits
+        5 public wires
+        5 public wire bits
+        5 ports
+        5 port bits
+        1 cells
+        1   CC_DFF
+
+=== $paramod$142e2a1170f87e6188b5b90a7ce3201c3c00788a\register_STD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       65 wire bits
+        5 public wires
+       65 public wire bits
+        5 ports
+       65 port bits
+       31 cells
+       31   CC_DFF
+
+=== $paramod$fc3fa4d18590dca89fecb28708dcece7161e0e58\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+        5 wire bits
+        5 public wires
+        5 public wire bits
+        5 ports
+        5 port bits
+        1 cells
+        1   CC_DFF
+
+=== $paramod$17ee67bc8ba965367dd31e1d72cca514ff6a5a4e\register_STD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       63 wire bits
+        5 public wires
+       63 public wire bits
+        5 ports
+       63 port bits
+       30 cells
+       30   CC_DFF
+
+=== $paramod$059e13e0c994db2bc03932ed7f4724fa249490b8\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      131 wire bits
+        5 public wires
+      131 public wire bits
+        5 ports
+      131 port bits
+       64 cells
+       64   CC_DFF
+
+=== $paramod$059e13e0c994db2bc03932ed7f4724fa249490b8\register_STD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+      131 wire bits
+        5 public wires
+      131 public wire bits
+        5 ports
+      131 port bits
+       64 cells
+       64   CC_DFF
+
+=== $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\register_STD ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       67 wire bits
+        5 public wires
+       67 public wire bits
+        5 ports
+       67 port bits
+       32 cells
+       32   CC_DFF
+
+=== $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\register_SE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        5 wires
+       67 wire bits
+        5 public wires
+       67 public wire bits
+        5 ports
+       67 port bits
+       32 cells
+       32   CC_DFF
+
+=== $paramod$c926961c8d7ed25c1a605665a0fffaef92a67a0a\ui_mult_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       84 wire bits
+        4 public wires
+       84 public wire bits
+        4 ports
+       84 port bits
+        1 cells
+        1   CC_MULT
+
+=== $paramod$ca25e2962f88b84b8446fae430ca6d01c6806a01\ui_mult_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+      118 wire bits
+        4 public wires
+      118 public wire bits
+        4 ports
+      118 port bits
+        1 cells
+        1   CC_MULT
+
+=== $paramod$f762a98045f9558ebd375febc8e7faec97a48614\ui_mult_expr_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       86 wire bits
+        4 public wires
+       86 public wire bits
+        4 ports
+       86 port bits
+        1 cells
+        1   CC_MULT
+
+=== controller_forward_kernel ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      919 wires
+      927 wire bits
+      732 public wires
+      740 public wire bits
+      731 ports
+      733 port bits
+      360 cells
+        7   CC_DFF
+      226   CC_L2T4
+       31   CC_L2T5
+       96   CC_LUT2
+
+=== $paramod$63c78825b4355e99c5652f751842916541197fb2\datapath_forward_kernel ===
+
+        +----------Local Count, excluding submodules.
+        | 
+     2907 wires
+    65500 wire bits
+     2907 public wires
+    65500 public wire bits
+      743 ports
+     1345 port bits
+     2094 submodules
+        1   $paramod$00a4aee8f3497eb6ccfcd4ea09e6a5fbc03feef1\constant_value
+        1   $paramod$01cb43fa2d0a469f72b4f0508c06421ebb46d951\ui_rshift_expr_FU
+        1   $paramod$01d2d38093048c7a0d0d549a599f2d7063546743\UUdata_converter_FU
+        1   $paramod$02310ab635537e28d134a98acd6e73fc3a6cca1b\ARRAY_1D_STD_BRAM_NN_SDS
+        3   $paramod$0353d0730365e1d2972e83dd764a59689ea4c836\ui_bit_and_expr_FU
+       16   $paramod$0362f195110a48064634ec05d0fc8641aaeb1e14\cond_expr_FU
+        1   $paramod$03cf0e4f24d5da60abf57699f2bcd6271de6ea7e\ui_lshift_expr_FU
+        9   $paramod$059e13e0c994db2bc03932ed7f4724fa249490b8\IUdata_converter_FU
+        3   $paramod$059e13e0c994db2bc03932ed7f4724fa249490b8\UUdata_converter_FU
+       11   $paramod$059e13e0c994db2bc03932ed7f4724fa249490b8\register_SE
+        5   $paramod$059e13e0c994db2bc03932ed7f4724fa249490b8\register_STD
+        1   $paramod$066e18c3caffa731b80f0d62dbaa3451d735b00b\ui_pointer_plus_expr_FU
+        1   $paramod$06c8643effdd0cd76ce24a7c22bdb199dc0e7f2d\ui_rshift_expr_FU
+        7   $paramod$0818a2e2f3ae1faff05775b3b570184e515b4b20\ui_bit_ior_concat_expr_FU
+        1   $paramod$093be3b0f5c71b8834e7faa1d1b69744f7903726\ui_ne_expr_FU
+        1   $paramod$0bcc82da9a2ba68703da8df2a0d0644056c60881\ARRAY_1D_STD_BRAM_NN_SDS
+        2   $paramod$0c834b1b8a92718df42fea9de6b6bd344f9fe094\register_SE
+       22   $paramod$0cf4e1451774bb1d0b8af1650912819bb1fcfd58\ui_lshift_expr_FU
+        2   $paramod$0d18c5bfdace3f8ff2e8550f0daa49f1e21c7b44\ui_rshift_expr_FU
+        3   $paramod$0d4f0854953a395535ad05835391672d865756cf\ARRAY_1D_STD_DISTRAM_NN_SDS
+        3   $paramod$0e2c2ddbed2cb55d6b986292d4ca8baaef1e4dae\ui_rshift_expr_FU
+        1   $paramod$0f2a523bfdd791ffda91abb697717c4d0401920d\ui_bit_ior_concat_expr_FU
+        1   $paramod$10d669d14f4cd518cfcf7d6ea78907c8cdb81bb4\constant_value
+        1   $paramod$10f26fe74eab2f35dc0e1f1bc1f318082af3e61e\ui_plus_expr_FU
+        1   $paramod$11063e3f0d9517c3138d2b86e851aa9109ef8baa\mult_expr_FU
+        2   $paramod$11711a7746327629ab039fd38447a1f9e5cc5e92\ui_lshift_expr_FU
+       28   $paramod$1244ffb1f73da70fb702c665a122c4b1666378e6\max_expr_FU
+       20   $paramod$1244ffb1f73da70fb702c665a122c4b1666378e6\ui_plus_expr_FU
+        1   $paramod$1277c8d676336a5744466088f2c145f704c705ed\constant_value
+       12   $paramod$128de7f164681db063f562e568858ea376598552\ui_rshift_expr_FU
+        1   $paramod$1297c5ce6d50f411e8f1875f2f24cd67dfdd801c\ui_plus_expr_FU
+       23   $paramod$142e2a1170f87e6188b5b90a7ce3201c3c00788a\register_SE
+        6   $paramod$142e2a1170f87e6188b5b90a7ce3201c3c00788a\register_STD
+       20   $paramod$1496bef1894acb2be2c4c901d2077c2b487295cf\ui_bit_ior_expr_FU
+        1   $paramod$1602a87b04905d5e0a118d326cbc7b1d116277ef\ui_bit_and_expr_FU
+        1   $paramod$160311113131cd13cec14c7b8de9259350e3b2e1\ui_rshift_expr_FU
+        1   $paramod$17e30c9e2aefc05ce17e7def5bdd4c1df876586e\ui_eq_expr_FU
+        1   $paramod$17e30c9e2aefc05ce17e7def5bdd4c1df876586e\ui_ne_expr_FU
+        7   $paramod$17ee67bc8ba965367dd31e1d72cca514ff6a5a4e\register_SE
+        3   $paramod$17ee67bc8ba965367dd31e1d72cca514ff6a5a4e\register_STD
+        1   $paramod$1832814b11b8e26bc966785939bc08e4aec65e41\constant_value
+        1   $paramod$1862422129befe3c47a0d7ef4c0373675df616ff\ui_lshift_expr_FU
+        1   $paramod$188147780a6d78886e9d0409a955ca99c1b06827\ui_rshift_expr_FU
+        1   $paramod$19fc4528250a855d914caab4c1d1f2a15d5f18ae\ui_lshift_expr_FU
+        1   $paramod$1a4309d654349cbda8923c3e006da1cd2d9f72f0\constant_value
+       16   $paramod$1b43dd5c8826731ac22026fac4833bde76bcac29\rshift_expr_FU
+       17   $paramod$1b9bc16b7ae5eaf9d6e3b42e1345182891f8ac83\ui_plus_expr_FU
+        3   $paramod$1c37aed310255d5c196d13e47b2d6b1103ef15b9\ui_mult_expr_FU
+        2   $paramod$1c4c4215c57e7ba15d78b2917619bbb41eef022e\truth_and_expr_FU
+        2   $paramod$1c4c4215c57e7ba15d78b2917619bbb41eef022e\ui_bit_and_expr_FU
+        1   $paramod$1c871f265fddbdeaffd1d7e3ac684670f23e5241\ui_plus_expr_FU
+        2   $paramod$1c8b41650ea67b92c0b5b051c2cc2823240348d1\UUdata_converter_FU
+        1   $paramod$1e65649b27e2f58d28af01136bd920069ea4d941\ui_lshift_expr_FU
+        1   $paramod$1e795791dde7799758baf06f6cf0924e31f86558\ui_minus_expr_FU
+        1   $paramod$1fb33379dbaa6050f05f34c6ac352fcdca80fc46\ui_plus_expr_FU
+        1   $paramod$200ec4a854461caeb2edc6095273b5b851bbfbdb\constant_value
+        6   $paramod$2116ef1e45d0bcadf0761ca17ae79ec7d5d349c0\ui_bit_ior_expr_FU
+        1   $paramod$2146e0e3cf2fb4e09c83da563aea36dd3fdf3459\constant_value
+        1   $paramod$2159bb21d504b6960a77dcc8902d312b82cf6814\constant_value
+        1   $paramod$22e2baa4a1bf20aebea83f63469185c3c8c7547b\constant_value
+        2   $paramod$239adadebff1fd574306033ebdcd3ec8c14765c3\ui_bit_ior_concat_expr_FU
+        1   $paramod$244a6e4da4f3f7cf0a4e130880f00e7419ea0bf4\ui_rshift_expr_FU
+        2   $paramod$24a69854e61373d2ef76792c01c114488d4b5ca6\MUX_GATE
+        1   $paramod$24a69854e61373d2ef76792c01c114488d4b5ca6\ui_bit_and_expr_FU
+        1   $paramod$24e2c9400f752c33b36a747ba7f35cf8d27dbde0\ui_bit_ior_concat_expr_FU
+        2   $paramod$28cece0fb75e243e9e43a793f846b5ced1f4a420\ui_plus_expr_FU
+        1   $paramod$29372535b1d38b155f82f0ada23885a1859b15a4\constant_value
+        1   $paramod$294cb6d834877c8330371a278a33ca89cdc2b173\ui_bit_and_expr_FU
+       11   $paramod$29f52ef91f392d334b3e4b84fabbd214a4de5cdc\ui_bit_ior_concat_expr_FU
+        1   $paramod$2c7c77e34706f903a5528d21a76141b02c7d39be\constant_value
+        1   $paramod$2d57279e8bdb1a09c22b3458be7891585536abdd\ui_plus_expr_FU
+        1   $paramod$2eb7383b4a46fe610f059f4936f64a576a77fa91\ui_rshift_expr_FU
+       26   $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\IIdata_converter_FU
+       70   $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\UIdata_converter_FU
+       87   $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\UUdata_converter_FU
+        9   $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\addr_expr_FU
+      218   $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\register_SE
+       50   $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\register_STD
+        4   $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\ui_negate_expr_FU
+        1   $paramod$2ffe91d42a344585170da73f63b49f3854755caa\ui_bit_and_expr_FU
+        1   $paramod$30e7708cc2366d0393e38e123243fd20ff5e7bd2\constant_value
+        1   $paramod$31245cba250fceb2950a5d141d8b025e3894dd64\ui_ternary_plus_expr_FU
+        1   $paramod$31377c15e065a4408eb9d0409cb4778b9f7b4bc1\constant_value
+        1   $paramod$313df75cb48785491fa17b95a610cc74666042be\ui_lshift_expr_FU
+        1   $paramod$32ef487bd3c8cdf2666bbf5f648b0b8b01c19a2f\ui_plus_expr_FU
+        1   $paramod$338d1c85e5382ec569bc3792466a7593effd3a9d\constant_value
+        6   $paramod$33bac67e2f8afcaffc95dce931d9ea5d0727dc6f\ui_lshift_expr_FU
+        1   $paramod$346f410f5cdf1d2b41ccd84b761e8f3cd85f487a\constant_value
+        2   $paramod$347acadadd88be4b2c77421c831ebcef329e76cf\ui_lshift_expr_FU
+        1   $paramod$3503a4e7192851b7bae94d1a23a034bd039ea313\ui_lshift_expr_FU
+        1   $paramod$35255290fe1251b47bba1e98ec802b9d3c4f5f79\constant_value
+        1   $paramod$35e8288764f8e2c2a676568b8c118117dcd7c2b9\ui_rshift_expr_FU
+        1   $paramod$369f0e5bc30963fa1b58b33bc4b2acee72a52dcf\constant_value
+        1   $paramod$36ce9b7d35b4f1e3d7f24602b0204a6f7edd88d7\constant_value
+        1   $paramod$377dfa95f9152ea67c5616f95e3d8049e52c4e1c\constant_value
+        1   $paramod$3782f7bf3b719a58bf86a9fbb067c9d94f5bd98e\ui_plus_expr_FU
+        1   $paramod$37e0aa8ac05c6167385b8f7e8cb02ae731b7f0fa\constant_value
+        7   $paramod$389e0763ad7351e5f03d2b85c46b655f8da57a85\ui_rshift_expr_FU
+        1   $paramod$392c405e58333601113a233d51a6d6ac678339d0\ui_mult_expr_FU
+        1   $paramod$3a16599c15b80c70ec24377b6208213a5ac8dd34\constant_value
+        1   $paramod$3a8997195611265a529fb05ff21eea8da69b4545\ui_rshift_expr_FU
+        2   $paramod$3bc558083eb6eb9f37b4281d4a83978bd7a86cd7\ui_bit_ior_concat_expr_FU
+        1   $paramod$3ca18a5cde01059935cfc5d1244aac10f7ea76bf\ui_lshift_expr_FU
+        2   $paramod$3dcc16f3b45bcbfe0ec2002525a5ea385f3e2ceb\ui_rshift_expr_FU
+        1   $paramod$3f2d1f2e5db336d9c605e5097d79f5491b01661b\ui_plus_expr_FU
+        1   $paramod$40b45fc8f4d956f83493f09755f43c8d62caab6c\ui_lshift_expr_FU
+       16   $paramod$41966528d7d261415cf82e1b683f7e8fd2768e45\MUX_GATE
+        9   $paramod$41966528d7d261415cf82e1b683f7e8fd2768e45\ui_plus_expr_FU
+        4   $paramod$41d8a1432fcaee703b1c8e8779a10148818e9a91\ui_plus_expr_FU
+        1   $paramod$42294f4bbcdf80361a199a9d8941986bb334fa26\ui_lshift_expr_FU
+        1   $paramod$4270aac886c79b732ba33cc05f1706c1c2188203\ui_rshift_expr_FU
+        2   $paramod$430163ebc37ae1fc0596f75961f78fd4e280a3f4\MUX_GATE
+        8   $paramod$430163ebc37ae1fc0596f75961f78fd4e280a3f4\ui_plus_expr_FU
+       21   $paramod$4392d1ac01b0321a1c349410894b6ad18393ed53\ui_rshift_expr_FU
+      133   $paramod$4511c04e2ee06e04229c0d2448983a1b534cfff1\ui_pointer_plus_expr_FU
+        1   $paramod$461ce674c77eb5a7e25763408743f96905258e2b\BMEMORY_CTRLN
+       21   $paramod$464b905a3c18542b7fe426921c8c2007afff9772\ui_bit_and_expr_FU
+        1   $paramod$46a41eea3bcd8af0bc1806c792fcd2dc379e18bb\ui_lshift_expr_FU
+        1   $paramod$471d7317bc6108b15d03af13e558246d3c55afa1\constant_value
+        2   $paramod$48413c44d1b1b05af34ce7c5b320eb643656dc07\ternary_plus_expr_FU
+        1   $paramod$4917231605ef0f11ef95396bb756b326fcfe09d6\ui_plus_expr_FU
+        1   $paramod$4a1dfdfacf1e4658251c3c91344399091344e8db\ui_plus_expr_FU
+        5   $paramod$4aee726d6030f4b05aa30c65e0cc35c2b3250dbb\ui_lshift_expr_FU
+        9   $paramod$4bf56b5a9b0a582c83c4cebd72863b5dd4db7ff7\MUX_GATE
+        1   $paramod$4c62172df12211ea2b7b1367d9993ddc6ebe0a0e\ui_rshift_expr_FU
+        2   $paramod$4eb46b699aa2e4275c7371628ad5bb621d31ec20\register_SE
+       16   $paramod$4f0b0aa15a2b9157c95adfbc8b7871134a02954a\lt_expr_FU
+       12   $paramod$4f0b0aa15a2b9157c95adfbc8b7871134a02954a\ui_bit_and_expr_FU
+        9   $paramod$505e3dff213acb7743af79f1d56ad0a5d9d9548a\UUdata_converter_FU
+        1   $paramod$50ae625d1ef9deaa52fde82557b8fc4985b2b4ce\ui_rshift_expr_FU
+        1   $paramod$50af4945c962d343234c3c0cb53fa84d143e0df1\UUdata_converter_FU
+        1   $paramod$51f32c29f13d36f63f949c527e81e917a5e94bc0\constant_value
+        1   $paramod$527fe07ef272be019aa3af8293f735c911738e94\register_SE
+        1   $paramod$527fe07ef272be019aa3af8293f735c911738e94\register_STD
+        1   $paramod$5330b8d36dee2afb1daeda8e7d20434b376c96fa\register_SE
+        1   $paramod$541be0cdd2753d9df36e73e6d39ed648190902e1\ARRAY_1D_STD_BRAM_NN_SDS
+        1   $paramod$5455fd4fe51c7d4b8114fa952a2fdf178b712e2b\ui_lshift_expr_FU
+        1   $paramod$547f715a253eae4c688fa5ef2da99c781a75b5a2\register_STD
+        4   $paramod$5754c5f6477467d0e73a722bb06de0faa8bf65dd\MUX_GATE
+        1   $paramod$57930a3a7b515b4d51f25972992bcd076a54461a\UUdata_converter_FU
+        1   $paramod$57d69141ce42370e8c5ea3837e424c23293c1134\ui_plus_expr_FU
+        1   $paramod$588f059d8ee5ee286d8005e92ed5e2f45b3ae3bd\ui_lshift_expr_FU
+        1   $paramod$58e21e3261d5f55a0bc05143d3ea2660b12bd249\ui_ne_expr_FU
+        1   $paramod$59035894a6cd0145a24d2dfe218e8f637b1d5d6d\constant_value
+        1   $paramod$5bdcb09aedaf619651549d2eb2e604929b50d9ae\ui_rshift_expr_FU
+        1   $paramod$5be25196d2184162b17622b90a893f61b7259b46\ui_lshift_expr_FU
+        3   $paramod$5d59dae1af652119eb5b010dc50f0abd59e2d4aa\ui_lshift_expr_FU
+        1   $paramod$5d6f97e0c4be8b38f91093e87c82c0036117b955\ui_mult_expr_FU
+      243   $paramod$5e567bc1f24086dd8eefb1ece4d88a0c5bb6306e\MUX_GATE
+        7   $paramod$5e567bc1f24086dd8eefb1ece4d88a0c5bb6306e\ui_plus_expr_FU
+        1   $paramod$5f5abef83411d44061ae0b3ed499cf0bfa26f4cd\ui_bit_and_expr_FU
+        4   $paramod$5fb838679cdd2225614f932c1495ec48a778c007\ui_plus_expr_FU
+        1   $paramod$60586792ee84e0ca99493313beae33a5b29111c3\constant_value
+        1   $paramod$606a2e1aabe9aa38e18c6d006e3473f874fe8f50\ui_minus_expr_FU
+        7   $paramod$630811e55a688d04f1ab9fa97329f2f5112cc698\register_SE
+        1   $paramod$630811e55a688d04f1ab9fa97329f2f5112cc698\register_STD
+        1   $paramod$66092f923e950aacb67b4aa98bc5339b1163be6d\constant_value
+        1   $paramod$67679d561afc7ba83cf25c539193c8dce5376a3b\ui_bit_ior_concat_expr_FU
+        1   $paramod$68e21b922d35df422b8637e461c9b16753d90a1f\constant_value
+       21   $paramod$69429d251114be45791d75627f87e47deb54c1d6\ui_lshift_expr_FU
+        1   $paramod$69c3e3522a05eabfd7efdee24b0ec879ec93b39b\ui_plus_expr_FU
+        1   $paramod$6d7b52bf37eaa3f82ae866b65f5b42d2729f2a89\constant_value
+        1   $paramod$6dc71da14843c62797fbc089222b986f5b2f296c\ui_minus_expr_FU
+        1   $paramod$6e37fe2f223807473d4ae6b034d13e94d074c07c\constant_value
+        2   $paramod$6fd4dde1eadd81c81d9f9d0a0687e6b27661e2fa\UUdata_converter_FU
+        2   $paramod$6fd4dde1eadd81c81d9f9d0a0687e6b27661e2fa\register_STD
+        1   $paramod$71d5bdaf681c384c4cfeb6e40cd1b2d7fe65e545\ui_bit_ior_concat_expr_FU
+        1   $paramod$742271240ba16d3db2d0dc65a112cc24af1e78fc\constant_value
+        3   $paramod$75029fe1c7c594919be95a58fd1fe042ea7c7656\ASSIGN_UNSIGNED_FU
+       12   $paramod$75029fe1c7c594919be95a58fd1fe042ea7c7656\UUdata_converter_FU
+        1   $paramod$77122074ac61eccd2ce385108b6f0a28cf09c647\ui_plus_expr_FU
+        2   $paramod$7747a25d00d6fda6812c0e7bcf83a5a1517c1e7c\ui_rshift_expr_FU
+        3   $paramod$778dafb8b6dc143ff864f3679958129ba00b134f\ui_plus_expr_FU
+        1   $paramod$7831458411b0b97b5acbddb0a5a3c5e6f23fb390\constant_value
+        1   $paramod$78e31d2dc06295a2ec2fc5d8eb52cf24adb29f43\ui_plus_expr_FU
+        1   $paramod$7c5c8122cc300185632693528fbde5f10a9e8eb1\constant_value
+        1   $paramod$7c7de9a07ed35b407acdf908930428e4f9e9d5da\ui_lshift_expr_FU
+        1   $paramod$7d2952ea9df9bb27b45fa93151fd6624c3d6ffb5\UUdata_converter_FU
+        1   $paramod$7da24dc8df61cb3db874c83642cfd276d9d8e82c\UUdata_converter_FU
+        1   $paramod$7e6c3ba683d74af2641ca1362cd2f86c8b6c9c0b\ui_minus_expr_FU
+        1   $paramod$7f72cb72ae640187ca8b8ea428d44215e61ecbdd\ui_plus_expr_FU
+       17   $paramod$7fa071c106a0d1d45126015ceefd78a741fd561c\UUdata_converter_FU
+        1   $paramod$7fab82333decaee98679434fa6f4eebc2d3bb7a3\constant_value
+        2   $paramod$80428b765c8b7e11ed76b0b7828b4b3d0eeb36e1\ui_plus_expr_FU
+        7   $paramod$80718e8e174a3f66160ebf9655f08ff4bc306b50\ui_rshift_expr_FU
+        1   $paramod$80c0ec2ede5446ed1cf583dc0eca4f2bd1cf1f58\constant_value
+        1   $paramod$80d9ee7e68b3979fe729e2a7c5580f9180954f5d\ui_mult_expr_FU
+        1   $paramod$8145d724c19e230c081e90e84aad7d48488a4962\ui_rshift_expr_FU
+        2   $paramod$81674494d6d442e751f64079faf1f8eb293ff62e\ui_plus_expr_FU
+        3   $paramod$8207d7b8d55ad9cb277c1589c9e24a87aefaa7ac\ui_bit_ior_concat_expr_FU
+        1   $paramod$82a301868c3e1866b09701171dd8768bcab53e7a\ui_rshift_expr_FU
+        1   $paramod$8372e39439a77a31b7180698a9c898bb9fa1dae8\constant_value
+        1   $paramod$84a1bb3ad0ddb1287ae38b6af10b06734a36e7ae\register_SE
+        1   $paramod$8573d5e7822d1063e5533f5fc1ef11b06e1099b6\ASSIGN_UNSIGNED_FU
+        2   $paramod$8573d5e7822d1063e5533f5fc1ef11b06e1099b6\UUdata_converter_FU
+        3   $paramod$8600bb52af4bbbad3feb4fee156b683c5951e1f8\ui_lshift_expr_FU
+        1   $paramod$898106cc6b0ac2b367efc6c4508c4023b5e9a1d5\constant_value
+        1   $paramod$89eab28fc0bd40a94e46aa5fedc13a974c0071e6\constant_value
+        1   $paramod$8a01078a8f379acae9563ec7f228672db0a8c759\constant_value
+        1   $paramod$8a538b17db97a30633c9a22b6f6be5aabc38bd9c\ui_eq_expr_FU
+        1   $paramod$8ad395c14b20d875357cfab78f86438257268c25\constant_value
+        2   $paramod$8b722bbd984799655380f8a211004fc1324e0112\ui_lshift_expr_FU
+        1   $paramod$8d156137434d0f08d820d0d35986e940e3d9a586\constant_value
+        1   $paramod$8d55e9d715aa9ef4d0392869e1f4de60d4883848\ui_bit_ior_concat_expr_FU
+        1   $paramod$8d999d2ccd66c4813ffd10cddf24e3a4fa4800a2\UUdata_converter_FU
+        1   $paramod$8eef565c484191fa60acc9219d0dbf17a8049f5d\constant_value
+       21   $paramod$905c8a78b60bac05aa9d59e330571daf21c371bb\ui_bit_ior_concat_expr_FU
+        6   $paramod$907ad41a7ffefb88ad581288bdf3f19a35842f27\ui_bit_and_expr_FU
+        1   $paramod$92f10ddf623167eb5335bd9367bbc341b11285bd\UUdata_converter_FU
+        1   $paramod$92f69c14e9da5dde8d0b11b1fb2614a44c259024\ui_plus_expr_FU
+        1   $paramod$937248015bc3ba80d808fedc26baee90762069de\ui_mult_expr_FU
+       95   $paramod$93a0c8d7101c049bfb20b4b27c4dd338c5eab10e\ui_lshift_expr_FU
+        1   $paramod$93abdc916fab641665d64b53c7648aa4b1555a06\ui_rshift_expr_FU
+        1   $paramod$94418b2aa8ddf62a94da5a2c314c13e2a575fb84\ui_lshift_expr_FU
+        4   $paramod$94418b2aa8ddf62a94da5a2c314c13e2a575fb84\ui_rshift_expr_FU
+       29   $paramod$954600d312a820d4b282603fd4f7941b8327fd3b\ui_pointer_plus_expr_FU
+       14   $paramod$955fa3edff02319f657e8e5a9cc0bda4e00f927f\ui_rshift_expr_FU
+        1   $paramod$958610c6648ed4f99a69c014699f4e405bbfe000\register_SE
+        2   $paramod$958610c6648ed4f99a69c014699f4e405bbfe000\register_STD
+       13   $paramod$96621aa5c89930d743112c5710f2ebc094c7d9d4\ui_lshift_expr_FU
+        1   $paramod$9710ce7877359fa49c42a7b8241ed559f5ee48d6\ui_plus_expr_FU
+        1   $paramod$9749c44212d41855d63845a6e6ba519c32396446\UUdata_converter_FU
+        1   $paramod$9874539181a5e7d23c6fa84a9c02f7d25eb1caea\constant_value
+        3   $paramod$98da4e3e00d7d8acc8ff5d9da2c65fa939d6a158\ui_eq_expr_FU
+        3   $paramod$99663b4d1c15e0e64b0079132f5ebc8831d58db7\register_STD
+        1   $paramod$9a57d83e04ebd57890bf8fb376d1ef0e2eb0bb45\constant_value
+        1   $paramod$9b623c32e657e98e8c0ad109025014cb68c06d62\register_SE
+        1   $paramod$9b623c32e657e98e8c0ad109025014cb68c06d62\register_STD
+        1   $paramod$9bcf126665ed412456f1cffef05e17a5ca101e31\ui_bit_and_expr_FU
+        1   $paramod$9ce2c8e5879425e29b349a45e16a4e361ab79b34\ui_rshift_expr_FU
+        1   $paramod$9e068765c0c35836900550ca864fcb853b741562\constant_value
+        1   $paramod$9e2dc9c0c2b5e3fcc61923485689944fb7818b95\constant_value
+        1   $paramod$a007885dc90d788e813840b249e662b8cbf4e1e5\ui_rshift_expr_FU
+        1   $paramod$a01325c5f481d4af3e51e135c9f3a26605638d44\UUdata_converter_FU
+        1   $paramod$a08efec8f74f33a9e7039e455d6c73ff164a797e\UUdata_converter_FU
+        1   $paramod$a14ab04785bd4fc3bd09a07c9a6977c20bb0b142\constant_value
+        1   $paramod$a27e8087d6d42d9300d458b9bf5052c394e85947\constant_value
+        1   $paramod$a41cbf2eb8bcf5710a81c092492ff9b718c6c353\ui_ternary_plus_expr_FU
+        5   $paramod$a42329889b636a1850c8c63c0c806d245fe821b1\UUdata_converter_FU
+        1   $paramod$a44e7122206695b82f4f23cf4bfed655a3afc228\ui_pointer_plus_expr_FU
+        1   $paramod$a5cbe612d21bd57ecc334b291333b188eade7bdb\ui_rshift_expr_FU
+        3   $paramod$a699639aca5b671e28bc79aca8626f572dc0d329\ui_rshift_expr_FU
+        1   $paramod$a6c46d7b447b3480a988893f90220679caace088\ui_bit_and_expr_FU
+        1   $paramod$a77d099c99519e7fee619b7476aebe1066c214f5\constant_value
+        1   $paramod$a89c0e734ca28b90457e8cbdb23043cbc9938ce3\ui_plus_expr_FU
+        1   $paramod$a8ba4303ab2ab1377883d0904d612ecd84e6bc69\constant_value
+        4   $paramod$a92e3b8d9d91f43e2bd680a988ddf533a18c4563\ui_plus_expr_FU
+        2   $paramod$ab7f3fc81aef6cb8b85638fc75f07e6cd1c46b48\ui_plus_expr_FU
+        2   $paramod$ac0d9b13e7c7ddcd8fac49a47d2e9bc2b7bc4864\ui_bit_and_expr_FU
+        2   $paramod$acbecbd1c8b84e6bebe50ba2b148f5dab9cdf339\register_SE
+        1   $paramod$acbecbd1c8b84e6bebe50ba2b148f5dab9cdf339\register_STD
+        1   $paramod$af05bcd9fbaef4c73f1f976e99e22e8f5d51bf81\constant_value
+        2   $paramod$af12c012277ec3571103bb18243153bff98f4bc0\ui_lshift_expr_FU
+        1   $paramod$b018f5e03bfb945dea4f54ccbf3c9968d64a6583\ui_lshift_expr_FU
+        1   $paramod$b0b63a608f8ff13f57533132ae679045f11a487a\UUdata_converter_FU
+       16   $paramod$b14f621e0995469dff3a4a817c82db19ed50857e\IUdata_converter_FU
+        2   $paramod$b705c15808354e555c670db30d2b3286684fde36\UUdata_converter_FU
+        2   $paramod$b7b08b5930a30abd13c2d9948365be68d72aab04\ui_lshift_expr_FU
+        3   $paramod$b84f23cd4b5f8a38422eb2e2d37d9e01080c1cd8\ui_bit_ior_concat_expr_FU
+        7   $paramod$baac01bd14972c5025c8681f3fbd66dbc73833bb\ui_lshift_expr_FU
+        1   $paramod$bb97d79b7bf68935ea75db3a7a9cc3ee250ce698\ui_lshift_expr_FU
+        1   $paramod$bc15765e5209ef2bf6daed28cbb08282c585082b\ui_lshift_expr_FU
+        1   $paramod$bceb15beb0a4c0a71d2315e5bedd16ec23a7fde5\constant_value
+        1   $paramod$bec262d1242f9094726cea1e30f93ed2059a0f74\ARRAY_1D_STD_BRAM_NN
+        1   $paramod$c213e2c54203966136be2c97701ec56c9b151e63\ui_rshift_expr_FU
+        1   $paramod$c2e6dd8d8880aaebc6f620b776d30be1528bd751\constant_value
+        1   $paramod$c39463a5e329c1d73cf408bbc0cd8ca9346b920b\constant_value
+        1   $paramod$c50bb2f869fbc5803b06e9bd830f843eda91b9a9\ui_bit_and_expr_FU
+        1   $paramod$c534c0c43cc6209a7910b638536476900ef70928\constant_value
+        1   $paramod$c78ff9476117f12d41505574927c933840cc5df6\constant_value
+        2   $paramod$c7991a72f5aa2edac4a221f3c290674355ed2d5c\ui_lshift_expr_FU
+        1   $paramod$c7e40121f971ba2529ee921fff2b7d898e105c78\ui_bit_ior_concat_expr_FU
+       28   $paramod$c82a1b88c1abb07e55de323751681abab3d6ddea\IUdata_converter_FU
+        3   $paramod$c82a1b88c1abb07e55de323751681abab3d6ddea\UUdata_converter_FU
+        1   $paramod$c8c51ea0df5c23c36d96827051119d3d6ebe9567\register_SE
+        3   $paramod$c926961c8d7ed25c1a605665a0fffaef92a67a0a\ui_mult_expr_FU
+        1   $paramod$ca078f3ceb9f3cc6061f00703ec8c05ec5165d1c\ui_bit_ior_concat_expr_FU
+        6   $paramod$ca25e2962f88b84b8446fae430ca6d01c6806a01\ui_mult_expr_FU
+        1   $paramod$cb24ba7d36caa2efbbc2742001828febef525481\ui_lshift_expr_FU
+        1   $paramod$cbf7f134c26d23bbb816c33e4a22376abe3a876a\constant_value
+        1   $paramod$cc69513191db2877fdb9ba7f1300d88d9183aecb\constant_value
+        2   $paramod$ce9e41174e099caec5c42675666cd9c8ca9559b7\UUdata_converter_FU
+        1   $paramod$cefaf4fb9ea5c86b8aa49db5bc4ce29cb9da5b4d\ui_rshift_expr_FU
+        1   $paramod$cf0ed8b6045be653a14503e9615576dda2ef4860\register_SE
+        1   $paramod$cfdbf5176767facef232de3fcabe02d4276811c6\constant_value
+        1   $paramod$d082da26527f1075818de1a076f53e4f104e9668\ui_lshift_expr_FU
+        2   $paramod$d11567004e403ad92b924e37f863647048d3f984\ui_lshift_expr_FU
+        1   $paramod$d16cb8725026468d9c015269a89ca88feb19f7aa\constant_value
+       16   $paramod$d200dbf05f107fd5feb5b01bc501f91e78cb7a5b\plus_expr_FU
+        1   $paramod$d269154361666cdf41973ac5c6766dc7fbfab2e7\register_SE
+        1   $paramod$d2e1f26c7a453d4b4fccadbecdd387f711898f49\constant_value
+        4   $paramod$d2efc0908a2a7722990bcc84364a4277e2f7eb15\ui_bit_ior_concat_expr_FU
+        1   $paramod$d36462a96c8cde81e478635da392a778bfbeb0cf\ui_bit_ior_concat_expr_FU
+        1   $paramod$d595b65dd420ddfd7e977712d0f18315aa5a21c9\ui_lshift_expr_FU
+        1   $paramod$d700cfc7474227edbdb5d05be95998e1b8d32437\constant_value
+        4   $paramod$d7e559ab73125cb94ad2b0098b8f269c016faf7e\ui_mult_expr_FU
+        1   $paramod$d7e9e2b45c177365a384cebcfd9763fbad113efb\ui_lshift_expr_FU
+        1   $paramod$d814fd5a91e0422f57e0f2f9c3c332bc593865aa\ui_plus_expr_FU
+        1   $paramod$d91192ea49ba5c5045ed122f17c8a5e6578fff66\constant_value
+        1   $paramod$d92610a528a1cf757689a7a86b1dd7a6cd4764f4\ui_ne_expr_FU
+        1   $paramod$d92aee586f8a6a26cd448535e39d3e7cf7ea7c90\ui_mult_expr_FU
+        1   $paramod$d9baf058981e6a6abcbf0f36120a2c38774abcd3\ui_rshift_expr_FU
+        3   $paramod$d9ca2d0fb40d8d843a72af7f5a66f60420e92cef\ui_bit_and_expr_FU
+        1   $paramod$daee2f32690b9c943bcd855447f7e108de152047\ARRAY_1D_STD_BRAM_NN
+        1   $paramod$db41a743c6a7afb05684393c4acd2f690e74e858\constant_value
+        1   $paramod$db7e746dfd9da5fe2ec3829be96a0bc8f1bc016c\ui_mult_expr_FU
+        1   $paramod$dd9cae760c8df7b17745f652eeb1bd71adea919f\ui_bit_and_expr_FU
+        2   $paramod$dda000875c5edd9eb907d88bca30f6fb79d6417f\ui_lshift_expr_FU
+        1   $paramod$dda2e6ee79a4e70685941592bc1fa205da30d65b\ui_lshift_expr_FU
+       32   $paramod$ddeb683bfd0a85ecabb055e069559b091f8673a4\ui_bit_ior_expr_FU
+        3   $paramod$de25ea7d89ce85a9d5c27ac37e5263e1dbbab74c\ui_bit_ior_concat_expr_FU
+        1   $paramod$de80d698a1b4175d667af97dac88908b3308f30f\ui_rshift_expr_FU
+        7   $paramod$debf38abd91f3d1fcd5dc49e1b37c44fe07cdbfe\ui_rshift_expr_FU
+        2   $paramod$debf4b896cd789cfdce3c20a1e038d9ee39e6e47\ui_plus_expr_FU
+        1   $paramod$df8c23bf23ccf504b3270d3153c1167df38752bf\ui_plus_expr_FU
+        1   $paramod$e03d3161de9a29083bcb01932cc7b853203f53c0\constant_value
+        1   $paramod$e31cc8aa768953293ab914efde4ddf8225f62281\ARRAY_1D_STD_BRAM_NN
+        1   $paramod$e4556a37b30b5c5e84271b9b5cb6d07545c32dd0\ui_lshift_expr_FU
+        5   $paramod$e524531e93ec870d88981d2d5e4a96c23df6064f\ui_bit_and_expr_FU
+        1   $paramod$e71eb4a0273976e97e800942a241600012696ea1\UUdata_converter_FU
+        1   $paramod$e9cb3daa684ed9831ca9a4748380ec6360c33d26\constant_value
+        1   $paramod$ea1556871de9af701db4189d1a9936891ab86e69\ui_mult_expr_FU
+        9   $paramod$ea51d75dd5152dfc5734aa24006e0c8d22aaf039\constant_value
+        1   $paramod$ecab3637654a61270fa44fd07a178e6bf9b439e0\constant_value
+        1   $paramod$ecf24e0d317ccc8c16e9163d4f3c2ea9151c0ff2\ui_lshift_expr_FU
+        1   $paramod$ed0dab909f31a0f41fb83974042e3c4e8d190592\constant_value
+        2   $paramod$ed2464eb41c52d5c7ec794901f242f3ba85b91a6\ui_pointer_plus_expr_FU
+        1   $paramod$eee987585eff652b70b1857d20a62e326c584be2\ui_lshift_expr_FU
+        1   $paramod$ef0d1420a953f4a93e6a4067b704b16b97a1829c\ui_bit_ior_concat_expr_FU
+        2   $paramod$f025187476ec4bcc79d07185f97aa8eefc6bf24d\ui_plus_expr_FU
+        1   $paramod$f03c4e65111da57e528a6d808a094190378c7167\constant_value
+        1   $paramod$f0799ee500c44b0234b58c716617b1bee8275c75\ui_eq_expr_FU
+       10   $paramod$f0ee684a1967aa630655d717f24764bc9632bc11\ui_bit_ior_expr_FU
+        2   $paramod$f146a996b37abf5092ebae2db0989544a1104c33\ui_rshift_expr_FU
+        3   $paramod$f15d0286d6b80be5fda7850c230b56edc1003bfb\register_STD
+        6   $paramod$f16dd63454c47d61b25e8cd62665cb1c85e8fa7b\ui_lshift_expr_FU
+        1   $paramod$f1f4f50adec82ae8af50677b34dde29b99e43377\constant_value
+        1   $paramod$f29c389775264f87eb27611174ba661e4d3747bc\ui_lshift_expr_FU
+        1   $paramod$f35d6ae2cd420dc568be8c8ff067eaeb835f2c68\ARRAY_1D_STD_BRAM_NN_SDS
+        1   $paramod$f3f991b736dcf5f0e7f91ec30556fb2d7e5ebd48\register_SE
+        3   $paramod$f5e83b25aad61ef19828e70078f999039149a70b\ui_lshift_expr_FU
+        1   $paramod$f5ea35b57c82ae142c2a6bbb0673b2ac157ee482\constant_value
+        1   $paramod$f672e1050d024a1df4700c068a0c471c555d995e\constant_value
+        2   $paramod$f6cacf93bf919d681a064a56366fed8884fe1f3b\ui_rshift_expr_FU
+        1   $paramod$f6fe36b113bc330ced21dfa1c65d1b1965e2debb\ui_lshift_expr_FU
+        1   $paramod$f6fe36b113bc330ced21dfa1c65d1b1965e2debb\ui_rshift_expr_FU
+        1   $paramod$f762a98045f9558ebd375febc8e7faec97a48614\ui_mult_expr_FU
+        2   $paramod$f9dd7385c19b6b2d065a372c40279877e20d2719\UUdata_converter_FU
+        1   $paramod$faea96af088c960d6a5b1e59cac80a3a545178be\ui_rshift_expr_FU
+        1   $paramod$fb67b405dd1d618389804eb2fca1ab6cc1ba32e7\ARRAY_1D_STD_BRAM_NN
+       10   $paramod$fc3fa4d18590dca89fecb28708dcece7161e0e58\UUdata_converter_FU
+       11   $paramod$fc3fa4d18590dca89fecb28708dcece7161e0e58\register_SE
+        3   $paramod$fc3fa4d18590dca89fecb28708dcece7161e0e58\register_STD
+        2   $paramod$fc3fa4d18590dca89fecb28708dcece7161e0e58\truth_not_expr_FU
+       20   $paramod$fcd9e8bede1f335a35312a185f15f3bf47ee0ce9\ASSIGN_UNSIGNED_FU
+        8   $paramod$fcd9e8bede1f335a35312a185f15f3bf47ee0ce9\UUdata_converter_FU
+       25   $paramod$fcd9e8bede1f335a35312a185f15f3bf47ee0ce9\register_SE
+        2   $paramod$fdb31b93ce6213d3b339d7b9591b473e27a89ccf\ui_rshift_expr_FU
+        1   $paramod$fdf0aea0eedea3c5821396f95b89f8923ab5e44d\constant_value
+        1   $paramod$fe1c112b0171b85d16907d3af302dbe4f9a74b23\ui_negate_expr_FU
+        2   $paramod$ff668bebfc74a6157eecaa7fe3b6732549bae970\multi_read_cond_FU
+        1   $paramod\constant_value\BITSIZE_out1=s32'00000000000000000000000000000001\value=1'0
+        1   $paramod\constant_value\BITSIZE_out1=s32'00000000000000000000000000000001\value=1'1
+        6   $paramod\read_cond_FU\BITSIZE_in1=s32'00000000000000000000000000000001
+
+=== $paramod$fc3fa4d18590dca89fecb28708dcece7161e0e58\flipflop_AR ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+        4 wire bits
+        4 public wires
+        4 public wire bits
+        4 ports
+        4 port bits
+        1 cells
+        1   CC_DFF
+
+=== _forward_kernel ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      746 wires
+     1348 wire bits
+      746 public wires
+     1348 public wire bits
+       18 ports
+      618 port bits
+        3 submodules
+        1   $paramod$63c78825b4355e99c5652f751842916541197fb2\datapath_forward_kernel
+        1   $paramod$fc3fa4d18590dca89fecb28708dcece7161e0e58\flipflop_AR
+        1   controller_forward_kernel
+
+=== forward_kernel ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       13 wires
+      408 wire bits
+       13 public wires
+      408 public wire bits
+       13 ports
+      408 port bits
+        1 submodules
+        1   _forward_kernel
+
+=== $paramod$cc36a442d95bb6de7a575f02171f51c537d4bbe9\STD_SP_BRAM ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       11 wires
+      228 wire bits
+        6 public wires
+       88 public wire bits
+        6 ports
+       88 port bits
+        2 cells
+        2   CC_BRAM_40K
+
+=== $paramod$97386f1876085c5f3d8309fb04a01e7199bce86b\TRUE_DUAL_PORT_BYTE_ENABLING_RAM ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+      251 wire bits
+       13 public wires
+      167 public wire bits
+       11 ports
+      159 port bits
+       13 cells
+        1   CC_BRAM_40K
+        4   CC_L2T4
+        8   CC_LUT2
+
+=== $paramod$4a45909114832cf1262e35c3d48d9b89705d4b25\TRUE_DUAL_PORT_BYTE_ENABLING_RAM ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+      251 wire bits
+       13 public wires
+      167 public wire bits
+       11 ports
+      159 port bits
+       13 cells
+        1   CC_BRAM_40K
+        4   CC_L2T4
+        8   CC_LUT2
+
+=== $paramod$bc696d40e8b5afac8a60cc1b744aa95380a2aadd\TRUE_DUAL_PORT_BYTE_ENABLING_RAM ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+      247 wire bits
+       13 public wires
+      163 public wire bits
+       11 ports
+      155 port bits
+       13 cells
+        1   CC_BRAM_40K
+        4   CC_L2T4
+        8   CC_LUT2
+
+=== $paramod$27d86350c81d34897b0ffaec25f085bde0d98475\TRUE_DUAL_PORT_BYTE_ENABLING_RAM ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       19 wires
+      247 wire bits
+       13 public wires
+      163 public wire bits
+       11 ports
+      155 port bits
+       13 cells
+        1   CC_BRAM_40K
+        4   CC_L2T4
+        8   CC_LUT2
+
+=== $paramod$7f8737eef1a50a0c63c57fd46e2d56289c99b60c\STD_DP_BRAM ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+      227 wire bits
+        5 public wires
+      147 public wire bits
+        5 ports
+      147 port bits
+        1 cells
+        1   CC_BRAM_40K
+
+=== $paramod$85b0eb770ba13eb978572e60925a4019cb3377d5\STD_DP_BRAM ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+      227 wire bits
+        5 public wires
+      147 public wire bits
+        5 ports
+      147 port bits
+        1 cells
+        1   CC_BRAM_40K
+
+=== $paramod$64fa6db80f704cf3eaae27d1ddd0c3e44963f0d8\STD_DP_BRAM ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+      227 wire bits
+        5 public wires
+      147 public wire bits
+        5 ports
+      147 port bits
+        1 cells
+        1   CC_BRAM_40K
+
+=== $paramod$fbbcad8bb2a7c54474f8db29d632bc576902e0e5\TRUE_DUAL_PORT_BYTE_ENABLING_RAM ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      177 wires
+      495 wire bits
+       15 public wires
+      271 public wire bits
+       11 ports
+      143 port bits
+      416 cells
+      192   CC_DFF
+       16   CC_L2T4
+       16   CC_L2T5
+      128   CC_MX2
+       64   CC_MX4
+
+=== $paramod$79de0fb0218832e7a60d54c54a07f7ebcfc60a6f\TRUE_DUAL_PORT_BYTE_ENABLING_RAM ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      177 wires
+      495 wire bits
+       15 public wires
+      271 public wire bits
+       11 ports
+      143 port bits
+      416 cells
+      192   CC_DFF
+       16   CC_L2T4
+       16   CC_L2T5
+      128   CC_MX2
+       64   CC_MX4
+
+=== $paramod$32c415de175f5cf66807d846e5f46ae01bd8dbfc\STD_NR_BRAM ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+      131 wire bits
+        6 public wires
+      131 public wire bits
+        6 ports
+      131 port bits
+        2 submodules
+        2   $paramod$cc36a442d95bb6de7a575f02171f51c537d4bbe9\STD_SP_BRAM
+
+=== $paramod$67c04cf328a4a7e8761bc392267843a9d5f97a1d\BRAM_MEMORY_CORE_SMALL ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       47 wires
+      213 wire bits
+        7 public wires
+      173 public wire bits
+        6 ports
+      141 port bits
+      104 cells
+       64   CC_DFF
+        4   CC_L2T4
+        4   CC_LUT2
+       32   CC_MX2
+
+=== $paramod$7d93419b14bc07c27bdd1409eb46f6f781b43915\BRAM_MEMORY_CORE_SMALL ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       47 wires
+      213 wire bits
+        7 public wires
+      173 public wire bits
+        6 ports
+      141 port bits
+      104 cells
+       64   CC_DFF
+        4   CC_L2T4
+        4   CC_LUT2
+       32   CC_MX2
+
+=== $paramod$c7252e165f17c2ee8367c7a50b0eafbf463579bb\BRAM_MEMORY_NN_CORE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+      231 wire bits
+        6 public wires
+      231 public wire bits
+        6 ports
+      231 port bits
+        1 submodules
+        1   $paramod$97386f1876085c5f3d8309fb04a01e7199bce86b\TRUE_DUAL_PORT_BYTE_ENABLING_RAM
+
+=== $paramod$c505f82f7efbb2e2e62c2d73884730e9f32c376a\ADDRESS_DECODING_LOGIC_NN ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      749 wires
+     2186 wire bits
+       34 public wires
+     1391 public wire bits
+       30 ports
+     1334 port bits
+     1077 cells
+       22   CC_ADDF
+        6   CC_DFF
+       67   CC_L2T4
+        6   CC_L2T5
+       34   CC_LUT1
+      127   CC_LUT2
+      815   CC_MX2
+
+=== $paramod$1ca9c291f4b73952658464a4d12ae32a450c16b8\BRAM_MEMORY_NN_CORE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+      231 wire bits
+        6 public wires
+      231 public wire bits
+        6 ports
+      231 port bits
+        1 submodules
+        1   $paramod$4a45909114832cf1262e35c3d48d9b89705d4b25\TRUE_DUAL_PORT_BYTE_ENABLING_RAM
+
+=== $paramod$ca0af62fa952a71f6811c56ceb6d891fc4613270\BRAM_MEMORY_NN_CORE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+      227 wire bits
+        6 public wires
+      227 public wire bits
+        6 ports
+      227 port bits
+        1 submodules
+        1   $paramod$bc696d40e8b5afac8a60cc1b744aa95380a2aadd\TRUE_DUAL_PORT_BYTE_ENABLING_RAM
+
+=== $paramod$141733b1c4f08f1981bbca2e3bc2bab3bd275476\ADDRESS_DECODING_LOGIC_NN ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      743 wires
+     2282 wire bits
+       34 public wires
+     1509 public wire bits
+       30 ports
+     1454 port bits
+     1055 cells
+       18   CC_ADDF
+        6   CC_DFF
+       59   CC_L2T4
+        5   CC_L2T5
+       28   CC_LUT1
+       70   CC_LUT2
+      869   CC_MX2
+
+=== $paramod$a19f0b115d61437a4d5f6745e6c1467ef1c159f2\BRAM_MEMORY_NN_CORE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+      227 wire bits
+        6 public wires
+      227 public wire bits
+        6 ports
+      227 port bits
+        1 submodules
+        1   $paramod$27d86350c81d34897b0ffaec25f085bde0d98475\TRUE_DUAL_PORT_BYTE_ENABLING_RAM
+
+=== $paramod$97ecb7a417aa6367274b7963b33dc14b8b67e807\STD_NRNW_BRAM_GEN ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+      179 wire bits
+        7 public wires
+      179 public wire bits
+        6 ports
+      163 port bits
+       16 cells
+       16   CC_MX2
+        1 submodules
+        1   $paramod$7f8737eef1a50a0c63c57fd46e2d56289c99b60c\STD_DP_BRAM
+
+=== $paramod$730acb8a0948318d317a57b4683efeafdcca286a\STD_NRNW_BRAM_GEN ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+      179 wire bits
+        7 public wires
+      179 public wire bits
+        6 ports
+      163 port bits
+       16 cells
+       16   CC_MX2
+        1 submodules
+        1   $paramod$85b0eb770ba13eb978572e60925a4019cb3377d5\STD_DP_BRAM
+
+=== $paramod$26df428ffeda985fa79cbfbb12f3e169b2fccdfe\STD_NRNW_BRAM_GEN ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        7 wires
+      179 wire bits
+        7 public wires
+      179 public wire bits
+        6 ports
+      163 port bits
+       16 cells
+       16   CC_MX2
+        1 submodules
+        1   $paramod$64fa6db80f704cf3eaae27d1ddd0c3e44963f0d8\STD_DP_BRAM
+
+=== $paramod$0435731e171f38f0fc3834d0fb83f64246391fce\BRAM_MEMORY_NN_CORE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+      215 wire bits
+        6 public wires
+      215 public wire bits
+        6 ports
+      215 port bits
+        1 submodules
+        1   $paramod$fbbcad8bb2a7c54474f8db29d632bc576902e0e5\TRUE_DUAL_PORT_BYTE_ENABLING_RAM
+
+=== $paramod$e10c2b687aff7e6a98770f2e89325716e18db6c4\ADDRESS_DECODING_LOGIC_NN ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      754 wires
+     2215 wire bits
+       34 public wires
+     1479 public wire bits
+       30 ports
+     1430 port bits
+     1018 cells
+        6   CC_ADDF
+        6   CC_DFF
+       62   CC_L2T4
+        5   CC_L2T5
+       34   CC_LUT1
+       68   CC_LUT2
+      837   CC_MX2
+
+=== $paramod$875324bea804b8eb996e8a6dd2d0b6e8fdaaf91d\BRAM_MEMORY_NN_CORE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+      215 wire bits
+        6 public wires
+      215 public wire bits
+        6 ports
+      215 port bits
+        1 submodules
+        1   $paramod$79de0fb0218832e7a60d54c54a07f7ebcfc60a6f\TRUE_DUAL_PORT_BYTE_ENABLING_RAM
+
+=== $paramod$ab4a98830049ac49d9727b578b27d69a2fce48d9\STD_NRNW_BRAM_GEN ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+      131 wire bits
+        6 public wires
+      131 public wire bits
+        6 ports
+      131 port bits
+        1 submodules
+        1   $paramod$32c415de175f5cf66807d846e5f46ae01bd8dbfc\STD_NR_BRAM
+
+=== $paramod$a54219cb329b07ca5de818946ad319e2ae283ede\BRAM_MEMORY_NN_CORE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+      213 wire bits
+        6 public wires
+      213 public wire bits
+        6 ports
+      213 port bits
+        1 submodules
+        1   $paramod$67c04cf328a4a7e8761bc392267843a9d5f97a1d\BRAM_MEMORY_CORE_SMALL
+
+=== $paramod$9ff3a6e2eece78fa1a3c803d2bfabd1f462eb626\ADDRESS_DECODING_LOGIC_NN ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      738 wires
+     2079 wire bits
+       33 public wires
+     1374 public wire bits
+       30 ports
+     1362 port bits
+      989 cells
+        6   CC_DFF
+       79   CC_L2T4
+        5   CC_L2T5
+       36   CC_LUT1
+      117   CC_LUT2
+      746   CC_MX2
+
+=== $paramod$dd45f1d9c0781ccdccfb855caf4cd266308ce6e4\BRAM_MEMORY_NN_CORE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        6 wires
+      213 wire bits
+        6 public wires
+      213 public wire bits
+        6 ports
+      213 port bits
+        1 submodules
+        1   $paramod$7d93419b14bc07c27bdd1409eb46f6f781b43915\BRAM_MEMORY_CORE_SMALL
+
+=== $paramod$7bdf464f0740dd58bd9f4bd9d7aa0c4c9dd7077e\ARRAY_1D_STD_BRAM_NN_SP ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+     1334 wire bits
+       30 public wires
+     1334 public wire bits
+       23 ports
+     1020 port bits
+        3 submodules
+        1   $paramod$1ca9c291f4b73952658464a4d12ae32a450c16b8\BRAM_MEMORY_NN_CORE
+        1   $paramod$c505f82f7efbb2e2e62c2d73884730e9f32c376a\ADDRESS_DECODING_LOGIC_NN
+        1   $paramod$c7252e165f17c2ee8367c7a50b0eafbf463579bb\BRAM_MEMORY_NN_CORE
+
+=== $paramod$57242b350f1e39767d4451b3643ba4dca2c12844\ARRAY_1D_STD_BRAM_NN_SP ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+     1454 wire bits
+       30 public wires
+     1454 public wire bits
+       23 ports
+     1148 port bits
+        3 submodules
+        1   $paramod$141733b1c4f08f1981bbca2e3bc2bab3bd275476\ADDRESS_DECODING_LOGIC_NN
+        1   $paramod$a19f0b115d61437a4d5f6745e6c1467ef1c159f2\BRAM_MEMORY_NN_CORE
+        1   $paramod$ca0af62fa952a71f6811c56ceb6d891fc4613270\BRAM_MEMORY_NN_CORE
+
+=== $paramod$0d7100f4498696616e6a98aac6c3dd3ecd049454\ARRAY_1D_STD_BRAM_NN_SDS_BASE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       39 wires
+     1286 wire bits
+       35 public wires
+     1282 public wire bits
+       31 ports
+     1184 port bits
+      102 cells
+        2   CC_L2T4
+        4   CC_LUT2
+       96   CC_MX2
+        1 submodules
+        1   $paramod$97ecb7a417aa6367274b7963b33dc14b8b67e807\STD_NRNW_BRAM_GEN
+
+=== $paramod$c4d90b04fd423f9259b15f4eea287104e029ad6e\ARRAY_1D_STD_BRAM_NN_SDS_BASE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       39 wires
+     1286 wire bits
+       35 public wires
+     1282 public wire bits
+       31 ports
+     1184 port bits
+      102 cells
+        2   CC_L2T4
+        4   CC_LUT2
+       96   CC_MX2
+        1 submodules
+        1   $paramod$730acb8a0948318d317a57b4683efeafdcca286a\STD_NRNW_BRAM_GEN
+
+=== $paramod$43a6a972dbf36313b585a06c342fb16db9aaf588\ARRAY_1D_STD_BRAM_NN_SDS_BASE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       39 wires
+     1286 wire bits
+       35 public wires
+     1282 public wire bits
+       31 ports
+     1184 port bits
+      102 cells
+        2   CC_L2T4
+        4   CC_LUT2
+       96   CC_MX2
+        1 submodules
+        1   $paramod$26df428ffeda985fa79cbfbb12f3e169b2fccdfe\STD_NRNW_BRAM_GEN
+
+=== $paramod$392a6418c665068e2afc25c37e41875017bd14ba\ARRAY_1D_STD_BRAM_NN_SP ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+     1430 wire bits
+       30 public wires
+     1430 public wire bits
+       23 ports
+     1148 port bits
+        3 submodules
+        1   $paramod$0435731e171f38f0fc3834d0fb83f64246391fce\BRAM_MEMORY_NN_CORE
+        1   $paramod$875324bea804b8eb996e8a6dd2d0b6e8fdaaf91d\BRAM_MEMORY_NN_CORE
+        1   $paramod$e10c2b687aff7e6a98770f2e89325716e18db6c4\ADDRESS_DECODING_LOGIC_NN
+
+=== $paramod$4b2e8bdac4ac124104265d5f97c02c191d6139d0\ARRAY_1D_STD_BRAM_NN_SDS_BASE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       38 wires
+     1253 wire bits
+       35 public wires
+     1250 public wire bits
+       31 ports
+     1184 port bits
+       69 cells
+        1   CC_L2T4
+        3   CC_LUT2
+       65   CC_MX2
+        1 submodules
+        1   $paramod$ab4a98830049ac49d9727b578b27d69a2fce48d9\STD_NRNW_BRAM_GEN
+
+=== $paramod$0de985d1fd7443d3abf446eb051b18f86c1deeec\ARRAY_1D_STD_BRAM_NN_SP ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       30 wires
+     1362 wire bits
+       30 public wires
+     1362 public wire bits
+       23 ports
+     1084 port bits
+        3 submodules
+        1   $paramod$9ff3a6e2eece78fa1a3c803d2bfabd1f462eb626\ADDRESS_DECODING_LOGIC_NN
+        1   $paramod$a54219cb329b07ca5de818946ad319e2ae283ede\BRAM_MEMORY_NN_CORE
+        1   $paramod$dd45f1d9c0781ccdccfb855caf4cd266308ce6e4\BRAM_MEMORY_NN_CORE
+
+=== $paramod$461ce674c77eb5a7e25763408743f96905258e2b\BMEMORY_CTRLN ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       24 wires
+      783 wire bits
+       20 public wires
+      779 public wire bits
+       20 ports
+      779 port bits
+      214 cells
+        6   CC_L2T4
+        2   CC_LUT2
+      206   CC_MX2
+
+=== $paramod$430163ebc37ae1fc0596f75961f78fd4e280a3f4\MUX_GATE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       94 wire bits
+        4 public wires
+       94 public wire bits
+        4 ports
+       94 port bits
+       31 cells
+       31   CC_MX2
+
+=== $paramod$4bf56b5a9b0a582c83c4cebd72863b5dd4db7ff7\MUX_GATE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       64 wire bits
+        4 public wires
+       64 public wire bits
+        4 ports
+       64 port bits
+       21 cells
+       21   CC_MX2
+
+=== $paramod$5754c5f6477467d0e73a722bb06de0faa8bf65dd\MUX_GATE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       25 wire bits
+        4 public wires
+       25 public wire bits
+        4 ports
+       25 port bits
+        8 cells
+        8   CC_MX2
+
+=== $paramod$24a69854e61373d2ef76792c01c114488d4b5ca6\MUX_GATE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       22 wire bits
+        4 public wires
+       22 public wire bits
+        4 ports
+       22 port bits
+        7 cells
+        7   CC_MX2
+
+=== $paramod$41966528d7d261415cf82e1b683f7e8fd2768e45\MUX_GATE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+      193 wire bits
+        4 public wires
+      193 public wire bits
+        4 ports
+      193 port bits
+       64 cells
+       64   CC_MX2
+
+=== $paramod$5e567bc1f24086dd8eefb1ece4d88a0c5bb6306e\MUX_GATE ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        4 wires
+       97 wire bits
+        4 public wires
+       97 public wire bits
+        4 ports
+       97 port bits
+       32 cells
+       32   CC_MX2
+
+=== $paramod$6fd4dde1eadd81c81d9f9d0a0687e6b27661e2fa\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+       16 wire bits
+        2 public wires
+       16 public wire bits
+        2 ports
+       16 port bits
+
+=== $paramod$059e13e0c994db2bc03932ed7f4724fa249490b8\UUdata_converter_FU ===
+
+        +----------Local Count, excluding submodules.
+        | 
+        2 wires
+      128 wire bits
+        2 public wires
+      128 public wire bits
+        2 ports
+      128 port bits
+
+=== $paramod$e31cc8aa768953293ab914efde4ddf8225f62281\ARRAY_1D_STD_BRAM_NN ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       28 wires
+     1026 wire bits
+       24 public wires
+     1022 public wire bits
+       24 ports
+     1022 port bits
+        4 cells
+        4   CC_LUT2
+        1 submodules
+        1   $paramod$7bdf464f0740dd58bd9f4bd9d7aa0c4c9dd7077e\ARRAY_1D_STD_BRAM_NN_SP
+
+=== $paramod$fb67b405dd1d618389804eb2fca1ab6cc1ba32e7\ARRAY_1D_STD_BRAM_NN ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       28 wires
+     1154 wire bits
+       24 public wires
+     1150 public wire bits
+       24 ports
+     1150 port bits
+        4 cells
+        4   CC_LUT2
+        1 submodules
+        1   $paramod$57242b350f1e39767d4451b3643ba4dca2c12844\ARRAY_1D_STD_BRAM_NN_SP
+
+=== $paramod$0d4f0854953a395535ad05835391672d865756cf\ARRAY_1D_STD_DISTRAM_NN_SDS ===
+
+        +----------Local Count, excluding submodules.
+        | 
+      123 wires
+     1285 wire bits
+       32 public wires
+     1194 public wire bits
+       31 ports
+     1184 port bits
+      119 cells
+       40   CC_L2T4
+        1   CC_L2T5
+       18   CC_LUT1
+       13   CC_LUT2
+       25   CC_MX2
+       22   CC_MX4
+
+=== $paramod$f35d6ae2cd420dc568be8c8ff067eaeb835f2c68\ARRAY_1D_STD_BRAM_NN_SDS ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       31 wires
+     1184 wire bits
+       31 public wires
+     1184 public wire bits
+       31 ports
+     1184 port bits
+        1 submodules
+        1   $paramod$0d7100f4498696616e6a98aac6c3dd3ecd049454\ARRAY_1D_STD_BRAM_NN_SDS_BASE
+
+=== $paramod$541be0cdd2753d9df36e73e6d39ed648190902e1\ARRAY_1D_STD_BRAM_NN_SDS ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       31 wires
+     1184 wire bits
+       31 public wires
+     1184 public wire bits
+       31 ports
+     1184 port bits
+        1 submodules
+        1   $paramod$c4d90b04fd423f9259b15f4eea287104e029ad6e\ARRAY_1D_STD_BRAM_NN_SDS_BASE
+
+=== $paramod$02310ab635537e28d134a98acd6e73fc3a6cca1b\ARRAY_1D_STD_BRAM_NN_SDS ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       31 wires
+     1184 wire bits
+       31 public wires
+     1184 public wire bits
+       31 ports
+     1184 port bits
+        1 submodules
+        1   $paramod$43a6a972dbf36313b585a06c342fb16db9aaf588\ARRAY_1D_STD_BRAM_NN_SDS_BASE
+
+=== $paramod$daee2f32690b9c943bcd855447f7e108de152047\ARRAY_1D_STD_BRAM_NN ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       28 wires
+     1154 wire bits
+       24 public wires
+     1150 public wire bits
+       24 ports
+     1150 port bits
+        4 cells
+        4   CC_LUT2
+        1 submodules
+        1   $paramod$392a6418c665068e2afc25c37e41875017bd14ba\ARRAY_1D_STD_BRAM_NN_SP
+
+=== $paramod$0bcc82da9a2ba68703da8df2a0d0644056c60881\ARRAY_1D_STD_BRAM_NN_SDS ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       31 wires
+     1184 wire bits
+       31 public wires
+     1184 public wire bits
+       31 ports
+     1184 port bits
+        1 submodules
+        1   $paramod$4b2e8bdac4ac124104265d5f97c02c191d6139d0\ARRAY_1D_STD_BRAM_NN_SDS_BASE
+
+=== $paramod$bec262d1242f9094726cea1e30f93ed2059a0f74\ARRAY_1D_STD_BRAM_NN ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       28 wires
+     1090 wire bits
+       24 public wires
+     1086 public wire bits
+       24 ports
+     1086 port bits
+        4 cells
+        4   CC_LUT2
+        1 submodules
+        1   $paramod$0de985d1fd7443d3abf446eb051b18f86c1deeec\ARRAY_1D_STD_BRAM_NN_SP
+
+=== design hierarchy ===
+
+        +----------Count including submodules.
+        | 
+    67289 forward_kernel
+      112     $paramod$01cb43fa2d0a469f72b4f0508c06421ebb46d951\ui_rshift_expr_FU
+      102       $paramod$43a6a972dbf36313b585a06c342fb16db9aaf588\ARRAY_1D_STD_BRAM_NN_SDS_BASE
+       16         $paramod$26df428ffeda985fa79cbfbb12f3e169b2fccdfe\STD_NRNW_BRAM_GEN
+        1           $paramod$64fa6db80f704cf3eaae27d1ddd0c3e44963f0d8\STD_DP_BRAM
+       12     $paramod$0353d0730365e1d2972e83dd764a59689ea4c836\ui_bit_and_expr_FU
+       32     $paramod$0362f195110a48064634ec05d0fc8641aaeb1e14\cond_expr_FU
+       28     $paramod$03cf0e4f24d5da60abf57699f2bcd6271de6ea7e\ui_lshift_expr_FU
+       64     $paramod$059e13e0c994db2bc03932ed7f4724fa249490b8\register_SE
+       64     $paramod$059e13e0c994db2bc03932ed7f4724fa249490b8\register_STD
+       32     $paramod$066e18c3caffa731b80f0d62dbaa3451d735b00b\ui_pointer_plus_expr_FU
+      109     $paramod$06c8643effdd0cd76ce24a7c22bdb199dc0e7f2d\ui_rshift_expr_FU
+       17     $paramod$093be3b0f5c71b8834e7faa1d1b69744f7903726\ui_ne_expr_FU
+       69       $paramod$4b2e8bdac4ac124104265d5f97c02c191d6139d0\ARRAY_1D_STD_BRAM_NN_SDS_BASE
+        2             $paramod$cc36a442d95bb6de7a575f02171f51c537d4bbe9\STD_SP_BRAM
+       28     $paramod$0c834b1b8a92718df42fea9de6b6bd344f9fe094\register_SE
+       65     $paramod$0cf4e1451774bb1d0b8af1650912819bb1fcfd58\ui_lshift_expr_FU
+        1     $paramod$0d18c5bfdace3f8ff2e8550f0daa49f1e21c7b44\ui_rshift_expr_FU
+      119     $paramod$0d4f0854953a395535ad05835391672d865756cf\ARRAY_1D_STD_DISTRAM_NN_SDS
+      114     $paramod$0e2c2ddbed2cb55d6b986292d4ca8baaef1e4dae\ui_rshift_expr_FU
+       21     $paramod$10f26fe74eab2f35dc0e1f1bc1f318082af3e61e\ui_plus_expr_FU
+        1     $paramod$11063e3f0d9517c3138d2b86e851aa9109ef8baa\mult_expr_FU
+       60     $paramod$11711a7746327629ab039fd38447a1f9e5cc5e92\ui_lshift_expr_FU
+       91     $paramod$1244ffb1f73da70fb702c665a122c4b1666378e6\max_expr_FU
+       32     $paramod$1244ffb1f73da70fb702c665a122c4b1666378e6\ui_plus_expr_FU
+      113     $paramod$128de7f164681db063f562e568858ea376598552\ui_rshift_expr_FU
+       18     $paramod$1297c5ce6d50f411e8f1875f2f24cd67dfdd801c\ui_plus_expr_FU
+       31     $paramod$142e2a1170f87e6188b5b90a7ce3201c3c00788a\register_SE
+       31     $paramod$142e2a1170f87e6188b5b90a7ce3201c3c00788a\register_STD
+        3     $paramod$1496bef1894acb2be2c4c901d2077c2b487295cf\ui_bit_ior_expr_FU
+       14     $paramod$1602a87b04905d5e0a118d326cbc7b1d116277ef\ui_bit_and_expr_FU
+       21     $paramod$160311113131cd13cec14c7b8de9259350e3b2e1\ui_rshift_expr_FU
+       13     $paramod$17e30c9e2aefc05ce17e7def5bdd4c1df876586e\ui_eq_expr_FU
+       19     $paramod$17e30c9e2aefc05ce17e7def5bdd4c1df876586e\ui_ne_expr_FU
+       30     $paramod$17ee67bc8ba965367dd31e1d72cca514ff6a5a4e\register_SE
+       30     $paramod$17ee67bc8ba965367dd31e1d72cca514ff6a5a4e\register_STD
+       73     $paramod$1862422129befe3c47a0d7ef4c0373675df616ff\ui_lshift_expr_FU
+       61     $paramod$188147780a6d78886e9d0409a955ca99c1b06827\ui_rshift_expr_FU
+       63     $paramod$19fc4528250a855d914caab4c1d1f2a15d5f18ae\ui_lshift_expr_FU
+      133     $paramod$1b43dd5c8826731ac22026fac4833bde76bcac29\rshift_expr_FU
+       22     $paramod$1b9bc16b7ae5eaf9d6e3b42e1345182891f8ac83\ui_plus_expr_FU
+        1     $paramod$1c37aed310255d5c196d13e47b2d6b1103ef15b9\ui_mult_expr_FU
+        1     $paramod$1c4c4215c57e7ba15d78b2917619bbb41eef022e\truth_and_expr_FU
+        1     $paramod$1c4c4215c57e7ba15d78b2917619bbb41eef022e\ui_bit_and_expr_FU
+       30     $paramod$1c871f265fddbdeaffd1d7e3ac684670f23e5241\ui_plus_expr_FU
+       50     $paramod$1e65649b27e2f58d28af01136bd920069ea4d941\ui_lshift_expr_FU
+       49     $paramod$1e795791dde7799758baf06f6cf0924e31f86558\ui_minus_expr_FU
+       24     $paramod$1fb33379dbaa6050f05f34c6ac352fcdca80fc46\ui_plus_expr_FU
+        1     $paramod$2116ef1e45d0bcadf0761ca17ae79ec7d5d349c0\ui_bit_ior_expr_FU
+       30     $paramod$244a6e4da4f3f7cf0a4e130880f00e7419ea0bf4\ui_rshift_expr_FU
+        7     $paramod$24a69854e61373d2ef76792c01c114488d4b5ca6\MUX_GATE
+        7     $paramod$24a69854e61373d2ef76792c01c114488d4b5ca6\ui_bit_and_expr_FU
+       28     $paramod$28cece0fb75e243e9e43a793f846b5ced1f4a420\ui_plus_expr_FU
+        6     $paramod$294cb6d834877c8330371a278a33ca89cdc2b173\ui_bit_and_expr_FU
+       21     $paramod$2d57279e8bdb1a09c22b3458be7891585536abdd\ui_plus_expr_FU
+       27     $paramod$2eb7383b4a46fe610f059f4936f64a576a77fa91\ui_rshift_expr_FU
+       32     $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\register_SE
+       32     $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\register_STD
+       64     $paramod$2ffd7c677e7710ef2c2b2ae10f27557639ad878e\ui_negate_expr_FU
+        1     $paramod$2ffe91d42a344585170da73f63b49f3854755caa\ui_bit_and_expr_FU
+      123     $paramod$31245cba250fceb2950a5d141d8b025e3894dd64\ui_ternary_plus_expr_FU
+      110     $paramod$313df75cb48785491fa17b95a610cc74666042be\ui_lshift_expr_FU
+       30     $paramod$32ef487bd3c8cdf2666bbf5f648b0b8b01c19a2f\ui_plus_expr_FU
+       32     $paramod$33bac67e2f8afcaffc95dce931d9ea5d0727dc6f\ui_lshift_expr_FU
+       47     $paramod$347acadadd88be4b2c77421c831ebcef329e76cf\ui_lshift_expr_FU
+       30     $paramod$3503a4e7192851b7bae94d1a23a034bd039ea313\ui_lshift_expr_FU
+       57     $paramod$35e8288764f8e2c2a676568b8c118117dcd7c2b9\ui_rshift_expr_FU
+       32     $paramod$3782f7bf3b719a58bf86a9fbb067c9d94f5bd98e\ui_plus_expr_FU
+       63     $paramod$389e0763ad7351e5f03d2b85c46b655f8da57a85\ui_rshift_expr_FU
+        1     $paramod$392c405e58333601113a233d51a6d6ac678339d0\ui_mult_expr_FU
+       53     $paramod$3a8997195611265a529fb05ff21eea8da69b4545\ui_rshift_expr_FU
+       55     $paramod$3ca18a5cde01059935cfc5d1244aac10f7ea76bf\ui_lshift_expr_FU
+       29     $paramod$3dcc16f3b45bcbfe0ec2002525a5ea385f3e2ceb\ui_rshift_expr_FU
+       20     $paramod$3f2d1f2e5db336d9c605e5097d79f5491b01661b\ui_plus_expr_FU
+       23     $paramod$40b45fc8f4d956f83493f09755f43c8d62caab6c\ui_lshift_expr_FU
+       64     $paramod$41966528d7d261415cf82e1b683f7e8fd2768e45\MUX_GATE
+       64     $paramod$41966528d7d261415cf82e1b683f7e8fd2768e45\ui_plus_expr_FU
+       30     $paramod$41d8a1432fcaee703b1c8e8779a10148818e9a91\ui_plus_expr_FU
+       23     $paramod$42294f4bbcdf80361a199a9d8941986bb334fa26\ui_lshift_expr_FU
+        7     $paramod$4270aac886c79b732ba33cc05f1706c1c2188203\ui_rshift_expr_FU
+       31     $paramod$430163ebc37ae1fc0596f75961f78fd4e280a3f4\MUX_GATE
+       31     $paramod$430163ebc37ae1fc0596f75961f78fd4e280a3f4\ui_plus_expr_FU
+      117     $paramod$4392d1ac01b0321a1c349410894b6ad18393ed53\ui_rshift_expr_FU
+       30     $paramod$4511c04e2ee06e04229c0d2448983a1b534cfff1\ui_pointer_plus_expr_FU
+      214     $paramod$461ce674c77eb5a7e25763408743f96905258e2b\BMEMORY_CTRLN
+       10     $paramod$464b905a3c18542b7fe426921c8c2007afff9772\ui_bit_and_expr_FU
+       60     $paramod$46a41eea3bcd8af0bc1806c792fcd2dc379e18bb\ui_lshift_expr_FU
+      254     $paramod$48413c44d1b1b05af34ce7c5b320eb643656dc07\ternary_plus_expr_FU
+       30     $paramod$4917231605ef0f11ef95396bb756b326fcfe09d6\ui_plus_expr_FU
+       30     $paramod$4a1dfdfacf1e4658251c3c91344399091344e8db\ui_plus_expr_FU
+       98     $paramod$4aee726d6030f4b05aa30c65e0cc35c2b3250dbb\ui_lshift_expr_FU
+       21     $paramod$4bf56b5a9b0a582c83c4cebd72863b5dd4db7ff7\MUX_GATE
+       21     $paramod$4c62172df12211ea2b7b1367d9993ddc6ebe0a0e\ui_rshift_expr_FU
+       25     $paramod$4eb46b699aa2e4275c7371628ad5bb621d31ec20\register_SE
+       34     $paramod$4f0b0aa15a2b9157c95adfbc8b7871134a02954a\lt_expr_FU
+        1     $paramod$4f0b0aa15a2b9157c95adfbc8b7871134a02954a\ui_bit_and_expr_FU
+       59     $paramod$50ae625d1ef9deaa52fde82557b8fc4985b2b4ce\ui_rshift_expr_FU
+       18     $paramod$527fe07ef272be019aa3af8293f735c911738e94\register_SE
+       18     $paramod$527fe07ef272be019aa3af8293f735c911738e94\register_STD
+       20     $paramod$5330b8d36dee2afb1daeda8e7d20434b376c96fa\register_SE
+      102       $paramod$c4d90b04fd423f9259b15f4eea287104e029ad6e\ARRAY_1D_STD_BRAM_NN_SDS_BASE
+       16         $paramod$730acb8a0948318d317a57b4683efeafdcca286a\STD_NRNW_BRAM_GEN
+        1           $paramod$85b0eb770ba13eb978572e60925a4019cb3377d5\STD_DP_BRAM
+       89     $paramod$5455fd4fe51c7d4b8114fa952a2fdf178b712e2b\ui_lshift_expr_FU
+       14     $paramod$547f715a253eae4c688fa5ef2da99c781a75b5a2\register_STD
+        8     $paramod$5754c5f6477467d0e73a722bb06de0faa8bf65dd\MUX_GATE
+       20     $paramod$57d69141ce42370e8c5ea3837e424c23293c1134\ui_plus_expr_FU
+       78     $paramod$588f059d8ee5ee286d8005e92ed5e2f45b3ae3bd\ui_lshift_expr_FU
+       22     $paramod$58e21e3261d5f55a0bc05143d3ea2660b12bd249\ui_ne_expr_FU
+       39     $paramod$5bdcb09aedaf619651549d2eb2e604929b50d9ae\ui_rshift_expr_FU
+       73     $paramod$5be25196d2184162b17622b90a893f61b7259b46\ui_lshift_expr_FU
+      106     $paramod$5d59dae1af652119eb5b010dc50f0abd59e2d4aa\ui_lshift_expr_FU
+        1     $paramod$5d6f97e0c4be8b38f91093e87c82c0036117b955\ui_mult_expr_FU
+       32     $paramod$5e567bc1f24086dd8eefb1ece4d88a0c5bb6306e\MUX_GATE
+       32     $paramod$5e567bc1f24086dd8eefb1ece4d88a0c5bb6306e\ui_plus_expr_FU
+        2     $paramod$5f5abef83411d44061ae0b3ed499cf0bfa26f4cd\ui_bit_and_expr_FU
+       22     $paramod$5fb838679cdd2225614f932c1495ec48a778c007\ui_plus_expr_FU
+       46     $paramod$606a2e1aabe9aa38e18c6d006e3473f874fe8f50\ui_minus_expr_FU
+       29     $paramod$630811e55a688d04f1ab9fa97329f2f5112cc698\register_SE
+       29     $paramod$630811e55a688d04f1ab9fa97329f2f5112cc698\register_STD
+      109     $paramod$69429d251114be45791d75627f87e47deb54c1d6\ui_lshift_expr_FU
+       29     $paramod$69c3e3522a05eabfd7efdee24b0ec879ec93b39b\ui_plus_expr_FU
+       48     $paramod$6dc71da14843c62797fbc089222b986f5b2f296c\ui_minus_expr_FU
+        8     $paramod$6fd4dde1eadd81c81d9f9d0a0687e6b27661e2fa\register_STD
+       22     $paramod$77122074ac61eccd2ce385108b6f0a28cf09c647\ui_plus_expr_FU
+      117     $paramod$7747a25d00d6fda6812c0e7bcf83a5a1517c1e7c\ui_rshift_expr_FU
+       31     $paramod$778dafb8b6dc143ff864f3679958129ba00b134f\ui_plus_expr_FU
+       19     $paramod$78e31d2dc06295a2ec2fc5d8eb52cf24adb29f43\ui_plus_expr_FU
+       49     $paramod$7c7de9a07ed35b407acdf908930428e4f9e9d5da\ui_lshift_expr_FU
+       48     $paramod$7e6c3ba683d74af2641ca1362cd2f86c8b6c9c0b\ui_minus_expr_FU
+       32     $paramod$7f72cb72ae640187ca8b8ea428d44215e61ecbdd\ui_plus_expr_FU
+       31     $paramod$80428b765c8b7e11ed76b0b7828b4b3d0eeb36e1\ui_plus_expr_FU
+       31     $paramod$80718e8e174a3f66160ebf9655f08ff4bc306b50\ui_rshift_expr_FU
+        1     $paramod$80d9ee7e68b3979fe729e2a7c5580f9180954f5d\ui_mult_expr_FU
+       20     $paramod$8145d724c19e230c081e90e84aad7d48488a4962\ui_rshift_expr_FU
+       22     $paramod$81674494d6d442e751f64079faf1f8eb293ff62e\ui_plus_expr_FU
+       20     $paramod$82a301868c3e1866b09701171dd8768bcab53e7a\ui_rshift_expr_FU
+       26     $paramod$84a1bb3ad0ddb1287ae38b6af10b06734a36e7ae\register_SE
+       30     $paramod$8600bb52af4bbbad3feb4fee156b683c5951e1f8\ui_lshift_expr_FU
+       12     $paramod$8a538b17db97a30633c9a22b6f6be5aabc38bd9c\ui_eq_expr_FU
+       31     $paramod$8b722bbd984799655380f8a211004fc1324e0112\ui_lshift_expr_FU
+        2     $paramod$907ad41a7ffefb88ad581288bdf3f19a35842f27\ui_bit_and_expr_FU
+       22     $paramod$92f69c14e9da5dde8d0b11b1fb2614a44c259024\ui_plus_expr_FU
+        1     $paramod$937248015bc3ba80d808fedc26baee90762069de\ui_mult_expr_FU
+       64     $paramod$93a0c8d7101c049bfb20b4b27c4dd338c5eab10e\ui_lshift_expr_FU
+       59     $paramod$93abdc916fab641665d64b53c7648aa4b1555a06\ui_rshift_expr_FU
+       61     $paramod$94418b2aa8ddf62a94da5a2c314c13e2a575fb84\ui_lshift_expr_FU
+       63     $paramod$94418b2aa8ddf62a94da5a2c314c13e2a575fb84\ui_rshift_expr_FU
+       32     $paramod$954600d312a820d4b282603fd4f7941b8327fd3b\ui_pointer_plus_expr_FU
+       31     $paramod$955fa3edff02319f657e8e5a9cc0bda4e00f927f\ui_rshift_expr_FU
+       23     $paramod$958610c6648ed4f99a69c014699f4e405bbfe000\register_SE
+       23     $paramod$958610c6648ed4f99a69c014699f4e405bbfe000\register_STD
+       32     $paramod$96621aa5c89930d743112c5710f2ebc094c7d9d4\ui_lshift_expr_FU
+       30     $paramod$9710ce7877359fa49c42a7b8241ed559f5ee48d6\ui_plus_expr_FU
+       11     $paramod$98da4e3e00d7d8acc8ff5d9da2c65fa939d6a158\ui_eq_expr_FU
+       10     $paramod$99663b4d1c15e0e64b0079132f5ebc8831d58db7\register_STD
+        2     $paramod$9b623c32e657e98e8c0ad109025014cb68c06d62\register_SE
+        2     $paramod$9b623c32e657e98e8c0ad109025014cb68c06d62\register_STD
+        1     $paramod$9bcf126665ed412456f1cffef05e17a5ca101e31\ui_bit_and_expr_FU
+       57     $paramod$9ce2c8e5879425e29b349a45e16a4e361ab79b34\ui_rshift_expr_FU
+       85     $paramod$a007885dc90d788e813840b249e662b8cbf4e1e5\ui_rshift_expr_FU
+      119     $paramod$a41cbf2eb8bcf5710a81c092492ff9b718c6c353\ui_ternary_plus_expr_FU
+       32     $paramod$a44e7122206695b82f4f23cf4bfed655a3afc228\ui_pointer_plus_expr_FU
+       94     $paramod$a5cbe612d21bd57ecc334b291333b188eade7bdb\ui_rshift_expr_FU
+      115     $paramod$a699639aca5b671e28bc79aca8626f572dc0d329\ui_rshift_expr_FU
+       13     $paramod$a6c46d7b447b3480a988893f90220679caace088\ui_bit_and_expr_FU
+       21     $paramod$a89c0e734ca28b90457e8cbdb23043cbc9938ce3\ui_plus_expr_FU
+       29     $paramod$a92e3b8d9d91f43e2bd680a988ddf533a18c4563\ui_plus_expr_FU
+       29     $paramod$ab7f3fc81aef6cb8b85638fc75f07e6cd1c46b48\ui_plus_expr_FU
+        1     $paramod$ac0d9b13e7c7ddcd8fac49a47d2e9bc2b7bc4864\ui_bit_and_expr_FU
+       27     $paramod$acbecbd1c8b84e6bebe50ba2b148f5dab9cdf339\register_SE
+       27     $paramod$acbecbd1c8b84e6bebe50ba2b148f5dab9cdf339\register_STD
+       30     $paramod$af12c012277ec3571103bb18243153bff98f4bc0\ui_lshift_expr_FU
+       84     $paramod$b018f5e03bfb945dea4f54ccbf3c9968d64a6583\ui_lshift_expr_FU
+       75     $paramod$b7b08b5930a30abd13c2d9948365be68d72aab04\ui_lshift_expr_FU
+       64     $paramod$baac01bd14972c5025c8681f3fbd66dbc73833bb\ui_lshift_expr_FU
+       32     $paramod$bb97d79b7bf68935ea75db3a7a9cc3ee250ce698\ui_lshift_expr_FU
+      115     $paramod$bc15765e5209ef2bf6daed28cbb08282c585082b\ui_lshift_expr_FU
+        4     $paramod$bec262d1242f9094726cea1e30f93ed2059a0f74\ARRAY_1D_STD_BRAM_NN
+      989         $paramod$9ff3a6e2eece78fa1a3c803d2bfabd1f462eb626\ADDRESS_DECODING_LOGIC_NN
+      104           $paramod$67c04cf328a4a7e8761bc392267843a9d5f97a1d\BRAM_MEMORY_CORE_SMALL
+      104           $paramod$7d93419b14bc07c27bdd1409eb46f6f781b43915\BRAM_MEMORY_CORE_SMALL
+       87     $paramod$c213e2c54203966136be2c97701ec56c9b151e63\ui_rshift_expr_FU
+        4     $paramod$c50bb2f869fbc5803b06e9bd830f843eda91b9a9\ui_bit_and_expr_FU
+       31     $paramod$c7991a72f5aa2edac4a221f3c290674355ed2d5c\ui_lshift_expr_FU
+        6     $paramod$c8c51ea0df5c23c36d96827051119d3d6ebe9567\register_SE
+        1     $paramod$c926961c8d7ed25c1a605665a0fffaef92a67a0a\ui_mult_expr_FU
+        1     $paramod$ca25e2962f88b84b8446fae430ca6d01c6806a01\ui_mult_expr_FU
+       64     $paramod$cb24ba7d36caa2efbbc2742001828febef525481\ui_lshift_expr_FU
+       53     $paramod$cefaf4fb9ea5c86b8aa49db5bc4ce29cb9da5b4d\ui_rshift_expr_FU
+       15     $paramod$cf0ed8b6045be653a14503e9615576dda2ef4860\register_SE
+       55     $paramod$d082da26527f1075818de1a076f53e4f104e9668\ui_lshift_expr_FU
+        2     $paramod$d11567004e403ad92b924e37f863647048d3f984\ui_lshift_expr_FU
+       32     $paramod$d200dbf05f107fd5feb5b01bc501f91e78cb7a5b\plus_expr_FU
+        3     $paramod$d269154361666cdf41973ac5c6766dc7fbfab2e7\register_SE
+      100     $paramod$d595b65dd420ddfd7e977712d0f18315aa5a21c9\ui_lshift_expr_FU
+        1     $paramod$d7e559ab73125cb94ad2b0098b8f269c016faf7e\ui_mult_expr_FU
+       22     $paramod$d7e9e2b45c177365a384cebcfd9763fbad113efb\ui_lshift_expr_FU
+       20     $paramod$d814fd5a91e0422f57e0f2f9c3c332bc593865aa\ui_plus_expr_FU
+       28     $paramod$d92610a528a1cf757689a7a86b1dd7a6cd4764f4\ui_ne_expr_FU
+        1     $paramod$d92aee586f8a6a26cd448535e39d3e7cf7ea7c90\ui_mult_expr_FU
+       75     $paramod$d9baf058981e6a6abcbf0f36120a2c38774abcd3\ui_rshift_expr_FU
+       11     $paramod$d9ca2d0fb40d8d843a72af7f5a66f60420e92cef\ui_bit_and_expr_FU
+        4     $paramod$daee2f32690b9c943bcd855447f7e108de152047\ARRAY_1D_STD_BRAM_NN
+      416           $paramod$fbbcad8bb2a7c54474f8db29d632bc576902e0e5\TRUE_DUAL_PORT_BYTE_ENABLING_RAM
+      416           $paramod$79de0fb0218832e7a60d54c54a07f7ebcfc60a6f\TRUE_DUAL_PORT_BYTE_ENABLING_RAM
+     1018         $paramod$e10c2b687aff7e6a98770f2e89325716e18db6c4\ADDRESS_DECODING_LOGIC_NN
+        1     $paramod$db7e746dfd9da5fe2ec3829be96a0bc8f1bc016c\ui_mult_expr_FU
+        3     $paramod$dd9cae760c8df7b17745f652eeb1bd71adea919f\ui_bit_and_expr_FU
+       93     $paramod$dda000875c5edd9eb907d88bca30f6fb79d6417f\ui_lshift_expr_FU
+        8     $paramod$dda2e6ee79a4e70685941592bc1fa205da30d65b\ui_lshift_expr_FU
+        4     $paramod$ddeb683bfd0a85ecabb055e069559b091f8673a4\ui_bit_ior_expr_FU
+       49     $paramod$de80d698a1b4175d667af97dac88908b3308f30f\ui_rshift_expr_FU
+       61     $paramod$debf38abd91f3d1fcd5dc49e1b37c44fe07cdbfe\ui_rshift_expr_FU
+       32     $paramod$debf4b896cd789cfdce3c20a1e038d9ee39e6e47\ui_plus_expr_FU
+       27     $paramod$df8c23bf23ccf504b3270d3153c1167df38752bf\ui_plus_expr_FU
+        4     $paramod$e31cc8aa768953293ab914efde4ddf8225f62281\ARRAY_1D_STD_BRAM_NN
+       13           $paramod$4a45909114832cf1262e35c3d48d9b89705d4b25\TRUE_DUAL_PORT_BYTE_ENABLING_RAM
+     1077         $paramod$c505f82f7efbb2e2e62c2d73884730e9f32c376a\ADDRESS_DECODING_LOGIC_NN
+       13           $paramod$97386f1876085c5f3d8309fb04a01e7199bce86b\TRUE_DUAL_PORT_BYTE_ENABLING_RAM
+       62     $paramod$e4556a37b30b5c5e84271b9b5cb6d07545c32dd0\ui_lshift_expr_FU
+        3     $paramod$e524531e93ec870d88981d2d5e4a96c23df6064f\ui_bit_and_expr_FU
+        1     $paramod$ea1556871de9af701db4189d1a9936891ab86e69\ui_mult_expr_FU
+       59     $paramod$ecf24e0d317ccc8c16e9163d4f3c2ea9151c0ff2\ui_lshift_expr_FU
+       32     $paramod$ed2464eb41c52d5c7ec794901f242f3ba85b91a6\ui_pointer_plus_expr_FU
+      102     $paramod$eee987585eff652b70b1857d20a62e326c584be2\ui_lshift_expr_FU
+       25     $paramod$f025187476ec4bcc79d07185f97aa8eefc6bf24d\ui_plus_expr_FU
+       11     $paramod$f0799ee500c44b0234b58c716617b1bee8275c75\ui_eq_expr_FU
+        2     $paramod$f0ee684a1967aa630655d717f24764bc9632bc11\ui_bit_ior_expr_FU
+       29     $paramod$f146a996b37abf5092ebae2db0989544a1104c33\ui_rshift_expr_FU
+       22     $paramod$f15d0286d6b80be5fda7850c230b56edc1003bfb\register_STD
+       63     $paramod$f16dd63454c47d61b25e8cd62665cb1c85e8fa7b\ui_lshift_expr_FU
+       22     $paramod$f29c389775264f87eb27611174ba661e4d3747bc\ui_lshift_expr_FU
+      102       $paramod$0d7100f4498696616e6a98aac6c3dd3ecd049454\ARRAY_1D_STD_BRAM_NN_SDS_BASE
+       16         $paramod$97ecb7a417aa6367274b7963b33dc14b8b67e807\STD_NRNW_BRAM_GEN
+        1           $paramod$7f8737eef1a50a0c63c57fd46e2d56289c99b60c\STD_DP_BRAM
+       24     $paramod$f3f991b736dcf5f0e7f91ec30556fb2d7e5ebd48\register_SE
+      104     $paramod$f5e83b25aad61ef19828e70078f999039149a70b\ui_lshift_expr_FU
+       29     $paramod$f6cacf93bf919d681a064a56366fed8884fe1f3b\ui_rshift_expr_FU
+       57     $paramod$f6fe36b113bc330ced21dfa1c65d1b1965e2debb\ui_lshift_expr_FU
+       59     $paramod$f6fe36b113bc330ced21dfa1c65d1b1965e2debb\ui_rshift_expr_FU
+        1     $paramod$f762a98045f9558ebd375febc8e7faec97a48614\ui_mult_expr_FU
+       45     $paramod$faea96af088c960d6a5b1e59cac80a3a545178be\ui_rshift_expr_FU
+        4     $paramod$fb67b405dd1d618389804eb2fca1ab6cc1ba32e7\ARRAY_1D_STD_BRAM_NN
+     1055         $paramod$141733b1c4f08f1981bbca2e3bc2bab3bd275476\ADDRESS_DECODING_LOGIC_NN
+       13           $paramod$27d86350c81d34897b0ffaec25f085bde0d98475\TRUE_DUAL_PORT_BYTE_ENABLING_RAM
+       13           $paramod$bc696d40e8b5afac8a60cc1b744aa95380a2aadd\TRUE_DUAL_PORT_BYTE_ENABLING_RAM
+        1     $paramod$fc3fa4d18590dca89fecb28708dcece7161e0e58\register_SE
+        1     $paramod$fc3fa4d18590dca89fecb28708dcece7161e0e58\register_STD
+        1     $paramod$fc3fa4d18590dca89fecb28708dcece7161e0e58\truth_not_expr_FU
+       21     $paramod$fcd9e8bede1f335a35312a185f15f3bf47ee0ce9\register_SE
+       30     $paramod$fdb31b93ce6213d3b339d7b9591b473e27a89ccf\ui_rshift_expr_FU
+       60     $paramod$fe1c112b0171b85d16907d3af302dbe4f9a74b23\ui_negate_expr_FU
+        1   $paramod$fc3fa4d18590dca89fecb28708dcece7161e0e58\flipflop_AR
+      360   controller_forward_kernel
+
+        +----------Count including submodules.
+        | 
+    32557 wires
+   291634 wire bits
+    12226 public wires
+   246063 public wire bits
+     9250 ports
+   179028 port bits
+        - memories
+        - memory bits
+        - processes
+    67289 cells
+    10782   CC_ADDF
+       11   CC_BRAM_40K
+    12630   CC_DFF
+     2910   CC_L2T4
+      388   CC_L2T5
+      968   CC_LUT1
+     2574   CC_LUT2
+       25   CC_MULT
+    36663   CC_MX2
+      338   CC_MX4
+        1 submodules
+        1   _forward_kernel
+

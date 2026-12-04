@@ -1,0 +1,43 @@
+Printing statistics.
+
+=== top_jet ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    46186 wires
+   866713 wire bits
+    34846 public wires
+   834540 public wire bits
+        4 ports
+        4 port bits
+    45653 cells
+     4827   $scopeinfo
+     3993   CC_ADDF
+       28   CC_BRAM_20K
+       10   CC_BRAM_40K
+        1   CC_BUFG
+    14180   CC_DFF
+        2   CC_IBUF
+     6399   CC_L2T4
+      695   CC_L2T5
+      958   CC_LUT1
+     1355   CC_LUT2
+        8   CC_MULT
+     3755   CC_MX2
+     9440   CC_MX4
+        2   CC_OBUF
+
+6.55. Executing CHECK pass (checking for obvious problems).
+Checking module top_jet...
+Found and reported 0 problems.
+
+6.56. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_jet..
+Removed 4827 unused cells and 33360 unused wires.
+<suppressed ~38187 debug messages>
+
+7. Executing JSON backend.
+
+End of script. Logfile hash: bd57bc91cb, time: 117.27s, user: 120.41s, system: 6.71s, MEM: 941.97 MB peak
+Yosys 0.68+206 (git sha1 72dc97739-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 32% 6x proc_mux (41 sec), 19% 34x opt_clean (24 sec), ...

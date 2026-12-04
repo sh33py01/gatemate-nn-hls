@@ -1,0 +1,44 @@
+Printing statistics.
+
+=== top_n8 ===
+
+        +----------Local Count, excluding submodules.
+        | 
+    21272 wires
+   326791 wire bits
+    16542 public wires
+   316343 public wire bits
+        4 ports
+        4 port bits
+    20293 cells
+     2867   $scopeinfo
+     1483   CC_ADDF
+       12   CC_BRAM_20K
+       17   CC_BRAM_40K
+        1   CC_BUFG
+     5706   CC_DFF
+        2   CC_IBUF
+     3303   CC_L2T4
+      225   CC_L2T5
+       73   CC_LUT1
+     1161   CC_LUT2
+        7   CC_MULT
+     3162   CC_MX2
+     2272   CC_MX4
+        2   CC_OBUF
+
+6.55. Executing CHECK pass (checking for obvious problems).
+Checking module top_n8...
+Found and reported 0 problems.
+
+6.56. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \top_n8..
+Removed 2867 unused cells and 15502 unused wires.
+<suppressed ~18369 debug messages>
+
+7. Executing JSON backend.
+
+Warnings: 7 unique messages, 7 total
+End of script. Logfile hash: 80c5ee5a16, time: 53.81s, user: 53.58s, system: 1.31s, MEM: 458.08 MB peak
+Yosys 0.68+206 (git sha1 72dc97739-dirty, Release, Clang /usr/bin/clang++ 21.1.8)
+Time spent: 37% 11x proc_mux (21 sec), 16% 33x opt_clean (9 sec), ...

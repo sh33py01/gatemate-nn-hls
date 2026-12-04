@@ -1,0 +1,1430 @@
+ ==  Bambu executed with: bambu -v3 --print-dot -lm --soft-float --compiler=I386_CLANG16 --device=nangate45 --clock-period=5 --experimental-setup=BAMBU-BALANCED-MP --channels-number=2 --memory-allocation-policy=NO_BRAM --disable-function-proxy --top-fname=forward_kernel input.ll 
+
+
+********************************************************************************
+                    ____                  _
+                   | __ )  __ _ _ __ ___ | |_   _   _
+                   |  _ \ / _` | '_ ` _ \| '_ \| | | |
+                   | |_) | (_| | | | | | | |_) | |_| |
+                   |____/ \__,_|_| |_| |_|_.__/ \__,_|
+
+********************************************************************************
+                         High-Level Synthesis Tool
+
+                         Politecnico di Milano - DEIB
+                          System Architectures Group
+********************************************************************************
+                Copyright (C) 2004-2024 Politecnico di Milano
+   Version: PandA 2024.10 - Revision c2ba6936ca2ed63137095fea0b630a1c66e20e63
+
+Parameters parsed in 0.00 seconds
+
+Library Name     : STD_FU
+  Total cells    : 3
+  - combinational: 0
+  - others: 3
+
+Library Name     : STD_FU
+  Total cells    : 10
+  - combinational: 0
+  - others: 10
+
+Library Name     : STD_FU
+  Total cells    : 33
+  - combinational: 0
+  - others: 33
+
+Library Name     : STD_FU
+  Total cells    : 8
+  - combinational: 0
+  - others: 8
+
+Library Name     : STD_FU
+  Total cells    : 56
+  - combinational: 0
+  - others: 56
+
+Library Name     : STD_FU
+  Total cells    : 1
+  - combinational: 0
+  - others: 1
+
+Library Name     : CS_COMPONENT
+  Total cells    : 16
+  - combinational: 0
+  - others: 16
+
+Library Name     : STD_FU
+  Total cells    : 2
+  - combinational: 0
+  - others: 2
+
+Library Name     : STD_FU
+  Total cells    : 0
+  - combinational: 0
+  - others: 0
+
+Library Name     : STD_FU
+  Total cells    : 3
+  - combinational: 0
+  - others: 3
+
+Library Name     : STD_FU
+  Total cells    : 21
+  - combinational: 0
+  - others: 21
+
+Library Name     : STD
+  Total cells    : 20
+  - combinational: 0
+  - others: 20
+
+Library Name     : STD_COMMON
+  Total cells    : 66
+  - combinational: 0
+  - others: 66
+
+Library Name     : STD_FU
+  Total cells    : 10
+  - combinational: 0
+  - others: 10
+
+Library Name     : STD_PC
+  Total cells    : 16
+  - combinational: 0
+  - others: 16
+
+Library Name     : STD_SOFT_FLOAT
+  Total cells    : 2
+  - combinational: 0
+  - others: 2
+
+Library Name     : STD
+  Total cells    : 98
+  - combinational: 0
+  - others: 98
+
+Library Name     : STD_FU
+  Total cells    : 2
+  - combinational: 0
+  - others: 2
+
+Library Name     : STD_FU
+  Total cells    : 9
+  - combinational: 0
+  - others: 9
+
+Library Name     : WBWrapper
+  Total cells    : 12
+  - combinational: 0
+  - others: 12
+
+Library Name     : STD_FU
+  Total cells    : 23
+  - combinational: 0
+  - others: 23
+
+Library Name     : STD_DATAFLOW
+  Total cells    : 1
+  - combinational: 0
+  - others: 1
+
+Available devices:
+ - 5CSEMA5F31C6
+ - 5SGXEA7N2F45C1
+ - EP2C70F896C6
+ - EP2C70F896C6-R
+ - EP4SGX530KH40C2
+ - LFE335EA8FN484C
+ - LFE5U85F8BG756C
+ - LFE5UM85F8BG756C
+ - asap7-BC
+ - asap7-TC
+ - asap7-WC
+ - nangate45
+ - nx1h140tsp
+ - nx1h35S
+ - nx2h540tsc
+ - xc4vlx100-10ff1513
+ - xc5vlx110t-1ff1136
+ - xc5vlx330t-2ff1738
+ - xc5vlx50-3ff1153
+ - xc6vlx240t-1ff1156
+ - xc7a100t-1csg324-VVD
+ - xc7vx330t-1ffg1157
+ - xc7vx485t-2ffg1761-VVD
+ - xc7vx690t-3ffg1930-VVD
+ - xc7z020-1clg484
+ - xc7z020-1clg484-VVD
+ - xc7z020-1clg484-YOSYS-VVD
+ - xc7z045-2ffg900-VVD
+ - xcku060-3ffva1156-VVD
+ - xcu280-2Lfsvh2892-VVD
+ - xcu55c-2Lfsvh2892-VVD
+Library Name     : STD_FU
+  Total cells    : 4335
+  - combinational: 0
+  - others: 4335
+
+warning: overriding the module target triple with i386-unknown-linux-gnu [-Woverride-module]
+1 warning generated.
+warning: overriding the module target triple with i386-unknown-linux-gnu [-Woverride-module]
+1 warning generated.
+Warning: Missing XML module architecture file.
+/opt/clang-16/lib/clang/16/include
+/usr/local/include
+/usr/include/x86_64-linux-gnu
+/usr/include
+
+
+  Analyzing function forward_kernel
+    Parameter @500073 P0
+    Interface specification:
+      Parameter : P0
+      Protocol  : default
+      Direction : IN
+      Bundle    : P0
+      Bitwidth  : 32
+      Alignment : 4
+    Parameter @500074 P1
+    Interface specification:
+      Parameter : P1
+      Protocol  : default
+      Direction : IN
+      Bundle    : P1
+      Bitwidth  : 32
+      Alignment : 4
+    Parameter @500075 P2
+    Interface specification:
+      Parameter : P2
+      Protocol  : default
+      Direction : IN
+      Bundle    : P2
+      Bitwidth  : 64
+      Alignment : 8
+    Parameter @500076 P3
+    Interface specification:
+      Parameter : P3
+      Protocol  : default
+      Direction : IN
+      Bundle    : P3
+      Bitwidth  : 64
+      Alignment : 8
+    Parameter @500077 P4
+    Interface specification:
+      Parameter : P4
+      Protocol  : default
+      Direction : IN
+      Bundle    : P4
+      Bitwidth  : 64
+      Alignment : 8
+    Parameter @500078 P5
+    Interface specification:
+      Parameter : P5
+      Protocol  : default
+      Direction : IN
+      Bundle    : P5
+      Bitwidth  : 64
+      Alignment : 8
+    Parameter @500079 P6
+    Interface specification:
+      Parameter : P6
+      Protocol  : default
+      Direction : IN
+      Bundle    : P6
+      Bitwidth  : 64
+      Alignment : 8
+    Parameter @500080 P7
+    Interface specification:
+      Parameter : P7
+      Protocol  : default
+      Direction : IN
+      Bundle    : P7
+      Bitwidth  : 64
+      Alignment : 8
+    Parameter @500081 P8
+    Interface specification:
+      Parameter : P8
+      Protocol  : default
+      Direction : IN
+      Bundle    : P8
+      Bitwidth  : 64
+      Alignment : 8
+    Parameter @500082 P9
+    Interface specification:
+      Parameter : P9
+      Protocol  : default
+      Direction : IN
+      Bundle    : P9
+      Bitwidth  : 64
+      Alignment : 8
+    Parameter @500083 P10
+    Interface specification:
+      Parameter : P10
+      Protocol  : default
+      Direction : IN
+      Bundle    : P10
+      Bitwidth  : 64
+      Alignment : 8
+    Parameter @500084 P11
+    Interface specification:
+      Parameter : P11
+      Protocol  : default
+      Direction : IN
+      Bundle    : P11
+      Bitwidth  : 32
+      Alignment : 4
+    Parameter @500085 P12
+    Interface specification:
+      Parameter : P12
+      Protocol  : default
+      Direction : IN
+      Bundle    : P12
+      Bitwidth  : 32
+      Alignment : 4
+    Parameter @500086 P13
+    Interface specification:
+      Parameter : P13
+      Protocol  : default
+      Direction : IN
+      Bundle    : P13
+      Bitwidth  : 64
+      Alignment : 8
+    Parameter @500087 P14
+    Interface specification:
+      Parameter : P14
+      Protocol  : default
+      Direction : IN
+      Bundle    : P14
+      Bitwidth  : 64
+      Alignment : 8
+    Parameter @500088 P15
+    Interface specification:
+      Parameter : P15
+      Protocol  : default
+      Direction : IN
+      Bundle    : P15
+      Bitwidth  : 64
+      Alignment : 8
+    Parameter @500089 P16
+    Interface specification:
+      Parameter : P16
+      Protocol  : default
+      Direction : IN
+      Bundle    : P16
+      Bitwidth  : 64
+      Alignment : 8
+    Parameter @500090 P17
+    Interface specification:
+      Parameter : P17
+      Protocol  : default
+      Direction : IN
+      Bundle    : P17
+      Bitwidth  : 64
+      Alignment : 8
+  Analyzed function forward_kernel
+Removing2: switch ((unsigned char)  _26486_[319]) <case 1unsigned char: , case 0unsigned char: , default: >
+Before2  : switch ((unsigned char)  _26486_[319]) <case 1unsigned char: , case 0unsigned char: , default: >
+Removing2: switch ((unsigned int)  _28238_[608]) <case 1unsigned int: , case 7unsigned int: , case 2unsigned int: , case 6unsigned int: , case 3unsigned int: , case 5unsigned int: , default: >
+Before2  : switch ((unsigned int)  _28238_[608]) <case 1unsigned int: , case 7unsigned int: , case 2unsigned int: , case 6unsigned int: , case 3unsigned int: , case 5unsigned int: , default: >
+Removing2: switch ((unsigned char)  _28241_[729]) <case 1unsigned char: , case 0unsigned char: , case 3unsigned char: , default: >
+Before2  : switch ((unsigned char)  _28241_[729]) <case 1unsigned char: , case 0unsigned char: , case 3unsigned char: , default: >
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: bit_and_expr optimized, nbits = 9
+  Bit Value Opt: eq_expr optimized, nbits = 9
+  Bit Value Opt: bit_and_expr optimized, nbits = 35
+  Bit Value Opt: eq_expr optimized, nbits = 35
+  Bit Value Opt: plus_expr optimized, nbits = 11
+  Bit Value Opt: bit_and_expr optimized, nbits = 8
+  Bit Value Opt: eq_expr optimized, nbits = 8
+  Bit Value Opt: plus_expr optimized, nbits = 8
+  Bit Value Opt: bit_and_expr optimized, nbits = 5
+  Bit Value Opt: eq_expr optimized, nbits = 5
+  Bit Value Opt: cond_expr optimized, nbits = 8
+  Bit Value Opt: plus_expr optimized, nbits = 8
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 27
+  Bit Value Opt: eq_expr optimized, nbits = 27
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 23
+  Bit Value Opt: cond_expr optimized, nbits = 11
+  Bit Value Opt: bit_and_expr optimized, nbits = 7
+  Bit Value Opt: cond_expr optimized, nbits = 7
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: ne_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 22
+  Bit Value Opt: ne_expr optimized, nbits = 22
+  Bit Value Opt: bit_and_expr optimized, nbits = 47
+  Bit Value Opt: ne_expr optimized, nbits = 47
+  Bit Value Opt: bit_and_expr optimized, nbits = 9
+  Bit Value Opt: ne_expr optimized, nbits = 9
+  Bit Value Opt: bit_and_expr optimized, nbits = 32
+  Bit Value Opt: ne_expr optimized, nbits = 32
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 2
+  Bit Value Opt: cond_expr optimized, nbits = 3
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 2
+  Bit Value Opt: cond_expr optimized, nbits = 3
+  Bit Value Opt: cond_expr optimized, nbits = 4
+  Bit Value Opt: cond_expr optimized, nbits = 5
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: ne_expr optimized, nbits = 1
+  Bit Value Opt: bit_xor_expr optimized, nbits = 2
+  Bit Value Opt: bit_and_expr optimized, nbits = 2
+  Bit Value Opt: ne_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: bit_and_expr optimized, nbits = 11
+  Bit Value Opt: eq_expr optimized, nbits = 11
+  Bit Value Opt: bit_and_expr optimized, nbits = 19
+  Bit Value Opt: eq_expr optimized, nbits = 19
+  Bit Value Opt: bit_and_expr optimized, nbits = 23
+  Bit Value Opt: eq_expr optimized, nbits = 23
+  Bit Value Opt: bit_and_expr optimized, nbits = 25
+  Bit Value Opt: eq_expr optimized, nbits = 25
+  Bit Value Opt: bit_and_expr optimized, nbits = 26
+  Bit Value Opt: eq_expr optimized, nbits = 26
+  Bit Value Opt: bit_and_expr optimized, nbits = 26
+  Bit Value Opt: ne_expr optimized, nbits = 26
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 2
+  Bit Value Opt: cond_expr optimized, nbits = 3
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 2
+  Bit Value Opt: cond_expr optimized, nbits = 3
+  Bit Value Opt: cond_expr optimized, nbits = 4
+  Bit Value Opt: cond_expr optimized, nbits = 5
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: ne_expr optimized, nbits = 1
+  Bit Value Opt: bit_xor_expr optimized, nbits = 2
+  Bit Value Opt: bit_and_expr optimized, nbits = 2
+  Bit Value Opt: ne_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: bit_and_expr optimized, nbits = 11
+  Bit Value Opt: eq_expr optimized, nbits = 11
+  Bit Value Opt: bit_and_expr optimized, nbits = 19
+  Bit Value Opt: eq_expr optimized, nbits = 19
+  Bit Value Opt: bit_and_expr optimized, nbits = 23
+  Bit Value Opt: eq_expr optimized, nbits = 23
+  Bit Value Opt: bit_and_expr optimized, nbits = 25
+  Bit Value Opt: eq_expr optimized, nbits = 25
+  Bit Value Opt: bit_and_expr optimized, nbits = 26
+  Bit Value Opt: eq_expr optimized, nbits = 26
+  Bit Value Opt: bit_and_expr optimized, nbits = 26
+  Bit Value Opt: ne_expr optimized, nbits = 26
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 23
+  Bit Value Opt: eq_expr optimized, nbits = 23
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 23
+  Bit Value Opt: minus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 32
+  Bit Value Opt: cond_expr optimized, nbits = 40
+  Bit Value Opt: bit_and_expr optimized, nbits = 20
+  Bit Value Opt: eq_expr optimized, nbits = 20
+  Bit Value Opt: cond_expr optimized, nbits = 32
+  Bit Value Opt: bit_and_expr optimized, nbits = 52
+  Bit Value Opt: eq_expr optimized, nbits = 52
+  Bit Value Opt: cond_expr optimized, nbits = 32
+  Bit Value Opt: bit_and_expr optimized, nbits = 12
+  Bit Value Opt: eq_expr optimized, nbits = 12
+  Bit Value Opt: cond_expr optimized, nbits = 32
+  Bit Value Opt: bit_and_expr optimized, nbits = 44
+  Bit Value Opt: eq_expr optimized, nbits = 44
+  Bit Value Opt: cond_expr optimized, nbits = 32
+  Bit Value Opt: bit_and_expr optimized, nbits = 28
+  Bit Value Opt: eq_expr optimized, nbits = 28
+  Bit Value Opt: cond_expr optimized, nbits = 32
+  Bit Value Opt: cond_expr optimized, nbits = 32
+  Bit Value Opt: cond_expr optimized, nbits = 32
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 5
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 32
+  Bit Value Opt: cond_expr optimized, nbits = 40
+  Bit Value Opt: bit_and_expr optimized, nbits = 20
+  Bit Value Opt: eq_expr optimized, nbits = 20
+  Bit Value Opt: cond_expr optimized, nbits = 32
+  Bit Value Opt: bit_and_expr optimized, nbits = 52
+  Bit Value Opt: eq_expr optimized, nbits = 52
+  Bit Value Opt: cond_expr optimized, nbits = 32
+  Bit Value Opt: bit_and_expr optimized, nbits = 12
+  Bit Value Opt: eq_expr optimized, nbits = 12
+  Bit Value Opt: cond_expr optimized, nbits = 32
+  Bit Value Opt: bit_and_expr optimized, nbits = 44
+  Bit Value Opt: eq_expr optimized, nbits = 44
+  Bit Value Opt: cond_expr optimized, nbits = 32
+  Bit Value Opt: bit_and_expr optimized, nbits = 28
+  Bit Value Opt: eq_expr optimized, nbits = 28
+  Bit Value Opt: cond_expr optimized, nbits = 32
+  Bit Value Opt: cond_expr optimized, nbits = 32
+  Bit Value Opt: cond_expr optimized, nbits = 32
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 5
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: bit_xor_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: minus_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 2
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: ne_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 3
+  Bit Value Opt: bit_and_expr optimized, nbits = 9
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 2
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 2
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 3
+  Bit Value Opt: bit_and_expr optimized, nbits = 2
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: eq_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: minus_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 26
+  Bit Value Opt: ne_expr optimized, nbits = 26
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: plus_expr optimized, nbits = 5
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 1
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: plus_expr optimized, nbits = 8
+  Bit Value Opt: plus_expr optimized, nbits = 9
+  Bit Value Opt: plus_expr optimized, nbits = 8
+  Bit Value Opt: plus_expr optimized, nbits = 10
+  Bit Value Opt: plus_expr optimized, nbits = 8
+  Bit Value Opt: plus_expr optimized, nbits = 9
+  Bit Value Opt: plus_expr optimized, nbits = 8
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 4
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: plus_expr optimized, nbits = 3
+  Bit Value Opt: plus_expr optimized, nbits = 2
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 6
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: bit_and_expr optimized, nbits = 1
+  Bit Value Opt: cond_expr optimized, nbits = 23
+
+  Functions to be synthesized:
+    __internal_malloc
+    __internal_free
+    __internal_expf
+    forward_kernel
+    __float_mule8m23b_127nih
+    __float_adde8m23b_127nih
+    __float_gee8m23b_127nih
+    __float_lee8m23b_127nih
+    __float_sube8m23b_127nih
+    __float_divSRT4e8m23b_127nih
+
+
+  Memory allocation information:
+  Sparse memory alignment set to 1024 bytes
+    Variable external to the top module: freep - 394369 - freep
+      Id: 394369
+      Base Address: 1073741824
+      Size: 4
+      Used &(object)
+      Number of functions in which is used: 2
+      Maximum number of references per function: 4
+      Maximum number of loads per function: 2
+    Variable external to the top module: base - 394372 - base
+      Id: 394372
+      Base Address: 1073742848
+      Size: 8
+      Used &(object)
+      Number of functions in which is used: 1
+      Maximum number of references per function: 2
+    Variable external to the top module: SAMM_pool - 394377 - SAMM_pool
+      Id: 394377
+      Base Address: 1073743872
+      Size: 393216
+      Used &(object)
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+    Variable external to the top module: SAMM_pool_free_pos - 395271 - SAMM_pool_free_pos
+      Id: 395271
+      Base Address: 1074137088
+      Size: 4
+      Used &(object)
+      Number of functions in which is used: 1
+      Maximum number of references per function: 2
+      Maximum number of loads per function: 1
+    Variable external to the top module: __constant_1x5x5x1xf32 - 500590 - __constant_1x5x5x1xf32
+      Id: 500590
+      Base Address: 1074138112
+      Size: 100
+      Is a Read Only Memory
+      Used &(object)
+      Number of functions in which is used: 1
+      Maximum number of references per function: 5
+      Maximum number of loads per function: 5
+    Variable external to the top module: __constant_8x256xf32 - 500913 - __constant_8x256xf32
+      Id: 500913
+      Base Address: 1074139136
+      Size: 8192
+      Is a Read Only Memory
+      Used &(object)
+      Number of functions in which is used: 1
+      Maximum number of references per function: 8
+      Maximum number of loads per function: 8
+    Variable external to the top module: fp_exp_exp_y2_t1_t1 - 464496 - fp_exp_exp_y2_t1_t1
+      Id: 464496
+      Base Address: 1074147328
+      Size: 128
+      Is a Read Only Memory
+      Used &(object)
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+      Maximum number of loads per function: 1
+    Variable external to the top module: fp_exp_exp_y2_t0 - 464659 - fp_exp_exp_y2_t0
+      Id: 464659
+      Base Address: 1074148352
+      Size: 128
+      Is a Read Only Memory
+      Used &(object)
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+      Maximum number of loads per function: 1
+    Variable external to the top module: nExpY1 - 464725 - nExpY1
+      Id: 464725
+      Base Address: 1074149376
+      Size: 1024
+      Is a Read Only Memory
+      Used &(object)
+      Number of functions in which is used: 1
+      Maximum number of references per function: 1
+      Maximum number of loads per function: 1
+  This function performs unaligned accesses: forward_kernel
+Warning: This function uses unknown addresses: forward_kernel
+    BRAM bitsize: 64
+    Spec may not exploit DATA bus width
+    Spec accesses data having an address unknown at compile time
+    Internal data is not externally accessible
+    DATA bus bitsize: 64
+    ADDRESS bus bitsize: 32
+    SIZE bus bitsize: 7
+    Code has LOADs or STOREs with unaligned accesses
+    Internally allocated memory (no private memories): 0
+    Internally allocated memory: 0
+  Time to perform memory allocation: 0.01 seconds
+
+
+  Module allocation information for function __internal_free:
+    Number of complex operations: 13
+    Number of complex operations: 13
+  Time to perform module allocation: 0.01 seconds
+
+
+  Module allocation information for function __internal_expf:
+    Number of complex operations: 3
+    Number of complex operations: 3
+  Time to perform module allocation: 0.04 seconds
+
+
+  Module allocation information for function __float_mule8m23b_127nih:
+    Number of complex operations: 0
+    Number of complex operations: 0
+  Time to perform module allocation: 0.04 seconds
+
+
+  Module allocation information for function __float_adde8m23b_127nih:
+    Number of complex operations: 0
+    Number of complex operations: 0
+  Time to perform module allocation: 0.04 seconds
+
+
+  Module allocation information for function __float_gee8m23b_127nih:
+    Number of complex operations: 0
+    Number of complex operations: 0
+  Time to perform module allocation: 0.00 seconds
+
+
+  Module allocation information for function __float_lee8m23b_127nih:
+    Number of complex operations: 0
+    Number of complex operations: 0
+  Time to perform module allocation: 0.01 seconds
+
+
+  Module allocation information for function __float_sube8m23b_127nih:
+    Number of complex operations: 0
+    Number of complex operations: 0
+  Time to perform module allocation: 0.07 seconds
+
+
+  Module allocation information for function __float_divSRT4e8m23b_127nih:
+    Number of complex operations: 0
+    Number of complex operations: 0
+  Time to perform module allocation: 0.05 seconds
+
+
+  Scheduling Information of function __internal_free:
+    Number of control steps: 22
+    Minimum slack: 2.7149907305176342
+    Estimated max frequency (MHz): 437.63498614888982
+  Time to perform scheduling: 0.00 seconds
+
+  Number of function call sites = 1
+
+  State Transition Graph Information of function __internal_free:
+    Number of operations: 58
+    Number of basic blocks: 12
+    Number of states: 33
+    Done port is registered
+  Time to perform creation of STG: 0.00 seconds
+
+
+  Scheduling Information of function __internal_expf:
+    Number of control steps: 13
+    Minimum slack: 0.36420800746138582
+    Estimated max frequency (MHz): 215.71287098504786
+  Time to perform scheduling: 0.02 seconds
+
+  Number of function call sites = 2
+
+  State Transition Graph Information of function __internal_expf:
+    Number of operations: 201
+    Number of basic blocks: 8
+    Number of states: 14
+    Parameters are registered
+    Done port is registered
+  Time to perform creation of STG: 0.01 seconds
+
+
+  Scheduling Information of function __float_mule8m23b_127nih:
+    Number of control steps: 4
+    Minimum slack: 0.034677254875976615
+    Estimated max frequency (MHz): 201.39677747675233
+  Time to perform scheduling: 0.02 seconds
+
+  Number of function call sites = 31
+
+  State Transition Graph Information of function __float_mule8m23b_127nih:
+    Number of operations: 211
+    Number of basic blocks: 3
+    Number of states: 3
+    Minimum number of cycles: 3
+    Maximum number of cycles 3
+    Parameters are registered
+    Done port is registered
+  Time to perform creation of STG: 0.01 seconds
+
+
+  Scheduling Information of function __float_adde8m23b_127nih:
+    Number of control steps: 5
+    Minimum slack: 1.1617570188939457
+    Estimated max frequency (MHz): 260.53587668173969
+  Time to perform scheduling: 0.03 seconds
+
+  Number of function call sites = 45
+
+  State Transition Graph Information of function __float_adde8m23b_127nih:
+    Number of operations: 278
+    Number of basic blocks: 3
+    Number of states: 4
+    Minimum number of cycles: 4
+    Maximum number of cycles 4
+    Parameters are registered
+    Done port is registered
+  Time to perform creation of STG: 0.02 seconds
+
+
+  Scheduling Information of function __float_gee8m23b_127nih:
+    Number of control steps: 5
+    Minimum slack: 4.2642049436433922
+    Estimated max frequency (MHz): 1359.0740945605696
+  Time to perform scheduling: 0.00 seconds
+
+  Number of function call sites = 13
+
+  State Transition Graph Information of function __float_gee8m23b_127nih:
+    Number of operations: 24
+    Number of basic blocks: 5
+    Number of states: 3
+    Minimum number of cycles: 2
+    Maximum number of cycles 2
+    Done port is registered
+  Time to perform creation of STG: 0.00 seconds
+
+
+  Scheduling Information of function __float_lee8m23b_127nih:
+    Number of control steps: 5
+    Minimum slack: 4.2364294431156466
+    Estimated max frequency (MHz): 1309.636668129747
+  Time to perform scheduling: 0.00 seconds
+
+  Number of function call sites = 15
+
+  State Transition Graph Information of function __float_lee8m23b_127nih:
+    Number of operations: 49
+    Number of basic blocks: 5
+    Number of states: 3
+    Minimum number of cycles: 2
+    Maximum number of cycles 2
+    Done port is registered
+  Time to perform creation of STG: 0.00 seconds
+
+
+  Scheduling Information of function __float_sube8m23b_127nih:
+    Number of control steps: 5
+    Minimum slack: 1.1607550286593646
+    Estimated max frequency (MHz): 260.46788039441191
+  Time to perform scheduling: 0.03 seconds
+
+  Number of function call sites = 2
+
+  State Transition Graph Information of function __float_sube8m23b_127nih:
+    Number of operations: 280
+    Number of basic blocks: 3
+    Number of states: 3
+    Minimum number of cycles: 3
+    Maximum number of cycles 3
+    Done port is registered
+  Time to perform creation of STG: 0.02 seconds
+
+
+  Scheduling Information of function __float_divSRT4e8m23b_127nih:
+    Number of control steps: 6
+    Minimum slack: 0.40377199789510598
+    Estimated max frequency (MHz): 217.56971141162686
+  Time to perform scheduling: 0.03 seconds
+
+  Number of function call sites = 1
+
+  State Transition Graph Information of function __float_divSRT4e8m23b_127nih:
+    Number of operations: 279
+    Number of basic blocks: 5
+    Number of states: 4
+    Done port is registered
+  Time to perform creation of STG: 0.01 seconds
+
+
+  Easy binding information for function __internal_free:
+    Bound operations:29/58
+  Time to perform easy binding: 0.00 seconds
+
+
+  Easy binding information for function __internal_expf:
+    Bound operations:111/201
+  Time to perform easy binding: 0.00 seconds
+
+
+  Easy binding information for function __float_mule8m23b_127nih:
+    Bound operations:91/211
+  Time to perform easy binding: 0.01 seconds
+
+
+  Easy binding information for function __float_adde8m23b_127nih:
+    Bound operations:104/278
+  Time to perform easy binding: 0.00 seconds
+
+
+  Easy binding information for function __float_gee8m23b_127nih:
+    Bound operations:20/24
+  Time to perform easy binding: 0.00 seconds
+
+
+  Easy binding information for function __float_lee8m23b_127nih:
+    Bound operations:17/49
+  Time to perform easy binding: 0.00 seconds
+
+
+  Easy binding information for function __float_sube8m23b_127nih:
+    Bound operations:106/280
+  Time to perform easy binding: 0.00 seconds
+
+
+  Easy binding information for function __float_divSRT4e8m23b_127nih:
+    Bound operations:121/279
+  Time to perform easy binding: 0.00 seconds
+
+
+  Storage Value Information of function __internal_free:
+    Number of storage values inserted: 24
+  Time to compute storage value information: 0.00 seconds
+
+
+  Storage Value Information of function __internal_expf:
+    Number of storage values inserted: 31
+  Time to compute storage value information: 0.00 seconds
+
+
+  Storage Value Information of function __float_mule8m23b_127nih:
+    Number of storage values inserted: 6
+  Time to compute storage value information: 0.00 seconds
+
+
+  Storage Value Information of function __float_adde8m23b_127nih:
+    Number of storage values inserted: 17
+  Time to compute storage value information: 0.00 seconds
+
+
+  Storage Value Information of function __float_gee8m23b_127nih:
+    Number of storage values inserted: 3
+  Time to compute storage value information: 0.00 seconds
+
+
+  Storage Value Information of function __float_lee8m23b_127nih:
+    Number of storage values inserted: 6
+  Time to compute storage value information: 0.00 seconds
+
+
+  Storage Value Information of function __float_sube8m23b_127nih:
+    Number of storage values inserted: 17
+  Time to compute storage value information: 0.00 seconds
+
+
+  Storage Value Information of function __float_divSRT4e8m23b_127nih:
+    Number of storage values inserted: 26
+  Time to compute storage value information: 0.00 seconds
+
+  Slack computed in 0.00 seconds
+  Weight computation completed in 0.00 seconds
+  False-loop computation completed in 0.00 seconds
+  cdfc mux estimation 13 -- Number of cliques covering the graph: 1 __internal_free_MEMORY_CTRLN_21 with 13 vertices
+  Iteration 0 completed in 0.00 seconds
+
+  Register binding information for function __internal_free:
+    Register allocation algorithm obtains a sub-optimal result: 15 registers(LB:8)
+  Time to perform register binding: 0.00 seconds
+
+  cdfc mux estimation 12 -- Number of cliques covering the graph: 1 __internal_free_MEMORY_CTRLN_21 with 13 vertices
+  Iteration 1 completed in 0.00 seconds
+
+  Register binding information for function __internal_free:
+    Register allocation algorithm obtains a sub-optimal result: 15 registers(LB:8)
+  Time to perform register binding: 0.00 seconds
+
+  cdfc mux estimation 12 -- Number of cliques covering the graph: 1 __internal_free_MEMORY_CTRLN_21 with 13 vertices
+  Iteration 2 completed in 0.00 seconds
+  Clique covering computation completed in 0.00 seconds
+
+  Module binding information for function __internal_free:
+    Number of modules instantiated: 46
+    Number of performance conflicts: 0
+    Estimated resources area (no Muxes and address logic): 38583
+    Estimated area of MUX21: 7756
+    Total estimated area: 46339
+    Estimated number of DSPs: 0
+  Time to perform module binding: 0.00 seconds
+
+
+  Register binding information for function __internal_free:
+    Register allocation algorithm obtains a sub-optimal result: 15 registers(LB:8)
+  Time to perform register binding: 0.00 seconds
+
+
+  Connection Binding Information for function __internal_free:
+    Number of allocated multiplexers (2-to-1 equivalent): 16
+    Total number of bit-level multiplexers: 512
+  Time to perform interconnection binding: 0.00 seconds
+
+  Total number of flip-flops in function __internal_free: 387
+
+  Module allocation information for function __internal_malloc:
+    Number of complex operations: 18
+    Number of complex operations: 18
+  Time to perform module allocation: 0.01 seconds
+
+
+  Scheduling Information of function __internal_malloc:
+    Number of control steps: 28
+    Minimum slack: 2.4287078063515253
+    Estimated max frequency (MHz): 388.90951501745644
+  Time to perform scheduling: 0.01 seconds
+
+  Number of function call sites = 20
+
+  State Transition Graph Information of function __internal_malloc:
+    Number of operations: 105
+    Number of basic blocks: 16
+    Number of states: 42
+    Done port is registered
+  Time to perform creation of STG: 0.01 seconds
+
+
+  Easy binding information for function __internal_malloc:
+    Bound operations:70/105
+  Time to perform easy binding: 0.00 seconds
+
+
+  Storage Value Information of function __internal_malloc:
+    Number of storage values inserted: 41
+  Time to compute storage value information: 0.00 seconds
+
+  Slack computed in 0.00 seconds
+  Weight computation completed in 0.01 seconds
+  False-loop computation completed in 0.00 seconds
+  cdfc mux estimation 22 -- Number of cliques covering the graph: 2 __internal_malloc_MEMORY_CTRLN_53 with 17 vertices
+  Iteration 0 completed in 0.00 seconds
+
+  Register binding information for function __internal_malloc:
+    Register allocation algorithm obtains a sub-optimal result: 29 registers(LB:13)
+  Time to perform register binding: 0.00 seconds
+
+  cdfc mux estimation 22 -- Number of cliques covering the graph: 2 __internal_malloc_MEMORY_CTRLN_53 with 17 vertices
+  Iteration 1 completed in 0.00 seconds
+  Clique covering computation completed in 0.00 seconds
+
+  Module binding information for function __internal_malloc:
+    Number of modules instantiated: 90
+    Number of performance conflicts: 0
+    Estimated resources area (no Muxes and address logic): 50110
+    Estimated area of MUX21: 15145
+    Total estimated area: 65255
+    Estimated number of DSPs: 0
+  Time to perform module binding: 0.01 seconds
+
+
+  Register binding information for function __internal_malloc:
+    Register allocation algorithm obtains a sub-optimal result: 29 registers(LB:13)
+  Time to perform register binding: 0.00 seconds
+
+
+  Connection Binding Information for function __internal_malloc:
+    Number of allocated multiplexers (2-to-1 equivalent): 32
+    Total number of bit-level multiplexers: 1024
+  Time to perform interconnection binding: 0.01 seconds
+
+  Total number of flip-flops in function __internal_malloc: 844
+  Slack computed in 0.00 seconds
+  Weight computation completed in 0.00 seconds
+  False-loop computation completed in 0.00 seconds
+  cdfc mux estimation 3 -- Number of cliques covering the graph: 2 __internal_expf_MEMORY_CTRLN_28 with 3 vertices
+  Iteration 0 completed in 0.00 seconds
+
+  Register binding information for function __internal_expf:
+    Register allocation algorithm obtains a sub-optimal result: 31 registers(LB:10)
+  Time to perform register binding: 0.00 seconds
+
+  cdfc mux estimation 3 -- Number of cliques covering the graph: 2 __internal_expf_MEMORY_CTRLN_28 with 3 vertices
+  Iteration 1 completed in 0.01 seconds
+  Clique covering computation completed in 0.01 seconds
+
+  Module binding information for function __internal_expf:
+    Number of modules instantiated: 200
+    Number of performance conflicts: 6
+    Estimated resources area (no Muxes and address logic): 120596
+    Estimated area of MUX21: 4614
+    Total estimated area: 125210
+    Estimated number of DSPs: 0
+  Time to perform module binding: 0.01 seconds
+
+
+  Register binding information for function __internal_expf:
+    Register allocation algorithm obtains a sub-optimal result: 31 registers(LB:10)
+  Time to perform register binding: 0.00 seconds
+
+
+  Connection Binding Information for function __internal_expf:
+    Number of allocated multiplexers (2-to-1 equivalent): 6
+    Total number of bit-level multiplexers: 167
+  Time to perform interconnection binding: 0.00 seconds
+
+  Total number of flip-flops in function __internal_expf: 585
+  Slack computed in 0.00 seconds
+  Weight computation completed in 0.00 seconds
+  False-loop computation completed in 0.00 seconds
+  Iteration 0 completed in 0.00 seconds
+
+  Register binding information for function __float_mule8m23b_127nih:
+    Register allocation algorithm obtains an optimal result: 6 registers
+  Time to perform register binding: 0.00 seconds
+
+  Iteration 1 completed in 0.00 seconds
+  Clique covering computation completed in 0.00 seconds
+
+  Module binding information for function __float_mule8m23b_127nih:
+    Number of modules instantiated: 211
+    Number of performance conflicts: 0
+    Estimated resources area (no Muxes and address logic): 119193
+    Estimated area of MUX21: 0
+    Total estimated area: 119193
+    Estimated number of DSPs: 0
+  Time to perform module binding: 0.00 seconds
+
+
+  Register binding information for function __float_mule8m23b_127nih:
+    Register allocation algorithm obtains an optimal result: 6 registers
+  Time to perform register binding: 0.00 seconds
+
+  Total number of flip-flops in function __float_mule8m23b_127nih: 101
+  All registers are without enable: function pipelining may come for free
+  Resources are not shared in function __float_mule8m23b_127nih: function pipelining may come for free
+  Slack computed in 0.00 seconds
+  Weight computation completed in 0.00 seconds
+  False-loop computation completed in 0.00 seconds
+  Iteration 0 completed in 0.00 seconds
+
+  Register binding information for function __float_adde8m23b_127nih:
+    Register allocation algorithm obtains a sub-optimal result: 17 registers(LB:13)
+  Time to perform register binding: 0.00 seconds
+
+  Iteration 1 completed in 0.00 seconds
+  Clique covering computation completed in 0.00 seconds
+
+  Module binding information for function __float_adde8m23b_127nih:
+    Number of modules instantiated: 278
+    Number of performance conflicts: 231
+    Estimated resources area (no Muxes and address logic): 169257
+    Estimated area of MUX21: 0
+    Total estimated area: 169257
+    Estimated number of DSPs: 0
+  Time to perform module binding: 0.01 seconds
+
+
+  Register binding information for function __float_adde8m23b_127nih:
+    Register allocation algorithm obtains a sub-optimal result: 17 registers(LB:13)
+  Time to perform register binding: 0.00 seconds
+
+  Total number of flip-flops in function __float_adde8m23b_127nih: 162
+  Slack computed in 0.00 seconds
+  Weight computation completed in 0.00 seconds
+  False-loop computation completed in 0.00 seconds
+  Iteration 0 completed in 0.00 seconds
+
+  Register binding information for function __float_gee8m23b_127nih:
+    Register allocation algorithm obtains an optimal result: 3 registers
+  Time to perform register binding: 0.00 seconds
+
+  Iteration 1 completed in 0.00 seconds
+  Clique covering computation completed in 0.00 seconds
+
+  Module binding information for function __float_gee8m23b_127nih:
+    Number of modules instantiated: 24
+    Number of performance conflicts: 0
+    Estimated resources area (no Muxes and address logic): 12287
+    Estimated area of MUX21: 0
+    Total estimated area: 12287
+    Estimated number of DSPs: 0
+  Time to perform module binding: 0.00 seconds
+
+
+  Register binding information for function __float_gee8m23b_127nih:
+    Register allocation algorithm obtains an optimal result: 3 registers
+  Time to perform register binding: 0.00 seconds
+
+
+  Connection Binding Information for function __float_gee8m23b_127nih:
+    Number of allocated multiplexers (2-to-1 equivalent): 1
+    Total number of bit-level multiplexers: 1
+  Time to perform interconnection binding: 0.00 seconds
+
+  Total number of flip-flops in function __float_gee8m23b_127nih: 34
+  All registers are without enable: function pipelining may come for free
+  Resources are not shared in function __float_gee8m23b_127nih: function pipelining may come for free
+  Slack computed in 0.00 seconds
+  Weight computation completed in 0.00 seconds
+  False-loop computation completed in 0.00 seconds
+  Iteration 0 completed in 0.00 seconds
+
+  Register binding information for function __float_lee8m23b_127nih:
+    Register allocation algorithm obtains an optimal result: 6 registers
+  Time to perform register binding: 0.00 seconds
+
+  Iteration 1 completed in 0.00 seconds
+  Clique covering computation completed in 0.00 seconds
+
+  Module binding information for function __float_lee8m23b_127nih:
+    Number of modules instantiated: 49
+    Number of performance conflicts: 0
+    Estimated resources area (no Muxes and address logic): 30719
+    Estimated area of MUX21: 0
+    Total estimated area: 30719
+    Estimated number of DSPs: 0
+  Time to perform module binding: 0.00 seconds
+
+
+  Register binding information for function __float_lee8m23b_127nih:
+    Register allocation algorithm obtains an optimal result: 6 registers
+  Time to perform register binding: 0.00 seconds
+
+
+  Connection Binding Information for function __float_lee8m23b_127nih:
+    Number of allocated multiplexers (2-to-1 equivalent): 1
+    Total number of bit-level multiplexers: 1
+  Time to perform interconnection binding: 0.01 seconds
+
+  Total number of flip-flops in function __float_lee8m23b_127nih: 68
+  All registers are without enable: function pipelining may come for free
+  Resources are not shared in function __float_lee8m23b_127nih: function pipelining may come for free
+  Slack computed in 0.00 seconds
+  Weight computation completed in 0.01 seconds
+  False-loop computation completed in 0.00 seconds
+  Iteration 0 completed in 0.00 seconds
+
+  Register binding information for function __float_sube8m23b_127nih:
+    Register allocation algorithm obtains a sub-optimal result: 17 registers(LB:13)
+  Time to perform register binding: 0.00 seconds
+
+  Iteration 1 completed in 0.00 seconds
+  Clique covering computation completed in 0.00 seconds
+
+  Module binding information for function __float_sube8m23b_127nih:
+    Number of modules instantiated: 280
+    Number of performance conflicts: 231
+    Estimated resources area (no Muxes and address logic): 171359
+    Estimated area of MUX21: 0
+    Total estimated area: 171359
+    Estimated number of DSPs: 0
+  Time to perform module binding: 0.01 seconds
+
+
+  Register binding information for function __float_sube8m23b_127nih:
+    Register allocation algorithm obtains a sub-optimal result: 17 registers(LB:13)
+  Time to perform register binding: 0.00 seconds
+
+  Total number of flip-flops in function __float_sube8m23b_127nih: 162
+  Slack computed in 0.00 seconds
+  Weight computation completed in 0.00 seconds
+  False-loop computation completed in 0.00 seconds
+  Iteration 0 completed in 0.00 seconds
+
+  Register binding information for function __float_divSRT4e8m23b_127nih:
+    Register allocation algorithm obtains a sub-optimal result: 23 registers(LB:17)
+  Time to perform register binding: 0.00 seconds
+
+  Iteration 1 completed in 0.00 seconds
+  Clique covering computation completed in 0.00 seconds
+
+  Module binding information for function __float_divSRT4e8m23b_127nih:
+    Number of modules instantiated: 279
+    Number of performance conflicts: 35
+    Estimated resources area (no Muxes and address logic): 137747
+    Estimated area of MUX21: 0
+    Total estimated area: 137747
+    Estimated number of DSPs: 0
+  Time to perform module binding: 0.01 seconds
+
+
+  Register binding information for function __float_divSRT4e8m23b_127nih:
+    Register allocation algorithm obtains a sub-optimal result: 23 registers(LB:17)
+  Time to perform register binding: 0.00 seconds
+
+
+  Connection Binding Information for function __float_divSRT4e8m23b_127nih:
+    Number of allocated multiplexers (2-to-1 equivalent): 4
+    Total number of bit-level multiplexers: 186
+  Time to perform interconnection binding: 0.01 seconds
+
+  Total number of flip-flops in function __float_divSRT4e8m23b_127nih: 534
+
+  Module allocation information for function forward_kernel:
+    Number of complex operations: 380
+    Number of complex operations: 380
+  Time to perform module allocation: 0.11 seconds
+
+
+  Scheduling Information of function forward_kernel:
+    Number of control steps: 546
+    Minimum slack: 0.034677252875980003
+    Estimated max frequency (MHz): 201.39677739563115
+  Time to perform scheduling: 0.39 seconds
+
+  Number of function call sites = 0
+
+  State Transition Graph Information of function forward_kernel:
+    Number of operations: 1509
+    Number of basic blocks: 32
+    Number of states: 752
+    Done port is registered
+  Time to perform creation of STG: 0.46 seconds
+
+
+  Easy binding information for function forward_kernel:
+    Bound operations:547/1509
+  Time to perform easy binding: 0.00 seconds
+
+
+  Storage Value Information of function forward_kernel:
+    Number of storage values inserted: 643
+  Time to compute storage value information: 0.01 seconds
+
+  Slack computed in 0.02 seconds
+  Weight computation completed in 0.47 seconds
+  False-loop computation completed in 0.41 seconds
+  cdfc mux estimation 420 -- Number of cliques covering the graph: 2 forward_kernel_MEMORY_CTRLN_475 with 251 vertices
+  cdfc mux estimation 86 -- Number of cliques covering the graph: 1 forward_kernel___float_adde8m23b_127nih_615 with 45 vertices
+  cdfc mux estimation 25 -- Number of cliques covering the graph: 1 forward_kernel___float_gee8m23b_127nih_617 with 13 vertices
+  cdfc mux estimation 31 -- Number of cliques covering the graph: 1 forward_kernel___float_lee8m23b_127nih_618 with 15 vertices
+  cdfc mux estimation 60 -- Number of cliques covering the graph: 1 forward_kernel___float_mule8m23b_127nih_619 with 31 vertices
+  cdfc mux estimation 2 -- Number of cliques covering the graph: 1 forward_kernel___float_sube8m23b_127nih_620 with 2 vertices
+  cdfc mux estimation 0 -- Number of cliques covering the graph: 1 forward_kernel___internal_expf_621 with 2 vertices
+  cdfc mux estimation 7 -- Number of cliques covering the graph: 1 forward_kernel___internal_malloc_622 with 20 vertices
+  Iteration 0 completed in 0.49 seconds
+
+  Register binding information for function forward_kernel:
+    Register allocation algorithm obtains a sub-optimal result: 488 registers(LB:41)
+  Time to perform register binding: 0.23 seconds
+
+  cdfc mux estimation 418 -- Number of cliques covering the graph: 2 forward_kernel_MEMORY_CTRLN_475 with 251 vertices
+  cdfc mux estimation 86 -- Number of cliques covering the graph: 1 forward_kernel___float_adde8m23b_127nih_615 with 45 vertices
+  cdfc mux estimation 25 -- Number of cliques covering the graph: 1 forward_kernel___float_gee8m23b_127nih_617 with 13 vertices
+  cdfc mux estimation 31 -- Number of cliques covering the graph: 1 forward_kernel___float_lee8m23b_127nih_618 with 15 vertices
+  cdfc mux estimation 60 -- Number of cliques covering the graph: 1 forward_kernel___float_mule8m23b_127nih_619 with 31 vertices
+  cdfc mux estimation 2 -- Number of cliques covering the graph: 1 forward_kernel___float_sube8m23b_127nih_620 with 2 vertices
+  cdfc mux estimation 0 -- Number of cliques covering the graph: 1 forward_kernel___internal_expf_621 with 2 vertices
+  cdfc mux estimation 7 -- Number of cliques covering the graph: 1 forward_kernel___internal_malloc_622 with 20 vertices
+  Iteration 1 completed in 0.53 seconds
+  Clique covering computation completed in 1.25 seconds
+
+  Module binding information for function forward_kernel:
+    Number of modules instantiated: 1139
+    Number of performance conflicts: 3310
+    Estimated resources area (no Muxes and address logic): 704449
+    Estimated area of MUX21: inf
+    Total estimated area: inf
+    Estimated number of DSPs: 0
+  Time to perform module binding: 2.21 seconds
+
+
+  Register binding information for function forward_kernel:
+    Register allocation algorithm obtains a sub-optimal result: 488 registers(LB:41)
+  Time to perform register binding: 0.26 seconds
+
+
+  Connection Binding Information for function forward_kernel:
+    Number of allocated multiplexers (2-to-1 equivalent): 665
+    Total number of bit-level multiplexers: 21997
+  Time to perform interconnection binding: 0.04 seconds
+
+  Total number of flip-flops in function forward_kernel: 15390
+[0m .:: Creating Generic Bash Backend Flow ::.
+
+  Summary of resources:
+     - ASSIGN_UNSIGNED_FU: 7
+     - IIdata_converter_FU: 2
+     - IUdata_converter_FU: 10
+     - MEMORY_CTRLN: 4
+     - MUX_GATE: 725
+     - OR_GATE: 11
+     - SIMPLEJOIN_FU: 69
+     - UIdata_converter_FU: 11
+     - UUdata_converter_FU: 1031
+     - addr_expr_FU: 10
+     - bus_merger: 10
+     - constant_value: 313
+     - flipflop_AR: 9
+     - join_signal: 25
+     - lshift_expr_FU: 6
+     - lt_expr_FU: 1
+     - multi_read_cond_FU: 4
+     - read_cond_FU: 31
+     - register_SE: 529
+     - register_STD: 111
+     - rshift_expr_FU: 8
+     - split_signal: 10
+     - truth_and_expr_FU: 272
+     - truth_not_expr_FU: 17
+     - truth_or_expr_FU: 4
+     - truth_orif_expr_FU: 1
+     - truth_xor_expr_FU: 10
+     - ui_bit_and_expr_FU: 203
+     - ui_bit_ior_concat_expr_FU: 37
+     - ui_bit_ior_expr_FU: 116
+     - ui_bit_xor_expr_FU: 29
+     - ui_cond_expr_FU: 126
+     - ui_eq_expr_FU: 74
+     - ui_extract_bit_expr_FU: 33
+     - ui_ge_expr_FU: 1
+     - ui_gt_expr_FU: 8
+     - ui_lshift_expr_FU: 297
+     - ui_lt_expr_FU: 26
+     - ui_max_expr_FU: 1
+     - ui_minus_expr_FU: 6
+     - ui_mult_expr_FU: 5
+     - ui_ne_expr_FU: 37
+     - ui_negate_expr_FU: 4
+     - ui_plus_expr_FU: 98
+     - ui_pointer_plus_expr_FU: 169
+     - ui_rshift_expr_FU: 239
+     - ui_ternary_plus_expr_FU: 1
+     - ui_ternary_pm_expr_FU: 2
