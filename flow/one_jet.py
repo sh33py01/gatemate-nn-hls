@@ -14,9 +14,9 @@ Choose the input:
   --random             16 random standardised values
 
 Examples:
-  python3 hw/one_jet.py --port $PORT --jet 7
-  python3 hw/one_jet.py --port $PORT --mode float --jet 7
-  python3 hw/one_jet.py --port $PORT --values 0.5 -1.2 0 0 0.3 1 -0.7 0.2 0 0 1.5 -0.4 0.8 0 -1 2
+  python3 hw/flow/one_jet.py --port $PORT --jet 7
+  python3 hw/flow/one_jet.py --port $PORT --mode float --jet 7
+  python3 hw/flow/one_jet.py --port $PORT --values 0.5 -1.2 0 0 0.3 1 -0.7 0.2 0 0 1.5 -0.4 0.8 0 -1 2
 
 Reference shown next to the board output:
   fixed: hls4ml's bit-accurate emulation (test jets only) -> must be identical

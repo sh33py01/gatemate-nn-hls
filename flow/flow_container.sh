@@ -6,10 +6,10 @@
 #   export (if output/NAME/01_tosa.mlir is missing) -> linalg -> soda.launch/copy edits ->
 #   soda-opt -> transpose fold -> mlir-opt -> LLVM IR -> Bambu (shared units, ALL_BRAM) + simulation
 # Regression test of this script on the known-good model:
-#   mkdir -p output/regress && cp output/01_tosa.mlir output/regress/ && bash hw/flow_container.sh regress
+#   mkdir -p output/regress && cp output/01_tosa.mlir output/regress/ && bash hw/flow/flow_container.sh regress
 set -euo pipefail
 NAME=$1; PTH=${2:-}; MODEL=${MODEL:-mynet}; NOUT=${NOUT:-2}
-D=output/$NAME; H=hw; S=../../scripts
+D=output/$NAME; H=hw/flow; S=../../scripts
 mkdir -p $D
 if [ ! -f $D/01_tosa.mlir ]; then
   [ -n "$PTH" ] || { echo "no $D/01_tosa.mlir and no weights given"; exit 1; }
@@ -62,4 +62,4 @@ BAMBU_DEVICE=nangate45 BAMBU_MEMPOLICY=ALL_BRAM BAMBU_RUN_SIMULATION=true \
 echo "== result"
 grep -E "RTL_OUT|Average execution" $D/sim/bambu-log | sort -u
 [ -f $D/export.log ] && grep "expected RTL_OUT" $D/export.log || true
-echo "Next (WSL): bash hw/flow_board.sh $NAME ${PTH:-output/tosa_weights.pth}"
+echo "Next (WSL): bash hw/flow/flow_board.sh $NAME ${PTH:-output/tosa_weights.pth}"

@@ -5,7 +5,7 @@ narrow_probe.py -- do int8 data types survive torch-mlir + MLIR lowering? (run i
 A tiny int8 layer (int8 input, int8 constant weights, int32 products/sums, requantized int8 output)
 is exported to linalg, optionally fused with standard MLIR passes, lowered to LLVM the same way the
 flow does, and the LLVM is checked for 8-bit loads and for multiplications on sign-extended i8.
-  python3 hw/narrow_probe.py            # writes narrow_probe/*.mlir *.ll and prints a summary
+  python3 hw/flow/narrow_probe.py            # writes narrow_probe/*.mlir *.ll and prints a summary
 """
 import os, re, subprocess
 import torch

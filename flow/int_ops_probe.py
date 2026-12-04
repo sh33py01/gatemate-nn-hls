@@ -4,7 +4,7 @@ int_ops_probe.py -- which integer operations can this torch-mlir export? (run in
 
 Exports tiny one-operation models on int32 tensors to TOSA and to linalg-on-tensors and
 prints OK/FAIL for each, plus the full error of the first failures in int_ops_probe.log.
-  python3 hw/int_ops_probe.py
+  python3 hw/flow/int_ops_probe.py
 """
 import torch
 import torch.nn.functional as Fn

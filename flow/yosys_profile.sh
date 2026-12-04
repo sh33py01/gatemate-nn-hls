@@ -4,8 +4,8 @@
 # (summed over all its instances): logic cells (LUT trees / muxes), adder cells, flip-flops,
 # multipliers (CC_MULT, expanded into many CPEs later by nextpnr) and block RAMs.
 #
-#   bash hw/yosys_profile.sh output/mynet_int/var_i32_m1        # integer MyNet
-#   bash hw/yosys_profile.sh output/trained/sim                  # float MyNet, for comparison
+#   bash hw/flow/yosys_profile.sh output/mynet_int/var_i32_m1        # integer MyNet
+#   bash hw/flow/yosys_profile.sh output/trained/sim                  # float MyNet, for comparison
 set -e
 K=$(cd "$1" && pwd)
 SRC=06_gm.v; [ -f $K/$SRC ] || SRC=06_verilog.v

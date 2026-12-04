@@ -37,7 +37,7 @@ Why narrow types need the different code structure (all measured in the containe
 ## 2. Bambu device for the GateMate — phase A (8-bit design, same code, IDX32=1 MULT=2 ADD=4, board top 1024-byte input)
 
 Method = PandA examples/add_device_simple: copy an already-characterized device, change model/package/speed grade only
-(hw/gatemate_CCGM1A1.xml: model CCGM1A1, package FBGA324). Base: Xilinx xc7z020-1clg484-YOSYS-VVD (PandA 2024.10, Yosys-characterized,
+(hw/flow/gatemate_CCGM1A1.xml: model CCGM1A1, package FBGA324). Base: Xilinx xc7z020-1clg484-YOSYS-VVD (PandA 2024.10, Yosys-characterized,
 no vendor primitives). Borrowed: all delays/areas, 6-input LUTs, DSPs (GateMate: ~4-input CPEs, no DSP).
 - Lattice ECP5 base rejected: its components are Lattice PMI primitives; Bambu needs Lattice Diamond to simulate them (error OPT_lattice_inc_dirs)
   and they cannot be synthesized for the GateMate.
@@ -60,5 +60,5 @@ nangate45 at 11 ns over-chains (5.56 MHz). Neither borrowed model represents the
 - int32 MyNet row comes from earlier runs with default flow settings, not IDX32/MULT/ADD; the control row is the like-for-like comparison.
 - Fmax values are single routing runs.
 
-Scripts: hw/mynet_narrow.py (bits 8/10/32, conv gather|slices), narrow_probe*.py, narrow_bisect.py, prepare_soda.py (i16 copy fix),
+Scripts: hw/flow/mynet_narrow.py (bits 8/10/32, conv gather|slices), narrow_probe*.py, narrow_bisect.py, prepare_soda.py (i16 copy fix),
 bambu_variant.sh (MULT/ADD/CLK/TARGET/SETUP/IDX32), build_board.sh (FREQ), top_n8.v, one_digit.py --bits, phaseA_device.sh, gatemate_CCGM1A1.xml.

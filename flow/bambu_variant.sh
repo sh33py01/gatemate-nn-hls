@@ -2,7 +2,7 @@
 # bambu_variant.sh -- rerun only the Bambu step of a design already processed by flow_container.sh,
 # with different options, into output/NAME/var_TAG (container, in tutorials/pytorch).
 #
-#   bash hw/bambu_variant.sh NAME TAG [extra bambu options ...]
+#   bash hw/flow/bambu_variant.sh NAME TAG [extra bambu options ...]
 #
 # Environment options:
 #   IDX32=1        lower MLIR -> LLVM with 32-bit index arithmetic (default MLIR uses 64-bit)
@@ -13,11 +13,11 @@
 #   SETUP=preset   Bambu --experimental-setup (default BAMBU-BALANCED-MP)
 #
 # Examples:
-#   bash hw/bambu_variant.sh mynet_int base                       # must reproduce the flow result
-#   IDX32=1 bash hw/bambu_variant.sh mynet_int i32
-#   IDX32=1 MULT=1 bash hw/bambu_variant.sh mynet_int i32_m1
-#   IDX32=1 MULT=1 CLK=10 bash hw/bambu_variant.sh mynet_int i32_m1_c10
-# Board (WSL): KDIR=output/NAME/var_TAG TAG=NAME_TAG bash hw/build_board.sh
+#   bash hw/flow/bambu_variant.sh mynet_int base                       # must reproduce the flow result
+#   IDX32=1 bash hw/flow/bambu_variant.sh mynet_int i32
+#   IDX32=1 MULT=1 bash hw/flow/bambu_variant.sh mynet_int i32_m1
+#   IDX32=1 MULT=1 CLK=10 bash hw/flow/bambu_variant.sh mynet_int i32_m1_c10
+# Board (WSL): KDIR=output/NAME/var_TAG TAG=NAME_TAG bash hw/flow/build_board.sh
 set -e
 NAME=$1; TAG=$2
 [ -n "$NAME" ] && [ -n "$TAG" ] || { sed -n 2,20p "$0"; exit 1; }

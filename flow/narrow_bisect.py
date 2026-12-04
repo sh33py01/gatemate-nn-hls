@@ -3,7 +3,7 @@
 narrow_bisect.py -- which operation makes torch-mlir crash (segmentation fault)? (SODA container)
 
 Each small model is exported in its OWN process, so a crash only kills that test.
-  python3 hw/narrow_bisect.py            # prints OK / CRASH / FAIL per test
+  python3 hw/flow/narrow_bisect.py            # prints OK / CRASH / FAIL per test
 """
 import subprocess, sys
 import torch

@@ -10,8 +10,8 @@ Choose the input:
   --image file.png   your own picture of ONE digit (photo, scan or drawn in Paint)
 
 Examples:
-  python3 hw/one_digit.py --port $PORT --index 0
-  python3 hw/one_digit.py --port $PORT --image my_seven.png
+  python3 hw/flow/one_digit.py --port $PORT --index 0
+  python3 hw/flow/one_digit.py --port $PORT --image my_seven.png
 
 The board must be programmed with the trained MyNet bitstream.
 Wire format: 1x1x32x32 float32 in (4096 bytes, ~0.7 s over the UART),

@@ -4,7 +4,7 @@ jet_inference.py -- run the hls4ml jet tagger on the GateMate over UART.
 Sends 16 raw ap_fixed<16,6> inputs (32 bytes), receives AA 55 | 5 x int64 raw ap_fixed<38,18> |
 cycles | flags. Checks every output against hls4ml's bit-accurate emulation and reports accuracy.
 
-Usage: python3 hw/jet_inference.py --port /dev/ttyUSB0 \
+Usage: python3 hw/flow/jet_inference.py --port /dev/ttyUSB0 \
           --emu output/jet/hls4ml_prj_emulation.npz --n 1000 --csv output/jet/board_M4.csv
 """
 import argparse, struct, time

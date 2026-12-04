@@ -1,7 +1,7 @@
 #!/bin/bash
 # find_uart.sh -- print the serial port of the USB-UART adapter (PL2303).
 # Do NOT use the FTDI ports of the board: opening them resets the FPGA.
-#   PORT=$(bash hw/setup/find_uart.sh) && python3 hw/jet_inference.py --port $PORT ...
+#   PORT=$(bash hw/setup/find_uart.sh) && python3 hw/flow/jet_inference.py --port $PORT ...
 shopt -s nullglob
 for link in /dev/serial/by-id/*; do
   case "$link" in

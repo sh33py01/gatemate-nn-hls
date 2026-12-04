@@ -8,7 +8,7 @@ D=output/$NAME
 PY=${PY:-$HOME/thesis-venv/bin/python3}
 EXP=$($PY - "$PTH" <<'PYEOF'
 import sys, struct, torch
-sys.path.insert(0, 'hw')
+sys.path.insert(0, 'hw/flow')
 from train_mynet import MyNet
 m = MyNet(); m.load_state_dict(torch.load(sys.argv[1], map_location='cpu')); m.eval()
 h = lambda v: '%08x' % struct.unpack('<I', struct.pack('<f', float(v)))[0]
@@ -20,9 +20,9 @@ PYEOF
 echo "expected: $EXP"
 cd $D/sim && rm -rf obj_dir
 verilator --binary --timing -Wno-fatal -Wno-lint -Wno-style --top-module tb \
-  ../../../hw/tb_nn_core.v ../../../hw/nn_core.v 06_verilog.v -o tbsim > verilator.log 2>&1 \
+  ../../../hw/flow/tb_nn_core.v ../../../hw/flow/nn_core.v 06_verilog.v -o tbsim > verilator.log 2>&1 \
   || { tail -20 verilator.log; exit 1; }
 ./obj_dir/tbsim $EXP | tee tb.log | grep -E "^\[|OVERALL"
 grep -q "OVERALL: PASS" tb.log || { echo "wrapper simulation FAILED - not building"; exit 1; }
 cd - > /dev/null
-KDIR=$D/sim TAG=$NAME bash hw/build_board.sh $FLASH
+KDIR=$D/sim TAG=$NAME bash hw/flow/build_board.sh $FLASH

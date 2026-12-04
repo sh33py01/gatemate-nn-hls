@@ -110,7 +110,7 @@ if [ "$SELF_DIR" != "$HW_DIR" ]; then
     echo "repository placed in $HW_DIR (the scripts expect this location)"
   fi
 fi
-chmod +x "$HW_DIR"/*.sh "$HW_DIR"/setup/*.sh 2>/dev/null || true
+chmod +x "$HW_DIR"/flow/*.sh "$HW_DIR"/setup/*.sh 2>/dev/null || true
 
 S=$SODA_DIR/scripts
 if [ -f "$S/ll_to_verilog.sh" ] && [ ! -f "$S/ll_to_verilog_share.sh" ]; then

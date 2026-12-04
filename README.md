@@ -107,8 +107,23 @@ Yosys + nextpnr) would be needed.
 
 ## Repository contents
 
-All files are meant to live in `soda-benchmarks/tutorials/pytorch/hw/`; the scripts use that
-layout.
+The repository has four parts:
+
+* **`projects/`**: one numbered folder per compilation of the whole flow (Python → MLIR → Bambu →
+  Verilog → GateMate board build), each with the same layout: `1_python` (model, weights) →
+  `2_mlir` (MLIR stages) → `3_hls` (Bambu input `.ll`/`.c`, testbench, Bambu log) → `4_verilog`
+  (generated Verilog, `mem/`) → `5_board` (utilisation, nextpnr log, Yosys statistics,
+  bitstream). `projects/README.md` compares all compilations in one table.
+* **`flow/`**: the scripts that run the flow and the board demos (listed below).
+* **`archive/`**: Bambu-only re-runs, failed attempts and the early exploration runs; not part of
+  the comparison.
+* **`results/`** (discussion of the measured results) and **`setup/`** (installation).
+
+`projects/` and `archive/` are generated from the build machine's `output/` folders by
+`flow/collect_projects.py`; third-party notices: `projects/NOTICE.md`.
+
+The repository is meant to live in `soda-benchmarks/tutorials/pytorch/hw/`, so the scripts are
+called as `hw/flow/<script>`. Files in `flow/`:
 
 | File | Purpose |
 |---|---|
@@ -135,7 +150,8 @@ layout.
 | `top_pll.v`, `top_n8.v` | MyNet tops with a PLL clock / with a 1024-byte int8 input |
 | `one_digit.py`, `one_jet.py`, `find_uart.sh` | Single-input board demos (`one_digit.py --int`, `--bits 8|10`) and UART port finder |
 | `phaseA_device.sh`, `gatemate_CCGM1A1.xml` | Bambu device file for the GateMate (phase A, borrowed characterization) |
-| `requirements.txt` | Python packages for the WSL venv |
+| `collect_projects.py` | Builds `projects/` and `archive/` from the `output/` folders |
+| `requirements.txt` | Python packages for the WSL venv (repository root) |
 | `results/` | Board result CSVs and utilisation reports |
 
 ## Setup on a new PC (Windows 11 + WSL2)
@@ -211,44 +227,44 @@ In WSL, start each session with `gmenv`.
 ### MyNet (float32, SODA flow)
 
 ```bash
-python3 hw/train_mynet.py --epochs 10                                   # -> output/trained/
-bash hw/flow_container.sh trained output/trained/mynet_trained.pth      # container
-bash hw/flow_board.sh trained output/trained/mynet_trained.pth          # WSL: sim + build + flash
-python3 hw/gatemate_inference.py --port /dev/ttyUSBx --weights output/trained/mynet_trained.pth \
+python3 hw/flow/train_mynet.py --epochs 10                                   # -> output/trained/
+bash hw/flow/flow_container.sh trained output/trained/mynet_trained.pth      # container
+bash hw/flow/flow_board.sh trained output/trained/mynet_trained.pth          # WSL: sim + build + flash
+python3 hw/flow/gatemate_inference.py --port /dev/ttyUSBx --weights output/trained/mynet_trained.pth \
     --dataset output/trained/test_set.npz --n 500 --csv output/trained/board_results.csv
 ```
 
 ### MyNet 8 bit (narrow types, no float)
 
 ```bash
-python3 hw/mynet_narrow.py check 8 output/trained/mynet_trained.pth output/trained/test_set.npz
-python3 hw/mynet_narrow.py export 8 output/trained/mynet_trained.pth output/mynet_n8g/01_tosa.mlir  # container
-OUTFMT=int NOUT=2 bash hw/flow_container.sh mynet_n8g                                              # container
-IDX32=1 MULT=2 ADD=4 bash hw/bambu_variant.sh mynet_n8g i32_m2_a4                                  # container
-FREQ=10 TOP=top_n8 EXTRA_V=$(pwd)/hw/top_n8.v KDIR=output/mynet_n8g/var_i32_m2_a4 TAG=n8g bash hw/build_board.sh
-python3 hw/one_digit.py --port $PORT --bits 8 --index 0
+python3 hw/flow/mynet_narrow.py check 8 output/trained/mynet_trained.pth output/trained/test_set.npz
+python3 hw/flow/mynet_narrow.py export 8 output/trained/mynet_trained.pth output/mynet_n8g/01_tosa.mlir  # container
+OUTFMT=int NOUT=2 bash hw/flow/flow_container.sh mynet_n8g                                              # container
+IDX32=1 MULT=2 ADD=4 bash hw/flow/bambu_variant.sh mynet_n8g i32_m2_a4                                  # container
+FREQ=10 TOP=top_n8 EXTRA_V=$(pwd)/hw/flow/top_n8.v KDIR=output/mynet_n8g/var_i32_m2_a4 TAG=n8g bash hw/flow/build_board.sh
+python3 hw/flow/one_digit.py --port $PORT --bits 8 --index 0
 ```
 
 ### Jet tagger, fixed point with M multipliers (hls4ml model through Bambu)
 
 ```bash
-python3 hw/hls4ml_jet.py --no-softmax                                   # train + hls4ml + emulation
-python3 hw/prep_hls4ml_for_bambu.py output/jet/hls4ml_prj output/jet/bambu_src \
+python3 hw/flow/hls4ml_jet.py --no-softmax                                   # train + hls4ml + emulation
+python3 hw/flow/prep_hls4ml_for_bambu.py output/jet/hls4ml_prj output/jet/bambu_src \
     --emu output/jet/hls4ml_prj_emulation.npz --n-tb 50
-for M in 1 2 4 8 16; do python3 hw/gen_int_c.py output/jet/hls4ml_prj output/jet/rf_M$M \
+for M in 1 2 4 8 16; do python3 hw/flow/gen_int_c.py output/jet/hls4ml_prj output/jet/rf_M$M \
     --mult $M --tb-from output/jet/bambu_src; done
-for M in 1 2 4 8 16; do bash hw/run_bambu_int.sh output/jet/rf_M$M; done           # container
-for M in 1 2 4 8 16; do PREFIX=rf bash hw/flow_board_jet.sh $M noflash; done       # WSL
+for M in 1 2 4 8 16; do bash hw/flow/run_bambu_int.sh output/jet/rf_M$M; done           # container
+for M in 1 2 4 8 16; do PREFIX=rf bash hw/flow/flow_board_jet.sh $M noflash; done       # WSL
 openFPGALoader -b gatemate_evb_jtag output/board_jet_rf_M16/top.bit
-python3 hw/jet_inference.py --port /dev/ttyUSBx --emu output/jet/hls4ml_prj_emulation.npz --n 1000
+python3 hw/flow/jet_inference.py --port /dev/ttyUSBx --emu output/jet/hls4ml_prj_emulation.npz --n 1000
 ```
 
 ### Jet tagger, float32 (SODA flow)
 
 ```bash
-MODEL=jet NOUT=5 bash hw/flow_container.sh jetf output/jet/jet_model.pth           # container
-KDIR=output/jetf/sim TOP=top_jetf TAG=jetf bash hw/build_board.sh                  # WSL
-python3 hw/jetf_inference.py --port /dev/ttyUSBx --weights output/jet/jet_model.pth \
+MODEL=jet NOUT=5 bash hw/flow/flow_container.sh jetf output/jet/jet_model.pth           # container
+KDIR=output/jetf/sim TOP=top_jetf TAG=jetf bash hw/flow/build_board.sh                  # WSL
+python3 hw/flow/jetf_inference.py --port /dev/ttyUSBx --weights output/jet/jet_model.pth \
     --data output/jet/test_set.npz --n 1000
 ```
 
@@ -268,14 +284,16 @@ inference.
 * Latencies are kernel cycles counted in hardware; UART transfer time is not included.
 * The fixed-point jet tagger is an integer-C translation of hls4ml's quantised model
   (verified bit-exact), not hls4ml's own C++. The softmax is not implemented in hardware.
-* Generated files are not part of this repository: Bambu's Verilog contains PandA IP library
-  code (LGPLv3) and hls4ml projects include Xilinx `ap_types` headers. Everything is
-  regenerated by the scripts.
+* Generated files (MLIR, Bambu Verilog, board logs) are included in `projects/` and `archive/`
+  so that the versions can be compared; they can all be regenerated by the scripts. Bambu's
+  Verilog contains PandA component-library code under its own licence (`projects/NOTICE.md`).
 
 ## License
 
-See `LICENSE`. This repository contains only original scripts and RTL; the tools it uses
-(SODA-OPT, Bambu/PandA, hls4ml, Yosys, nextpnr, torch-mlir) keep their own licenses.
+See `LICENSE` (MIT) for the scripts and RTL in `flow/` and `setup/`. Generated files in
+`projects/` and `archive/` contain code of the tools that produced them, which keeps its own
+licence (`projects/NOTICE.md`); the tools themselves (SODA-OPT, Bambu/PandA, hls4ml, Yosys,
+nextpnr, torch-mlir) keep their own licenses.
 
 ## Citation
 

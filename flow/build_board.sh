@@ -1,7 +1,7 @@
 #!/bin/bash
 # Build + flash: Bambu kernel + nn_core + UART top.
 # Run from tutorials/pytorch with OSS CAD Suite sourced.
-#   bash hw/build_board.sh [noflash]
+#   bash hw/flow/build_board.sh [noflash]
 # Optional environment variables:
 #   KDIR=output/sim_nt                       kernel directory (06_verilog.v + .mem files)
 #   SYNTH_OPTS="-luttree -nomx8"             extra synth_gatemate options
@@ -9,13 +9,13 @@
 #   PATCH_RW=0                               do not convert Bambu no_rw_check comments to attributes
 #   TOP=top_jet                              top module (default top_uart = MyNet)
 #   KMOD=jet_top                             Bambu top name, renamed to forward_kernel for nn_core
-#   EXTRA_V=/abs/path/shim.v                 extra Verilog file (e.g. hw/jet_shim.v)
+#   EXTRA_V=/abs/path/shim.v                 extra Verilog file (e.g. hw/flow/jet_shim.v)
 #   TAG=name                                 output goes to output/board_<TAG>
 #   FREQ=10                                  nextpnr timing target in MHz (default: nextpnr's 12 MHz)
 set -euo pipefail
 ROOT=$(pwd)
 K=$ROOT/${KDIR:-output/sim_nt}
-H=$ROOT/hw
+H=$ROOT/hw/flow
 O=$ROOT/output/board${TAG:+_$TAG}
 SYNTH_OPTS=${SYNTH_OPTS:--luttree -nomx8}
 TOP=${TOP:-top_uart}

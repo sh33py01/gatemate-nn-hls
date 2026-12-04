@@ -10,14 +10,14 @@
 # (GateMate has none). vendor/family stay Xilinx/Zynq-YOSYS-VVD; only model/package/speed grade change.
 # Phase B would re-characterize with Yosys+nextpnr for the GateMate (Eucalyptus).
 #
-#   bash hw/phaseA_device.sh            # 1) checks hw/gatemate_CCGM1A1.xml  2) quick Bambu test on a probe
+#   bash hw/flow/phaseA_device.sh            # 1) checks hw/flow/gatemate_CCGM1A1.xml  2) quick Bambu test on a probe
 set -e
-P=$(pwd); OUT=$P/hw/gatemate_CCGM1A1.xml
+P=$(pwd); OUT=$P/hw/flow/gatemate_CCGM1A1.xml
 echo "== 1. device file"
 # Bambu 2024.10 has its device files compiled into the program (not on disk), so the GateMate file
 # is made from the PandA 2024.10 source (tag 2024.10, etc/devices/Xilinx_devices/xc7z020-1clg484-YOSYS-VVD.xml)
-# with only model/package/speed grade changed, and shipped as hw/gatemate_CCGM1A1.xml.
-[ -f $OUT ] || { echo "$OUT missing: copy gatemate_CCGM1A1.xml into hw/"; exit 1; }
+# with only model/package/speed grade changed, and shipped as hw/flow/gatemate_CCGM1A1.xml.
+[ -f $OUT ] || { echo "$OUT missing: copy gatemate_CCGM1A1.xml into hw/flow/"; exit 1; }
 echo "   $OUT ($(grep -c '<cell>' $OUT) characterized cells); device section:"
 sed -n '/<device>/,/<\/device>/p' $OUT | sed 's/^/     /'
 
