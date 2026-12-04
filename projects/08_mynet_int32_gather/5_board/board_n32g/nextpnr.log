@@ -1,0 +1,63 @@
+Info: Using uarch 'gatemate' for device 'CCGM1A1'
+Info: Using timing mode 'WORST'.
+Info: Using performance mode 'SPEED'.
+
+Info: Parsing CCF file..
+Info: Assign cell region based on attributes..
+Info: Packing constants..
+Info: Running cleanups..
+Info: Packing IOs..
+Info:     Constraining '$iopadmap$top_uart.tx' to pad 'IO_NB_A1'.
+Info:     Constraining '$iopadmap$top_uart.rx' to pad 'IO_NB_A2'.
+Info:     Constraining '$iopadmap$top_uart.led' to pad 'IO_EB_B1'.
+Info:     Constraining '$iopadmap$top_uart.clk' to pad 'IO_SB_A8'.
+Info: Insert clocking cells..
+Info: Packing PLLs..
+Info: Sort BUFGs..
+Info: Packing BUFGs..
+Info: Packing IO SELs..
+Info: Packing misc..
+Info: Packing RAMs..
+Info: Packing SERDES..
+Info: Packing multipliers...
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\ui_mult_expr_FU_32_32_32_0_368_i1.$mul$06_gm.v:3631$405' as a 36-bit * 36-bit = 32-bit multiplier.
+Info:         Created 433 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\ui_mult_expr_FU_32_32_32_0_368_i0.$mul$06_gm.v:3631$405' as a 36-bit * 36-bit = 32-bit multiplier.
+Info:         Created 433 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_295_i1.$mul$06_gm.v:3306$506' as a 18-bit * 14-bit = 27-bit multiplier.
+Info:         Created 108 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_295_i0.$mul$06_gm.v:3306$506' as a 18-bit * 14-bit = 27-bit multiplier.
+Info:         Created 108 CPEs.
+Info: Packing ADDFs..
+Info: Packing CPEs..
+Info: Removing unused constants..
+Info:     Removed unused VCC cell.
+Info:     Removed unused GND cell.
+Info: Fix cell assigned regions..
+Info: Checksum: 0x5398a80f
+
+Info: Device utilisation:
+Info: 	            USR_RSTN:       0/      1     0%
+Info: 	            CPE_COMP:     254/  20480     1%
+Info: 	         CPE_CPLINES:     372/  20480     1%
+Info: 	               IOSEL:       4/    162     2%
+Info: 	                GPIO:       4/    162     2%
+Info: 	               CLKIN:       1/      1   100%
+Info: 	              GLBOUT:       1/      1   100%
+Info: 	                 PLL:       0/      4     0%
+Info: 	            CFG_CTRL:       0/      1     0%
+Info: 	              SERDES:       0/      1     0%
+Info: 	              CPE_LT:   24547/  40960    59%
+Info: 	              CPE_FF:    6165/  40960    15%
+Info: 	           CPE_RAMIO:    3718/  40960     9%
+Info: 	            RAM_HALF:      65/     64   101%
+
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 14374 cells, random placement wirelen = 2150909.
+Info:     at initial placer iter 0, wirelen = 26854
+Info:     at initial placer iter 1, wirelen = 27446
+Info:     at initial placer iter 2, wirelen = 27883
+Info:     at initial placer iter 3, wirelen = 28679
+Info: Running main analytical placer, max placement attempts per cell = 157779848.
+ERROR: Failed to expand region (0, 0) |_> (165, 133) of 65 RAM_HALFs
+0 warnings, 1 error

@@ -1,0 +1,985 @@
+Info: Using uarch 'gatemate' for device 'CCGM1A1'
+Info: Using timing mode 'WORST'.
+Info: Using performance mode 'SPEED'.
+
+Info: Parsing CCF file..
+Info: Assign cell region based on attributes..
+Info: Packing constants..
+Info: Running cleanups..
+Info: Packing IOs..
+Info:     Constraining '$iopadmap$top_uart.tx' to pad 'IO_NB_A1'.
+Info:     Constraining '$iopadmap$top_uart.rx' to pad 'IO_NB_A2'.
+Info:     Constraining '$iopadmap$top_uart.led' to pad 'IO_EB_B1'.
+Info:     Constraining '$iopadmap$top_uart.clk' to pad 'IO_SB_A8'.
+Info: Insert clocking cells..
+Info: Packing PLLs..
+Info: Sort BUFGs..
+Info: Packing BUFGs..
+Info: Packing IO SELs..
+Info: Packing misc..
+Info: Packing RAMs..
+Info: Packing SERDES..
+Info: Packing multipliers...
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503416.$mul$06_gm.v:3506$713' as a 24-bit * 8-bit = 25-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$50876' as register for P[0] at (4, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50877' as register for P[1] at (4, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50878' as register for P[2] at (4, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50879' as register for P[3] at (4, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50880' as register for P[4] at (4, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50881' as register for P[5] at (4, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50882' as register for P[6] at (4, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50883' as register for P[7] at (4, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50884' as register for P[8] at (4, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50885' as register for P[9] at (4, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50886' as register for P[10] at (4, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50887' as register for P[11] at (4, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50888' as register for P[12] at (4, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50889' as register for P[13] at (4, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50890' as register for P[14] at (4, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50891' as register for P[15] at (4, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50892' as register for P[16] at (4, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50893' as register for P[17] at (4, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50894' as register for P[18] at (4, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50895' as register for P[19] at (4, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50896' as register for P[20] at (4, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50897' as register for P[21] at (4, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50898' as register for P[22] at (4, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50899' as register for P[23] at (4, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50900' as register for P[24] at (4, 16).
+Info:         Created 81 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503406.$mul$06_gm.v:3506$701' as a 24-bit * 12-bit = 29-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$50462' as register for P[0] at (6, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50463' as register for P[1] at (6, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50464' as register for P[2] at (6, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50465' as register for P[3] at (6, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50466' as register for P[4] at (6, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50467' as register for P[5] at (6, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50468' as register for P[6] at (6, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50469' as register for P[7] at (6, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50470' as register for P[8] at (6, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50471' as register for P[9] at (6, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50472' as register for P[10] at (6, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50473' as register for P[11] at (6, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50474' as register for P[12] at (6, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50475' as register for P[13] at (6, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50476' as register for P[14] at (6, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50477' as register for P[15] at (6, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50478' as register for P[16] at (6, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50479' as register for P[17] at (6, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50480' as register for P[18] at (6, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50481' as register for P[19] at (6, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50482' as register for P[20] at (6, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50483' as register for P[21] at (6, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50484' as register for P[22] at (6, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50485' as register for P[23] at (6, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50486' as register for P[24] at (6, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50487' as register for P[25] at (6, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50488' as register for P[26] at (6, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50489' as register for P[27] at (6, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50490' as register for P[28] at (6, 18).
+Info:         Created 115 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503382.$mul$06_gm.v:3506$718' as a 34-bit * 24-bit = 30-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$50606' as register for P[0] at (12, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50607' as register for P[1] at (12, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50608' as register for P[2] at (12, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50609' as register for P[3] at (12, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50610' as register for P[4] at (12, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50611' as register for P[5] at (12, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50612' as register for P[6] at (12, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50613' as register for P[7] at (12, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50614' as register for P[8] at (12, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50615' as register for P[9] at (12, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50616' as register for P[10] at (12, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50617' as register for P[11] at (12, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50618' as register for P[12] at (12, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50619' as register for P[13] at (12, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50620' as register for P[14] at (12, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50621' as register for P[15] at (12, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50622' as register for P[16] at (12, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50623' as register for P[17] at (12, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50624' as register for P[18] at (12, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50625' as register for P[19] at (12, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50626' as register for P[20] at (12, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50627' as register for P[21] at (12, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50628' as register for P[22] at (12, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50629' as register for P[23] at (12, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50630' as register for P[24] at (12, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50631' as register for P[25] at (12, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50632' as register for P[26] at (12, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50633' as register for P[27] at (12, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50634' as register for P[28] at (12, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$50635' as register for P[29] at (12, 18).
+Info:         Created 282 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\ui_mult_expr_FU_32_32_32_0_429_i6.$mul$06_gm.v:3506$400' as a 36-bit * 24-bit = 32-bit multiplier.
+Info:         Created 295 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503398.$mul$06_gm.v:3506$701' as a 24-bit * 12-bit = 29-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$50965' as register for P[0] at (6, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50966' as register for P[1] at (6, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50967' as register for P[2] at (6, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50968' as register for P[3] at (6, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50969' as register for P[4] at (6, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50970' as register for P[5] at (6, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50971' as register for P[6] at (6, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50972' as register for P[7] at (6, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50973' as register for P[8] at (6, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50974' as register for P[9] at (6, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50975' as register for P[10] at (6, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50976' as register for P[11] at (6, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50977' as register for P[12] at (6, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50978' as register for P[13] at (6, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50979' as register for P[14] at (6, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50980' as register for P[15] at (6, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50981' as register for P[16] at (6, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50982' as register for P[17] at (6, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50983' as register for P[18] at (6, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50984' as register for P[19] at (6, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50985' as register for P[20] at (6, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50986' as register for P[21] at (6, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50987' as register for P[22] at (6, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50988' as register for P[23] at (6, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50989' as register for P[24] at (6, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50990' as register for P[25] at (6, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50991' as register for P[26] at (6, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50992' as register for P[27] at (6, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50993' as register for P[28] at (6, 18).
+Info:         Created 115 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503390.$mul$06_gm.v:3506$694' as a 24-bit * 12-bit = 30-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$50576' as register for P[0] at (6, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50577' as register for P[1] at (6, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50578' as register for P[2] at (6, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50579' as register for P[3] at (6, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50580' as register for P[4] at (6, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50581' as register for P[5] at (6, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50582' as register for P[6] at (6, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50583' as register for P[7] at (6, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50584' as register for P[8] at (6, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50585' as register for P[9] at (6, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50586' as register for P[10] at (6, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50587' as register for P[11] at (6, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50588' as register for P[12] at (6, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50589' as register for P[13] at (6, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50590' as register for P[14] at (6, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50591' as register for P[15] at (6, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50592' as register for P[16] at (6, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50593' as register for P[17] at (6, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50594' as register for P[18] at (6, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50595' as register for P[19] at (6, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50596' as register for P[20] at (6, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50597' as register for P[21] at (6, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50598' as register for P[22] at (6, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50599' as register for P[23] at (6, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50600' as register for P[24] at (6, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50601' as register for P[25] at (6, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50602' as register for P[26] at (6, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50603' as register for P[27] at (6, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50604' as register for P[28] at (6, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$50605' as register for P[29] at (6, 18).
+Info:         Created 115 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\ui_mult_expr_FU_32_32_32_0_429_i5.$mul$06_gm.v:3506$401' as a 68-bit * 24-bit = 32-bit multiplier.
+Info:         Created 503 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\ui_mult_expr_FU_32_32_32_0_429_i4.$mul$06_gm.v:3506$401' as a 68-bit * 24-bit = 32-bit multiplier.
+Info:         Created 503 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503426.$mul$06_gm.v:3506$704' as a 24-bit * 10-bit = 28-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$50374' as register for P[0] at (5, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50375' as register for P[1] at (5, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50376' as register for P[2] at (5, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50377' as register for P[3] at (5, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50378' as register for P[4] at (5, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50379' as register for P[5] at (5, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50380' as register for P[6] at (5, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50381' as register for P[7] at (5, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50382' as register for P[8] at (5, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50383' as register for P[9] at (5, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50384' as register for P[10] at (5, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50385' as register for P[11] at (5, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50386' as register for P[12] at (5, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50387' as register for P[13] at (5, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50388' as register for P[14] at (5, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50389' as register for P[15] at (5, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50390' as register for P[16] at (5, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50391' as register for P[17] at (5, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50392' as register for P[18] at (5, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50393' as register for P[19] at (5, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50394' as register for P[20] at (5, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50395' as register for P[21] at (5, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50396' as register for P[22] at (5, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50397' as register for P[23] at (5, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50398' as register for P[24] at (5, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50399' as register for P[25] at (5, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50400' as register for P[26] at (5, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50401' as register for P[27] at (5, 17).
+Info:         Created 98 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503436.$mul$06_gm.v:3506$701' as a 24-bit * 12-bit = 29-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$50315' as register for P[0] at (6, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50316' as register for P[1] at (6, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50317' as register for P[2] at (6, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50318' as register for P[3] at (6, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50319' as register for P[4] at (6, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50320' as register for P[5] at (6, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50321' as register for P[6] at (6, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50322' as register for P[7] at (6, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50323' as register for P[8] at (6, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50324' as register for P[9] at (6, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50325' as register for P[10] at (6, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50326' as register for P[11] at (6, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50327' as register for P[12] at (6, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50328' as register for P[13] at (6, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50329' as register for P[14] at (6, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50330' as register for P[15] at (6, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50331' as register for P[16] at (6, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50332' as register for P[17] at (6, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50333' as register for P[18] at (6, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50334' as register for P[19] at (6, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50335' as register for P[20] at (6, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50336' as register for P[21] at (6, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50337' as register for P[22] at (6, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50338' as register for P[23] at (6, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50339' as register for P[24] at (6, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50340' as register for P[25] at (6, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50341' as register for P[26] at (6, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50342' as register for P[27] at (6, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50343' as register for P[28] at (6, 18).
+Info:         Created 115 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\ui_mult_expr_FU_32_32_32_0_429_i3.$mul$06_gm.v:3506$402' as a 34-bit * 24-bit = 31-bit multiplier.
+Info:         Created 282 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503386.$mul$06_gm.v:3506$401' as a 68-bit * 24-bit = 32-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$59964' as register for P[0] at (12, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$59965' as register for P[1] at (12, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$59966' as register for P[2] at (12, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$59967' as register for P[3] at (12, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$59968' as register for P[4] at (12, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$59969' as register for P[5] at (12, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$59970' as register for P[6] at (12, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$59971' as register for P[7] at (12, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$59972' as register for P[8] at (12, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$59973' as register for P[9] at (12, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$59974' as register for P[10] at (12, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$59975' as register for P[11] at (12, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$59976' as register for P[12] at (12, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$59977' as register for P[13] at (12, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$59978' as register for P[14] at (12, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$59979' as register for P[15] at (12, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$59980' as register for P[16] at (12, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$59981' as register for P[17] at (12, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$59982' as register for P[18] at (12, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$59983' as register for P[19] at (12, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$59984' as register for P[20] at (12, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$59985' as register for P[21] at (12, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$59986' as register for P[22] at (12, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$59987' as register for P[23] at (12, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$59988' as register for P[24] at (12, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$59989' as register for P[25] at (12, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$59990' as register for P[26] at (12, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$59991' as register for P[27] at (12, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$59992' as register for P[28] at (12, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$59993' as register for P[29] at (12, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$59994' as register for P[30] at (12, 19).
+Info:         Constrained '$auto$ff.cc:337:slice$59995' as register for P[31] at (12, 19).
+Info:         Created 503 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503422.$mul$06_gm.v:3506$708' as a 24-bit * 10-bit = 27-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$50818' as register for P[0] at (5, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50819' as register for P[1] at (5, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50820' as register for P[2] at (5, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50821' as register for P[3] at (5, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50822' as register for P[4] at (5, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50823' as register for P[5] at (5, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50824' as register for P[6] at (5, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50825' as register for P[7] at (5, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50826' as register for P[8] at (5, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50827' as register for P[9] at (5, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50828' as register for P[10] at (5, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50829' as register for P[11] at (5, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50830' as register for P[12] at (5, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50831' as register for P[13] at (5, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50832' as register for P[14] at (5, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50833' as register for P[15] at (5, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50834' as register for P[16] at (5, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50835' as register for P[17] at (5, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50836' as register for P[18] at (5, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50837' as register for P[19] at (5, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50838' as register for P[20] at (5, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50839' as register for P[21] at (5, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50840' as register for P[22] at (5, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50841' as register for P[23] at (5, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50842' as register for P[24] at (5, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50843' as register for P[25] at (5, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50844' as register for P[26] at (5, 17).
+Info:         Created 98 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503380.$mul$06_gm.v:3506$401' as a 68-bit * 24-bit = 32-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$51090' as register for P[0] at (12, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$51091' as register for P[1] at (12, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$51092' as register for P[2] at (12, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$51093' as register for P[3] at (12, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$51094' as register for P[4] at (12, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$51095' as register for P[5] at (12, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$51096' as register for P[6] at (12, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$51097' as register for P[7] at (12, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$51098' as register for P[8] at (12, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$51099' as register for P[9] at (12, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$51100' as register for P[10] at (12, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$51101' as register for P[11] at (12, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$51102' as register for P[12] at (12, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$51103' as register for P[13] at (12, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$51104' as register for P[14] at (12, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$51105' as register for P[15] at (12, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$51106' as register for P[16] at (12, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$51107' as register for P[17] at (12, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$51108' as register for P[18] at (12, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$51109' as register for P[19] at (12, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$51110' as register for P[20] at (12, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$51111' as register for P[21] at (12, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$51112' as register for P[22] at (12, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$51113' as register for P[23] at (12, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$51114' as register for P[24] at (12, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$51115' as register for P[25] at (12, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$51116' as register for P[26] at (12, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$51117' as register for P[27] at (12, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$51118' as register for P[28] at (12, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$51119' as register for P[29] at (12, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$51120' as register for P[30] at (12, 19).
+Info:         Constrained '$auto$ff.cc:337:slice$51121' as register for P[31] at (12, 19).
+Info:         Created 503 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\ui_mult_expr_FU_32_32_32_0_429_i2.$mul$06_gm.v:3506$401' as a 68-bit * 24-bit = 32-bit multiplier.
+Info:         Created 503 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469' as a 34-bit * 34-bit = 64-bit multiplier.
+Info:         Created 392 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503434.$mul$06_gm.v:3506$694' as a 24-bit * 12-bit = 30-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$50788' as register for P[0] at (6, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50789' as register for P[1] at (6, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50790' as register for P[2] at (6, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50791' as register for P[3] at (6, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50792' as register for P[4] at (6, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50793' as register for P[5] at (6, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50794' as register for P[6] at (6, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50795' as register for P[7] at (6, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50796' as register for P[8] at (6, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50797' as register for P[9] at (6, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50798' as register for P[10] at (6, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50799' as register for P[11] at (6, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50800' as register for P[12] at (6, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50801' as register for P[13] at (6, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50802' as register for P[14] at (6, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50803' as register for P[15] at (6, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50804' as register for P[16] at (6, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50805' as register for P[17] at (6, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50806' as register for P[18] at (6, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50807' as register for P[19] at (6, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50808' as register for P[20] at (6, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50809' as register for P[21] at (6, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50810' as register for P[22] at (6, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50811' as register for P[23] at (6, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50812' as register for P[24] at (6, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50813' as register for P[25] at (6, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50814' as register for P[26] at (6, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50815' as register for P[27] at (6, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50816' as register for P[28] at (6, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$50817' as register for P[29] at (6, 18).
+Info:         Created 115 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_500359.$mul$06_gm.v:3506$739' as a 34-bit * 8-bit = 9-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$60797' as register for P[0] at (4, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$60798' as register for P[1] at (4, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$60799' as register for P[2] at (4, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$60800' as register for P[3] at (4, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$60801' as register for P[4] at (4, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$60802' as register for P[5] at (4, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$60803' as register for P[6] at (4, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$60804' as register for P[7] at (4, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$60805' as register for P[8] at (4, 8).
+Info:         Created 106 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503408.$mul$06_gm.v:3506$401' as a 68-bit * 24-bit = 32-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$50933' as register for P[0] at (12, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50934' as register for P[1] at (12, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50935' as register for P[2] at (12, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50936' as register for P[3] at (12, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50937' as register for P[4] at (12, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50938' as register for P[5] at (12, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50939' as register for P[6] at (12, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50940' as register for P[7] at (12, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50941' as register for P[8] at (12, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50942' as register for P[9] at (12, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50943' as register for P[10] at (12, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50944' as register for P[11] at (12, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50945' as register for P[12] at (12, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50946' as register for P[13] at (12, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50947' as register for P[14] at (12, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50948' as register for P[15] at (12, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50949' as register for P[16] at (12, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50950' as register for P[17] at (12, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50951' as register for P[18] at (12, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50952' as register for P[19] at (12, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50953' as register for P[20] at (12, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50954' as register for P[21] at (12, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50955' as register for P[22] at (12, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50956' as register for P[23] at (12, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50957' as register for P[24] at (12, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50958' as register for P[25] at (12, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50959' as register for P[26] at (12, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50960' as register for P[27] at (12, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50961' as register for P[28] at (12, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$50962' as register for P[29] at (12, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$50963' as register for P[30] at (12, 19).
+Info:         Constrained '$auto$ff.cc:337:slice$50964' as register for P[31] at (12, 19).
+Info:         Created 503 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503418.$mul$06_gm.v:3506$712' as a 24-bit * 14-bit = 31-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$50845' as register for P[0] at (7, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50846' as register for P[1] at (7, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50847' as register for P[2] at (7, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50848' as register for P[3] at (7, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50849' as register for P[4] at (7, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50850' as register for P[5] at (7, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50851' as register for P[6] at (7, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50852' as register for P[7] at (7, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50853' as register for P[8] at (7, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50854' as register for P[9] at (7, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50855' as register for P[10] at (7, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50856' as register for P[11] at (7, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50857' as register for P[12] at (7, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50858' as register for P[13] at (7, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50859' as register for P[14] at (7, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50860' as register for P[15] at (7, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50861' as register for P[16] at (7, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50862' as register for P[17] at (7, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50863' as register for P[18] at (7, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50864' as register for P[19] at (7, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50865' as register for P[20] at (7, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50866' as register for P[21] at (7, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50867' as register for P[22] at (7, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50868' as register for P[23] at (7, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50869' as register for P[24] at (7, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50870' as register for P[25] at (7, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50871' as register for P[26] at (7, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50872' as register for P[27] at (7, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50873' as register for P[28] at (7, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$50874' as register for P[29] at (7, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$50875' as register for P[30] at (7, 19).
+Info:         Created 132 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503404.$mul$06_gm.v:3506$402' as a 34-bit * 24-bit = 31-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$50491' as register for P[0] at (12, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50492' as register for P[1] at (12, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50493' as register for P[2] at (12, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50494' as register for P[3] at (12, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50495' as register for P[4] at (12, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50496' as register for P[5] at (12, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50497' as register for P[6] at (12, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50498' as register for P[7] at (12, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50499' as register for P[8] at (12, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50500' as register for P[9] at (12, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50501' as register for P[10] at (12, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50502' as register for P[11] at (12, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50503' as register for P[12] at (12, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50504' as register for P[13] at (12, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50505' as register for P[14] at (12, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50506' as register for P[15] at (12, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50507' as register for P[16] at (12, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50508' as register for P[17] at (12, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50509' as register for P[18] at (12, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50510' as register for P[19] at (12, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50511' as register for P[20] at (12, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50512' as register for P[21] at (12, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50513' as register for P[22] at (12, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50514' as register for P[23] at (12, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50515' as register for P[24] at (12, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50516' as register for P[25] at (12, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50517' as register for P[26] at (12, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50518' as register for P[27] at (12, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50519' as register for P[28] at (12, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$50520' as register for P[29] at (12, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$50521' as register for P[30] at (12, 19).
+Info:         Created 282 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503466.$mul$06_gm.v:3506$694' as a 24-bit * 12-bit = 30-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$50285' as register for P[0] at (6, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50286' as register for P[1] at (6, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50287' as register for P[2] at (6, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50288' as register for P[3] at (6, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50289' as register for P[4] at (6, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50290' as register for P[5] at (6, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50291' as register for P[6] at (6, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50292' as register for P[7] at (6, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50293' as register for P[8] at (6, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50294' as register for P[9] at (6, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50295' as register for P[10] at (6, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50296' as register for P[11] at (6, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50297' as register for P[12] at (6, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50298' as register for P[13] at (6, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50299' as register for P[14] at (6, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50300' as register for P[15] at (6, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50301' as register for P[16] at (6, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50302' as register for P[17] at (6, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50303' as register for P[18] at (6, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50304' as register for P[19] at (6, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50305' as register for P[20] at (6, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50306' as register for P[21] at (6, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50307' as register for P[22] at (6, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50308' as register for P[23] at (6, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50309' as register for P[24] at (6, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50310' as register for P[25] at (6, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50311' as register for P[26] at (6, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50312' as register for P[27] at (6, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50313' as register for P[28] at (6, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$50314' as register for P[29] at (6, 18).
+Info:         Created 115 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503388.$mul$06_gm.v:3506$716' as a 32-bit * 24-bit = 29-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$60023' as register for P[0] at (12, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$60024' as register for P[1] at (12, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$60025' as register for P[2] at (12, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$60026' as register for P[3] at (12, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$60027' as register for P[4] at (12, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$60028' as register for P[5] at (12, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$60029' as register for P[6] at (12, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$60030' as register for P[7] at (12, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$60031' as register for P[8] at (12, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$60032' as register for P[9] at (12, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$60033' as register for P[10] at (12, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$60034' as register for P[11] at (12, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$60035' as register for P[12] at (12, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$60036' as register for P[13] at (12, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$60037' as register for P[14] at (12, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$60038' as register for P[15] at (12, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$60039' as register for P[16] at (12, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$60040' as register for P[17] at (12, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$60041' as register for P[18] at (12, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$60042' as register for P[19] at (12, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$60043' as register for P[20] at (12, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$60044' as register for P[21] at (12, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$60045' as register for P[22] at (12, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$60046' as register for P[23] at (12, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$60047' as register for P[24] at (12, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$60048' as register for P[25] at (12, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$60049' as register for P[26] at (12, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$60050' as register for P[27] at (12, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$60051' as register for P[28] at (12, 18).
+Info:         Created 269 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503392.$mul$06_gm.v:3506$402' as a 34-bit * 24-bit = 31-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$50545' as register for P[0] at (12, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50546' as register for P[1] at (12, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50547' as register for P[2] at (12, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50548' as register for P[3] at (12, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50549' as register for P[4] at (12, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50550' as register for P[5] at (12, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50551' as register for P[6] at (12, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50552' as register for P[7] at (12, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50553' as register for P[8] at (12, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50554' as register for P[9] at (12, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50555' as register for P[10] at (12, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50556' as register for P[11] at (12, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50557' as register for P[12] at (12, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50558' as register for P[13] at (12, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50559' as register for P[14] at (12, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50560' as register for P[15] at (12, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50561' as register for P[16] at (12, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50562' as register for P[17] at (12, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50563' as register for P[18] at (12, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50564' as register for P[19] at (12, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50565' as register for P[20] at (12, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50566' as register for P[21] at (12, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50567' as register for P[22] at (12, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50568' as register for P[23] at (12, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50569' as register for P[24] at (12, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50570' as register for P[25] at (12, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50571' as register for P[26] at (12, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50572' as register for P[27] at (12, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50573' as register for P[28] at (12, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$50574' as register for P[29] at (12, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$50575' as register for P[30] at (12, 19).
+Info:         Created 282 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\fu_forward_kernel_500072_503428.$mul$06_gm.v:3506$694' as a 24-bit * 12-bit = 30-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$50344' as register for P[0] at (6, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50345' as register for P[1] at (6, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$50346' as register for P[2] at (6, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50347' as register for P[3] at (6, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$50348' as register for P[4] at (6, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50349' as register for P[5] at (6, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$50350' as register for P[6] at (6, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50351' as register for P[7] at (6, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$50352' as register for P[8] at (6, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50353' as register for P[9] at (6, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$50354' as register for P[10] at (6, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50355' as register for P[11] at (6, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$50356' as register for P[12] at (6, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50357' as register for P[13] at (6, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$50358' as register for P[14] at (6, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50359' as register for P[15] at (6, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$50360' as register for P[16] at (6, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50361' as register for P[17] at (6, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$50362' as register for P[18] at (6, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50363' as register for P[19] at (6, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$50364' as register for P[20] at (6, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50365' as register for P[21] at (6, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$50366' as register for P[22] at (6, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50367' as register for P[23] at (6, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$50368' as register for P[24] at (6, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50369' as register for P[25] at (6, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$50370' as register for P[26] at (6, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50371' as register for P[27] at (6, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$50372' as register for P[28] at (6, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$50373' as register for P[29] at (6, 18).
+Info:         Created 115 CPEs.
+Info: Packing ADDFs..
+Info: Packing CPEs..
+Info: Removing unused constants..
+Info:     Removed unused VCC cell.
+Info:     Removed unused GND cell.
+Info: Fix cell assigned regions..
+Info: Checksum: 0x6aeff1fe
+
+Info: Device utilisation:
+Info: 	            USR_RSTN:       0/      1     0%
+Info: 	            CPE_COMP:    1384/  20480     6%
+Info: 	         CPE_CPLINES:    1740/  20480     8%
+Info: 	               IOSEL:       4/    162     2%
+Info: 	                GPIO:       4/    162     2%
+Info: 	               CLKIN:       1/      1   100%
+Info: 	              GLBOUT:       1/      1   100%
+Info: 	                 PLL:       0/      4     0%
+Info: 	            CFG_CTRL:       0/      1     0%
+Info: 	              SERDES:       0/      1     0%
+Info: 	              CPE_LT:   27331/  40960    66%
+Info: 	              CPE_FF:    5737/  40960    14%
+Info: 	           CPE_RAMIO:    1576/  40960     3%
+Info: 	            RAM_HALF:      28/     64    43%
+
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 8602 cells, random placement wirelen = 1616977.
+Info:     at initial placer iter 0, wirelen = 82754
+Info:     at initial placer iter 1, wirelen = 80295
+Info:     at initial placer iter 2, wirelen = 78754
+Info:     at initial placer iter 3, wirelen = 78458
+Info: Running main analytical placer, max placement attempts per cell = 184790700.
+Info:     at iteration #1, type ALL: wirelen solved = 77487, spread = 647270, legal = 1030064; time = 12.24s
+Info:     at iteration #2, type ALL: wirelen solved = 99218, spread = 570094, legal = 812614; time = 8.21s
+Info:     at iteration #3, type ALL: wirelen solved = 117217, spread = 429999, legal = 722886; time = 8.65s
+Info:     at iteration #4, type ALL: wirelen solved = 140652, spread = 419087, legal = 497704; time = 2.24s
+Info:     at iteration #5, type ALL: wirelen solved = 150685, spread = 351804, legal = 474188; time = 2.81s
+Info:     at iteration #6, type ALL: wirelen solved = 155763, spread = 363696, legal = 422251; time = 1.64s
+Info:     at iteration #7, type ALL: wirelen solved = 169407, spread = 323236, legal = 435282; time = 2.43s
+Info:     at iteration #8, type ALL: wirelen solved = 174282, spread = 322688, legal = 439241; time = 2.33s
+Info:     at iteration #9, type ALL: wirelen solved = 186252, spread = 331346, legal = 431607; time = 1.84s
+Info:     at iteration #10, type ALL: wirelen solved = 194782, spread = 323783, legal = 472405; time = 3.39s
+Info:     at iteration #11, type ALL: wirelen solved = 208641, spread = 359891, legal = 493140; time = 3.86s
+Info: HeAP Placer Time: 53.31s
+Info:   of which solving equations: 5.34s
+Info:   of which spreading cells: 0.81s
+Info:   of which strict legalisation: 44.53s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 810, wirelen = 432651
+Info:   at iteration #5: temp = 0.000000, timing cost = 660, wirelen = 351652
+Info:   at iteration #10: temp = 0.000000, timing cost = 682, wirelen = 341039
+Info:   at iteration #15: temp = 0.000000, timing cost = 635, wirelen = 336025
+Info:   at iteration #15: temp = 0.000000, timing cost = 617, wirelen = 336478 
+Info: SA placement time 86.27s
+
+Info: Max frequency for clock 'core.clk': 23.49 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async> -> posedge core.clk: 3.09 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 22 endpoint(s)
+Info:          + represents [1,22) endpoint(s)
+Info: [ 40762,  42823) |+
+Info: [ 42823,  44884) |+
+Info: [ 44884,  46945) |*+
+Info: [ 46945,  49006) |+
+Info: [ 49006,  51067) |+
+Info: [ 51067,  53128) |+
+Info: [ 53128,  55189) |+
+Info: [ 55189,  57250) |****+
+Info: [ 57250,  59311) |*********+
+Info: [ 59311,  61372) |*********+
+Info: [ 61372,  63433) |******************************+
+Info: [ 63433,  65494) |***************+
+Info: [ 65494,  67555) |*****************+
+Info: [ 67555,  69616) |***************************************+
+Info: [ 69616,  71677) |*******************************+
+Info: [ 71677,  73738) |*************************************+
+Info: [ 73738,  75799) |*****************************************+
+Info: [ 75799,  77860) |****************************************************+
+Info: [ 77860,  79921) |*************************************************+
+Info: [ 79921,  81982) |************************************************************ 
+Info: Checksum: 0x6f85dd3a
+Info: Repacking RAMs..
+Info: Repacking CPEs..
+Info: Remove unused clocking cells..
+Info: Routing multipliers...
+Info: Routing clock nets...
+Info:     routing net 'core.clk' to 5751 users
+Info: Clock router time 8.20s.
+Info: Running router2...
+Info: Setting up routing resources...
+Info: Running main router loop...
+Info:     iter=1 wires=783767 overused=47244 overuse=51126 resources=13809 overused=865 overuse=1066 archfail=NA
+Info:     iter=2 wires=813089 overused=18390 overuse=18626 resources=15077 overused=371 overuse=387 archfail=NA
+Info:     iter=3 wires=824073 overused=10934 overuse=11022 resources=16172 overused=224 overuse=236 archfail=NA
+Info:     iter=4 wires=831407 overused=7145 overuse=7185 resources=17221 overused=171 overuse=183 archfail=NA
+Info:     iter=5 wires=834559 overused=4631 overuse=4650 resources=16953 overused=127 overuse=136 archfail=NA
+Info:     iter=6 wires=837306 overused=3396 overuse=3409 resources=17188 overused=77 overuse=83 archfail=NA
+Info:     iter=7 wires=839404 overused=2456 overuse=2459 resources=17282 overused=75 overuse=85 archfail=NA
+Info:     iter=8 wires=841155 overused=1772 overuse=1777 resources=17357 overused=59 overuse=66 archfail=NA
+Info:     iter=9 wires=842163 overused=1325 overuse=1331 resources=17568 overused=44 overuse=50 archfail=NA
+Info:     iter=10 wires=842764 overused=955 overuse=956 resources=17449 overused=30 overuse=33 archfail=NA
+Info:     iter=11 wires=843270 overused=682 overuse=683 resources=17605 overused=23 overuse=30 archfail=NA
+Info:     iter=12 wires=843932 overused=617 overuse=618 resources=17576 overused=17 overuse=20 archfail=NA
+Info:     iter=13 wires=844101 overused=441 overuse=441 resources=17536 overused=12 overuse=14 archfail=NA
+Info:     iter=14 wires=844206 overused=359 overuse=359 resources=17598 overused=14 overuse=18 archfail=NA
+Info:     iter=15 wires=844475 overused=300 overuse=302 resources=17601 overused=6 overuse=7 archfail=NA
+Info:     iter=16 wires=844802 overused=264 overuse=264 resources=17626 overused=12 overuse=14 archfail=NA
+Info:     iter=17 wires=844980 overused=240 overuse=240 resources=17501 overused=11 overuse=13 archfail=NA
+Info:     iter=18 wires=845275 overused=213 overuse=213 resources=17507 overused=9 overuse=11 archfail=NA
+Info:     iter=19 wires=845584 overused=167 overuse=167 resources=17554 overused=6 overuse=6 archfail=NA
+Info:     iter=20 wires=845569 overused=172 overuse=172 resources=17539 overused=6 overuse=7 archfail=NA
+Info:     iter=21 wires=845685 overused=102 overuse=102 resources=17561 overused=4 overuse=5 archfail=NA
+Info:     iter=22 wires=845884 overused=86 overuse=86 resources=17542 overused=4 overuse=5 archfail=NA
+Info:     iter=23 wires=845835 overused=72 overuse=72 resources=17526 overused=2 overuse=2 archfail=NA
+Info:     iter=24 wires=846091 overused=52 overuse=52 resources=17567 overused=1 overuse=2 archfail=NA
+Info:     iter=25 wires=846229 overused=36 overuse=36 resources=17560 overused=2 overuse=2 archfail=NA
+Info:     iter=26 wires=846253 overused=52 overuse=52 resources=17555 overused=2 overuse=3 archfail=NA
+Info:     iter=27 wires=846271 overused=41 overuse=41 resources=17560 overused=1 overuse=1 archfail=NA
+Info:     iter=28 wires=846367 overused=36 overuse=36 resources=17560 overused=1 overuse=2 archfail=NA
+Info:     iter=29 wires=846376 overused=32 overuse=32 resources=17545 overused=1 overuse=1 archfail=NA
+Info:     iter=30 wires=846398 overused=30 overuse=30 resources=17549 overused=2 overuse=3 archfail=NA
+Info:     iter=31 wires=846481 overused=27 overuse=27 resources=17581 overused=1 overuse=1 archfail=NA
+Info:     iter=32 wires=846653 overused=17 overuse=17 resources=17583 overused=2 overuse=3 archfail=NA
+Info:     iter=33 wires=846603 overused=10 overuse=10 resources=17581 overused=1 overuse=1 archfail=NA
+Info:     iter=34 wires=846536 overused=7 overuse=7 resources=17583 overused=2 overuse=3 archfail=NA
+Info:     iter=35 wires=846528 overused=6 overuse=6 resources=17570 overused=0 overuse=0 archfail=NA
+Info:     iter=36 wires=846597 overused=9 overuse=9 resources=17577 overused=0 overuse=0 archfail=NA
+Info:     iter=37 wires=846586 overused=5 overuse=5 resources=17577 overused=0 overuse=0 archfail=NA
+Info:     iter=38 wires=846579 overused=2 overuse=2 resources=17577 overused=0 overuse=0 archfail=NA
+Info:     iter=39 wires=846585 overused=3 overuse=3 resources=17577 overused=0 overuse=0 archfail=NA
+Info:     iter=40 wires=846579 overused=2 overuse=2 resources=17577 overused=0 overuse=0 archfail=NA
+Info:     iter=41 wires=846579 overused=2 overuse=2 resources=17577 overused=0 overuse=0 archfail=NA
+Info:     iter=42 wires=846606 overused=2 overuse=2 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=43 wires=846579 overused=2 overuse=2 resources=17577 overused=0 overuse=0 archfail=NA
+Info:     iter=44 wires=846606 overused=2 overuse=2 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=45 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=46 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=47 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=48 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=49 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=50 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=51 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=52 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=53 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=54 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=55 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=56 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=57 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=58 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=59 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=60 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=61 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=62 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=63 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=64 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=65 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=66 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=67 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=68 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=69 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=70 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=71 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=72 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=73 wires=846602 overused=1 overuse=1 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=74 wires=846616 overused=3 overuse=3 resources=17565 overused=0 overuse=0 archfail=NA
+Info:     iter=75 wires=846610 overused=3 overuse=3 resources=17551 overused=0 overuse=0 archfail=NA
+Info:     iter=76 wires=846611 overused=0 overuse=0 resources=17551 overused=0 overuse=0 archfail=0
+Info: Checksum: 0xb14a2a05
+Info: Router2 time 101.03s
+
+Info: Critical path report for clock 'core.clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-skew  1.05  1.05 Net core.clk (64,48) -> (142,123)
+Info:                          Sink $auto$ff.cc:337:slice$52067.CLK_INT
+Info:                          Defined in:
+Info:                               /home/ertat/soda-benchmarks/tutorials/pytorch/hw/nn_core.v:24.23-24.26
+Info:   clk-to-q  0.59  1.64 Source $auto$ff.cc:337:slice$81558.DOUT
+Info:    routing  4.92  6.56 Net core.fk._forward_kernel_i0.Controller_i._present_state[6] (64,48) -> (78,86)
+Info:                          Sink $abc$95063$auto$blifparse.cc:397:parse_blif$96239.D0_00
+Info:                          Defined in:
+Info:                               06_gm.v:21157.13-21157.27
+Info:      logic  0.61  7.17 Source $abc$95063$auto$blifparse.cc:397:parse_blif$96239.OUT
+Info:    routing  5.24  12.41 Net $abc$95063$new_n9061 (78,86) -> (44,63)
+Info:                          Sink $abc$95063$auto$blifparse.cc:397:parse_blif$97360.D0_10
+Info:      logic  0.55  12.95 Source $abc$95063$auto$blifparse.cc:397:parse_blif$97360.OUT
+Info:    routing  3.48  16.43 Net $abc$95063$new_n10182 (44,63) -> (63,55)
+Info:                          Sink $abc$95063$auto$blifparse.cc:397:parse_blif$97362.D1_10
+Info:      logic  0.56  16.99 Source $abc$95063$auto$blifparse.cc:397:parse_blif$97362.OUT
+Info:    routing  6.16  23.15 Net core.fk._forward_kernel_i0.Controller_i.selector_MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_1_1 (63,55) -> (92,42)
+Info:                          Sink $auto$muxcover.cc:526:implement_best_cover$92857.D0_03
+Info:                          Defined in:
+Info:                               06_gm.v:20544.10-20544.63
+Info:      logic  0.47  23.63 Source $auto$muxcover.cc:526:implement_best_cover$92857.OUT1
+Info:    routing  2.58  26.21 Net core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_1_1.out1[0] (92,42) -> (72,42)
+Info:                          Sink $auto$muxcover.cc:526:implement_best_cover$92864.IN1
+Info:                          Defined in:
+Info:                               06_gm.v:3671.29-3671.33
+Info:      logic  0.52  26.73 Source $auto$muxcover.cc:526:implement_best_cover$92864.OUT1
+Info:    routing  4.44  31.16 Net core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[0] (72,42) -> (46,58)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$b_passthru_lower.IN1
+Info:                          Defined in:
+Info:                               06_gm.v:3671.29-3671.33
+Info:      logic  0.55  31.71 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$b_passthru_lower.OUT
+Info:    routing  0.00  31.71 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$b_passthru$comb1 (46,58) -> (46,58)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$b_passthru_cplines.OUT1
+Info:      logic  0.00  31.71 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$b_passthru_cplines.POUTY1
+Info:    routing  0.00  31.71 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$b_passthru_cplines$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[0]$b0_passthru (46,58) -> (46,59)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$carry_lines.PINY1
+Info:      logic  0.00  31.71 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$carry_lines.POUTY1
+Info:    routing  0.00  31.71 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$carry_lines$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[0]$b0_passthru (46,59) -> (46,60)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$multfa_cplines.PINY1
+Info:      logic  0.00  31.71 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$multfa_cplines.POUTY1
+Info:    routing  0.00  31.71 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$multfa_cplines$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[0]$f1 (46,60) -> (46,61)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$f_route_lines.PINY1
+Info:      logic  0.00  31.71 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$f_route_lines.POUTY1
+Info:    routing  0.00  31.71 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$multfa_cplines$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[0]$f0_p1 (46,61) -> (46,62)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$row0$mult_lower.PINY1
+Info:      logic  0.62  32.33 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$row0$mult_lower.COUTY1
+Info:    routing  0.00  32.33 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$row0$mult_lower$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[1]$co0 (46,62) -> (46,63)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$row1$mult_lower.CINY1
+Info:      logic  0.44  32.77 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$row1$mult_lower.COUTX
+Info:    routing  0.00  32.77 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col1$row1$mult_lower$so2 (46,63) -> (47,63)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col2$row0$mult_lower.CINX
+Info:      logic  0.58  33.35 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col2$row0$mult_lower.COUTY1
+Info:    routing  0.00  33.35 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col2$row0$mult_lower$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[3]$co2 (47,63) -> (47,64)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col2$row1$mult_lower.CINY1
+Info:      logic  0.44  33.78 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col2$row1$mult_lower.COUTX
+Info:    routing  0.00  33.78 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col2$row1$mult_lower$so2 (47,64) -> (48,64)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col3$row0$mult_lower.CINX
+Info:      logic  0.58  34.36 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col3$row0$mult_lower.COUTY1
+Info:    routing  0.00  34.36 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col3$row0$mult_lower$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[5]$co4 (48,64) -> (48,65)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col3$row1$mult_lower.CINY1
+Info:      logic  0.44  34.80 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col3$row1$mult_lower.COUTX
+Info:    routing  0.00  34.80 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col3$row1$mult_lower$so2 (48,65) -> (49,65)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col4$row0$mult_lower.CINX
+Info:      logic  0.58  35.38 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col4$row0$mult_lower.COUTY1
+Info:    routing  0.00  35.38 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col4$row0$mult_lower$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[7]$co6 (49,65) -> (49,66)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col4$row1$mult_lower.CINY1
+Info:      logic  0.44  35.81 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col4$row1$mult_lower.COUTX
+Info:    routing  0.00  35.81 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col4$row1$mult_lower$so2 (49,66) -> (50,66)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col5$row0$mult_lower.CINX
+Info:      logic  0.58  36.39 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col5$row0$mult_lower.COUTY1
+Info:    routing  0.00  36.39 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col5$row0$mult_lower$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[9]$co8 (50,66) -> (50,67)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col5$row1$mult_lower.CINY1
+Info:      logic  0.44  36.83 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col5$row1$mult_lower.COUTX
+Info:    routing  0.00  36.83 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col5$row1$mult_lower$so2 (50,67) -> (51,67)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col6$row0$mult_lower.CINX
+Info:      logic  0.58  37.41 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col6$row0$mult_lower.COUTY1
+Info:    routing  0.00  37.41 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col6$row0$mult_lower$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[11]$co10 (51,67) -> (51,68)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col6$row1$mult_lower.CINY1
+Info:      logic  0.44  37.84 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col6$row1$mult_lower.COUTX
+Info:    routing  0.00  37.84 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col6$row1$mult_lower$so2 (51,68) -> (52,68)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col7$row0$mult_lower.CINX
+Info:      logic  0.58  38.42 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col7$row0$mult_lower.COUTY1
+Info:    routing  0.00  38.42 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col7$row0$mult_lower$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[13]$co12 (52,68) -> (52,69)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col7$row1$mult_lower.CINY1
+Info:      logic  0.44  38.86 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col7$row1$mult_lower.COUTX
+Info:    routing  0.00  38.86 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col7$row1$mult_lower$so2 (52,69) -> (53,69)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col8$row0$mult_lower.CINX
+Info:      logic  0.58  39.44 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col8$row0$mult_lower.COUTY1
+Info:    routing  0.00  39.44 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col8$row0$mult_lower$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[15]$co14 (53,69) -> (53,70)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col8$row1$mult_lower.CINY1
+Info:      logic  0.44  39.87 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col8$row1$mult_lower.COUTX
+Info:    routing  0.00  39.87 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col8$row1$mult_lower$so2 (53,70) -> (54,70)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col9$row0$mult_lower.CINX
+Info:      logic  0.58  40.45 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col9$row0$mult_lower.COUTY1
+Info:    routing  0.00  40.45 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col9$row0$mult_lower$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[17]$co16 (54,70) -> (54,71)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col9$row1$mult_lower.CINY1
+Info:      logic  0.44  40.89 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col9$row1$mult_lower.COUTX
+Info:    routing  0.00  40.89 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col9$row1$mult_lower$so2 (54,71) -> (55,71)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col10$row0$mult_lower.CINX
+Info:      logic  0.58  41.47 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col10$row0$mult_lower.COUTY1
+Info:    routing  0.00  41.47 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col10$row0$mult_lower$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[19]$co18 (55,71) -> (55,72)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col10$row1$mult_lower.CINY1
+Info:      logic  0.44  41.90 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col10$row1$mult_lower.COUTX
+Info:    routing  0.00  41.90 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col10$row1$mult_lower$so2 (55,72) -> (56,72)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col11$row0$mult_lower.CINX
+Info:      logic  0.58  42.48 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col11$row0$mult_lower.COUTY1
+Info:    routing  0.00  42.48 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col11$row0$mult_lower$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[21]$co20 (56,72) -> (56,73)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col11$row1$mult_lower.CINY1
+Info:      logic  0.44  42.92 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col11$row1$mult_lower.COUTX
+Info:    routing  0.00  42.92 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col11$row1$mult_lower$so2 (56,73) -> (57,73)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col12$row0$mult_lower.CINX
+Info:      logic  0.58  43.50 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col12$row0$mult_lower.COUTY1
+Info:    routing  0.00  43.50 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col12$row0$mult_lower$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[23]$co22 (57,73) -> (57,74)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col12$row1$mult_lower.CINY1
+Info:      logic  0.44  43.93 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col12$row1$mult_lower.COUTX
+Info:    routing  0.00  43.93 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col12$row1$mult_lower$so2 (57,74) -> (58,74)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col13$row0$mult_lower.CINX
+Info:      logic  0.58  44.51 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col13$row0$mult_lower.COUTY1
+Info:    routing  0.00  44.51 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col13$row0$mult_lower$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[25]$co24 (58,74) -> (58,75)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col13$row1$mult_lower.CINY1
+Info:      logic  0.44  44.95 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col13$row1$mult_lower.COUTX
+Info:    routing  0.00  44.95 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col13$row1$mult_lower$so2 (58,75) -> (59,75)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col14$row0$mult_lower.CINX
+Info:      logic  0.58  45.53 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col14$row0$mult_lower.COUTY1
+Info:    routing  0.00  45.53 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col14$row0$mult_lower$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[27]$co26 (59,75) -> (59,76)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col14$row1$mult_lower.CINY1
+Info:      logic  0.44  45.96 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col14$row1$mult_lower.COUTX
+Info:    routing  0.00  45.96 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col14$row1$mult_lower$so2 (59,76) -> (60,76)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col15$row0$mult_lower.CINX
+Info:      logic  0.58  46.54 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col15$row0$mult_lower.COUTY1
+Info:    routing  0.00  46.54 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col15$row0$mult_lower$core.fk._forward_kernel_i0.Datapath_i.MUX_470_mult_expr_FU_32_32_32_0_353_i0_1_2_1.out1[29]$co28 (60,76) -> (60,77)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col15$row1$mult_lower.CINY1
+Info:      logic  0.44  46.98 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col15$row1$mult_lower.COUTX
+Info:    routing  0.00  46.98 Net $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col15$row1$mult_lower$so2 (60,77) -> (61,77)
+Info:                          Sink $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col16$row0$mult_lower.CINX
+Info:      logic  0.20  47.18 Source $flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_353_i0.$mul$06_gm.v:3178$469$col16$row0$mult_lower.CPOUT1
+Info:    routing  12.44  59.62 Net core.fk._forward_kernel_i0.Datapath_i.fu_forward_kernel_500072_500240.in2[30] (61,77) -> (161,129)
+Info:                          Sink $auto$alumacc.cc:548:replace_alu$41173.slice[31].addf_i.D0_02
+Info:                          Defined in:
+Info:                               06_gm.v:3259.34-3259.37
+Info:      logic  0.64  60.26 Source $auto$alumacc.cc:548:replace_alu$41173.slice[31].addf_i.OUT2
+Info:    routing  3.16  63.42 Net core.fk._forward_kernel_i0.Datapath_i.MUX_698_reg_265_0_0_0.in1[31] (161,129) -> (142,123)
+Info:                          Sink $abc$95063$auto$blifparse.cc:397:parse_blif$99775.D0_00
+Info:                          Defined in:
+Info:                               06_gm.v:3668.27-3668.30
+Info:      logic  0.55  63.97 Source $abc$95063$auto$blifparse.cc:397:parse_blif$99775.OUT
+Info:    routing  0.00  63.97 Net $abc$95063$auto$rtlil.cc:3497:MuxGate$82572 (142,123) -> (142,123)
+Info:                          Sink $auto$ff.cc:337:slice$52067.DIN
+Info:      setup  0.10  64.07 Source $auto$ff.cc:337:slice$52067.DIN
+Info: 20.60 ns logic, 43.46 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge core.clk':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source $iopadmap$top_uart.rx.Y
+Info:    routing  0.00  0.00 Net $iopadmap$top_uart.rx$conn$Y (165,79) -> (165,79)
+Info:                          Sink $iopadmap$top_uart.rx$iosel.GPIO_IN
+Info:      logic  0.38  0.38 Source $iopadmap$top_uart.rx$iosel.IN1
+Info:    routing  2.08  2.46 Net $iopadmap$rx (165,79) -> (162,65)
+Info:                          Sink $auto$ff.cc:337:slice$55057$lt.D0_10
+Info:      logic  0.61  3.07 Source $auto$ff.cc:337:slice$55057$lt.OUT
+Info:    routing  0.00  3.07 Net $auto$ff.cc:337:slice$55057$di (162,65) -> (162,65)
+Info:                          Sink $auto$ff.cc:337:slice$55057.DIN
+Info:      setup  0.10  3.17 Source $auto$ff.cc:337:slice$55057.DIN
+Info: 1.09 ns logic, 2.08 ns routing
+
+Info: Max frequency for clock 'core.clk': 15.61 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async> -> posedge core.clk: 3.17 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 31 endpoint(s)
+Info:          + represents [1,31) endpoint(s)
+Info: [ 19268,  22401) |+
+Info: [ 22401,  25534) |**+
+Info: [ 25534,  28667) |**+
+Info: [ 28667,  31800) |****+
+Info: [ 31800,  34933) |****+
+Info: [ 34933,  38066) |******+
+Info: [ 38066,  41199) |*****+
+Info: [ 41199,  44332) |***+
+Info: [ 44332,  47465) |**+
+Info: [ 47465,  50598) |*********+
+Info: [ 50598,  53731) |**************+
+Info: [ 53731,  56864) |***********+
+Info: [ 56864,  59997) |***************+
+Info: [ 59997,  63130) |********************************+
+Info: [ 63130,  66263) |*******************************************+
+Info: [ 66263,  69396) |************************************************************ 
+Info: [ 69396,  72529) |****************************************+
+Info: [ 72529,  75662) |********************************+
+Info: [ 75662,  78795) |********************+
+Info: [ 78795,  81928) |*************+
+Info: Update configuration based on routing..
+
+Info: Program finished normally.

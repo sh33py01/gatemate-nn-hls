@@ -1,0 +1,65 @@
+Info: Using uarch 'gatemate' for device 'CCGM1A1'
+Info: Using timing mode 'WORST'.
+Info: Using performance mode 'SPEED'.
+
+Info: Parsing CCF file..
+Info: Assign cell region based on attributes..
+Info: Packing constants..
+Info: Running cleanups..
+Info: Packing IOs..
+Info:     Constraining '$iopadmap$top_uart.tx' to pad 'IO_NB_A1'.
+Info:     Constraining '$iopadmap$top_uart.rx' to pad 'IO_NB_A2'.
+Info:     Constraining '$iopadmap$top_uart.led' to pad 'IO_EB_B1'.
+Info:     Constraining '$iopadmap$top_uart.clk' to pad 'IO_SB_A8'.
+Info: Insert clocking cells..
+Info: Packing PLLs..
+Info: Sort BUFGs..
+Info: Packing BUFGs..
+Info: Packing IO SELs..
+Info: Packing misc..
+Info: Packing RAMs..
+Info: Packing SERDES..
+Info: Packing multipliers...
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\__internal_expf_626_i0.\Datapath_i.\fu___internal_expf_428665_465275.$mul$06_verilog.v:9314$1202' as a 14-bit * 14-bit = 21-bit multiplier.
+Info:         Created 92 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\__internal_expf_626_i0.\Datapath_i.\fu___internal_expf_428665_464414.$mul$06_verilog.v:9314$1252' as a 38-bit * 12-bit = 35-bit multiplier.
+Info:         Created 164 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\__internal_expf_626_i0.\Datapath_i.\fu___internal_expf_428665_464336.$mul$06_verilog.v:9314$1269' as a 36-bit * 26-bit = 50-bit multiplier.
+Info:         Created 318 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\__float_mule8m23b_127nih_624_i0.\Datapath_i.\fu___float_mule8m23b_127nih_504842_505207.$mul$06_verilog.v:9314$1026' as a 28-bit * 28-bit = 48-bit multiplier.
+Info:         Created 281 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\__internal_expf_626_i0.\Datapath_i.\fu___internal_expf_428665_464483.$mul$06_verilog.v:9314$1239' as a 18-bit * 10-bit = 15-bit multiplier.
+Info:         Created 80 CPEs.
+Info: Packing ADDFs..
+Info: Packing CPEs..
+Info: Removing unused constants..
+Info:     Removed unused VCC cell.
+Info:     Removed unused GND cell.
+Info: Fix cell assigned regions..
+Info: Checksum: 0xbcc38d2d
+
+Info: Device utilisation:
+Info: 	            USR_RSTN:       0/      1     0%
+Info: 	            CPE_COMP:     247/  20480     1%
+Info: 	         CPE_CPLINES:     396/  20480     1%
+Info: 	               IOSEL:       4/    162     2%
+Info: 	                GPIO:       4/    162     2%
+Info: 	               CLKIN:       1/      1   100%
+Info: 	              GLBOUT:       1/      1   100%
+Info: 	                 PLL:       0/      4     0%
+Info: 	            CFG_CTRL:       0/      1     0%
+Info: 	              SERDES:       0/      1     0%
+Info: 	              CPE_LT:   45049/  40960   109%
+Info: 	              CPE_FF:   18541/  40960    45%
+Info: 	           CPE_RAMIO:    1062/  40960     2%
+Info: 	            RAM_HALF:      18/     64    28%
+
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 33618 cells, random placement wirelen = 4178102.
+Info:     at initial placer iter 0, wirelen = 23245
+Info:     at initial placer iter 1, wirelen = 20007
+Info:     at initial placer iter 2, wirelen = 19985
+Info:     at initial placer iter 3, wirelen = 19709
+Info: Running main analytical placer, max placement attempts per cell = 2329048.
+ERROR: Unable to find legal placement for all cells, design is probably at utilisation limit.
+0 warnings, 1 error

@@ -1,0 +1,368 @@
+Info: Using uarch 'gatemate' for device 'CCGM1A1'
+Info: Using timing mode 'WORST'.
+Info: Using performance mode 'SPEED'.
+
+Info: Parsing CCF file..
+Info: Assign cell region based on attributes..
+Info: Packing constants..
+Info: Running cleanups..
+Info: Packing IOs..
+Info:     Constraining '$iopadmap$top_jet.tx' to pad 'IO_NB_A1'.
+Info:     Constraining '$iopadmap$top_jet.rx' to pad 'IO_NB_A2'.
+Info:     Constraining '$iopadmap$top_jet.led' to pad 'IO_EB_B1'.
+Info:     Constraining '$iopadmap$top_jet.clk' to pad 'IO_SB_A8'.
+Info: Insert clocking cells..
+Info: Packing PLLs..
+Info: Sort BUFGs..
+Info: Packing BUFGs..
+Info: Packing IO SELs..
+Info: Packing misc..
+Info: Packing RAMs..
+Info: Packing SERDES..
+Info: Packing multipliers...
+Info:     Configuring '$flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i3.$mul$06_gm.v:1837$419' as a 18-bit * 18-bit = 32-bit multiplier.
+Info:         Created 136 CPEs.
+Info:     Configuring '$flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419' as a 18-bit * 18-bit = 32-bit multiplier.
+Info:         Created 136 CPEs.
+Info:     Configuring '$flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i1.$mul$06_gm.v:1837$419' as a 18-bit * 18-bit = 32-bit multiplier.
+Info:         Created 136 CPEs.
+Info:     Configuring '$flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i0.$mul$06_gm.v:1837$419' as a 18-bit * 18-bit = 32-bit multiplier.
+Info:         Created 136 CPEs.
+Info: Packing ADDFs..
+Info: Packing CPEs..
+Info: Removing unused constants..
+Info:     Removed unused VCC cell.
+Info:     Removed unused GND cell.
+Info: Fix cell assigned regions..
+Info: Checksum: 0x4c8b4032
+
+Info: Device utilisation:
+Info: 	            USR_RSTN:       0/      1     0%
+Info: 	            CPE_COMP:     180/  20480     0%
+Info: 	         CPE_CPLINES:     296/  20480     1%
+Info: 	               IOSEL:       4/    162     2%
+Info: 	                GPIO:       4/    162     2%
+Info: 	               CLKIN:       1/      1   100%
+Info: 	              GLBOUT:       1/      1   100%
+Info: 	                 PLL:       0/      4     0%
+Info: 	            CFG_CTRL:       0/      1     0%
+Info: 	              SERDES:       0/      1     0%
+Info: 	              CPE_LT:   15033/  40960    36%
+Info: 	              CPE_FF:    5213/  40960    12%
+Info: 	           CPE_RAMIO:    1205/  40960     2%
+Info: 	            RAM_HALF:      22/     64    34%
+
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 9575 cells, random placement wirelen = 1577819.
+Info:     at initial placer iter 0, wirelen = 24189
+Info:     at initial placer iter 1, wirelen = 22954
+Info:     at initial placer iter 2, wirelen = 22772
+Info:     at initial placer iter 3, wirelen = 23121
+Info: Running main analytical placer, max placement attempts per cell = 63833700.
+Info:     at iteration #1, type ALL: wirelen solved = 22680, spread = 457508, legal = 713586; time = 8.21s
+Info:     at iteration #2, type ALL: wirelen solved = 37746, spread = 303220, legal = 534661; time = 7.23s
+Info:     at iteration #3, type ALL: wirelen solved = 58850, spread = 274780, legal = 362399; time = 2.11s
+Info:     at iteration #4, type ALL: wirelen solved = 72285, spread = 239308, legal = 319731; time = 1.74s
+Info:     at iteration #5, type ALL: wirelen solved = 80629, spread = 228598, legal = 306440; time = 1.55s
+Info:     at iteration #6, type ALL: wirelen solved = 85663, spread = 225920, legal = 293914; time = 1.50s
+Info:     at iteration #7, type ALL: wirelen solved = 92435, spread = 222271, legal = 270708; time = 1.30s
+Info:     at iteration #8, type ALL: wirelen solved = 97209, spread = 216162, legal = 267187; time = 1.14s
+Info:     at iteration #9, type ALL: wirelen solved = 102940, spread = 213108, legal = 255796; time = 1.07s
+Info:     at iteration #10, type ALL: wirelen solved = 107968, spread = 219804, legal = 255805; time = 0.81s
+Info:     at iteration #11, type ALL: wirelen solved = 111234, spread = 209857, legal = 257335; time = 0.85s
+Info:     at iteration #12, type ALL: wirelen solved = 117605, spread = 198570, legal = 241352; time = 0.84s
+Info:     at iteration #13, type ALL: wirelen solved = 119979, spread = 199796, legal = 247331; time = 0.85s
+Info:     at iteration #14, type ALL: wirelen solved = 127707, spread = 194471, legal = 226269; time = 0.70s
+Info:     at iteration #15, type ALL: wirelen solved = 127943, spread = 195656, legal = 225433; time = 0.54s
+Info:     at iteration #16, type ALL: wirelen solved = 134291, spread = 216538, legal = 230128; time = 0.57s
+Info:     at iteration #17, type ALL: wirelen solved = 134781, spread = 191094, legal = 215810; time = 0.54s
+Info:     at iteration #18, type ALL: wirelen solved = 139867, spread = 196928, legal = 214509; time = 0.48s
+Info:     at iteration #19, type ALL: wirelen solved = 141037, spread = 208238, legal = 220586; time = 0.50s
+Info:     at iteration #20, type ALL: wirelen solved = 142902, spread = 199238, legal = 214083; time = 0.47s
+Info:     at iteration #21, type ALL: wirelen solved = 144458, spread = 203900, legal = 216023; time = 0.48s
+Info:     at iteration #22, type ALL: wirelen solved = 148303, spread = 209564, legal = 217649; time = 0.48s
+Info:     at iteration #23, type ALL: wirelen solved = 147887, spread = 217271, legal = 223815; time = 0.47s
+Info:     at iteration #24, type ALL: wirelen solved = 151355, spread = 214389, legal = 223396; time = 0.43s
+Info:     at iteration #25, type ALL: wirelen solved = 155090, spread = 209092, legal = 220457; time = 0.45s
+Info: HeAP Placer Time: 40.10s
+Info:   of which solving equations: 8.42s
+Info:   of which spreading cells: 2.25s
+Info:   of which strict legalisation: 25.18s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 698, wirelen = 219596
+Info:   at iteration #5: temp = 0.000000, timing cost = 402, wirelen = 183095
+Info:   at iteration #10: temp = 0.000000, timing cost = 297, wirelen = 182121
+Info:   at iteration #10: temp = 0.000000, timing cost = 253, wirelen = 179988 
+Info: SA placement time 39.72s
+
+Info: Max frequency for clock 'u.clk': 37.73 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async> -> posedge u.clk: 4.93 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 21 endpoint(s)
+Info:          + represents [1,21) endpoint(s)
+Info: [ 56832,  58089) |+
+Info: [ 58089,  59346) | 
+Info: [ 59346,  60603) |+
+Info: [ 60603,  61860) |**+
+Info: [ 61860,  63117) |+
+Info: [ 63117,  64374) |***+
+Info: [ 64374,  65631) |*****+
+Info: [ 65631,  66888) |*******+
+Info: [ 66888,  68145) |**************+
+Info: [ 68145,  69402) |****************+
+Info: [ 69402,  70659) |*****************+
+Info: [ 70659,  71916) |***********************+
+Info: [ 71916,  73173) |**************+
+Info: [ 73173,  74430) |*****************+
+Info: [ 74430,  75687) |*******************************+
+Info: [ 75687,  76944) |***********************************************+
+Info: [ 76944,  78201) |************************************************+
+Info: [ 78201,  79458) |************************************************************ 
+Info: [ 79458,  80715) |***************************+
+Info: [ 80715,  81972) |**************************+
+Info: Checksum: 0xc35c5441
+Info: Repacking RAMs..
+Info: Repacking CPEs..
+Info: Remove unused clocking cells..
+Info: Routing multipliers...
+Info: Routing clock nets...
+Info:     routing net 'u.clk' to 5224 users
+Info: Clock router time 10.19s.
+Info: Running router2...
+Info: Setting up routing resources...
+Info: Running main router loop...
+Info:     iter=1 wires=571224 overused=43128 overuse=46969 resources=14472 overused=870 overuse=1050 archfail=NA
+Info:     iter=2 wires=604263 overused=19969 overuse=20309 resources=16917 overused=393 overuse=409 archfail=NA
+Info:     iter=3 wires=617373 overused=12297 overuse=12401 resources=18117 overused=233 overuse=247 archfail=NA
+Info:     iter=4 wires=625049 overused=8023 overuse=8061 resources=18958 overused=183 overuse=194 archfail=NA
+Info:     iter=5 wires=630510 overused=5429 overuse=5448 resources=18999 overused=103 overuse=112 archfail=NA
+Info:     iter=6 wires=634921 overused=3777 overuse=3790 resources=19326 overused=84 overuse=91 archfail=NA
+Info:     iter=7 wires=638114 overused=2639 overuse=2648 resources=19507 overused=63 overuse=69 archfail=NA
+Info:     iter=8 wires=639210 overused=1842 overuse=1847 resources=19597 overused=55 overuse=59 archfail=NA
+Info:     iter=9 wires=640968 overused=1300 overuse=1301 resources=19480 overused=36 overuse=39 archfail=NA
+Info:     iter=10 wires=642730 overused=900 overuse=900 resources=19462 overused=24 overuse=25 archfail=NA
+Info:     iter=11 wires=643548 overused=701 overuse=701 resources=19471 overused=19 overuse=20 archfail=NA
+Info:     iter=12 wires=644199 overused=474 overuse=474 resources=19528 overused=16 overuse=17 archfail=NA
+Info:     iter=13 wires=644530 overused=358 overuse=358 resources=19512 overused=13 overuse=14 archfail=NA
+Info:     iter=14 wires=645355 overused=304 overuse=304 resources=19690 overused=9 overuse=9 archfail=NA
+Info:     iter=15 wires=645420 overused=190 overuse=190 resources=19639 overused=8 overuse=8 archfail=NA
+Info:     iter=16 wires=645959 overused=140 overuse=140 resources=19647 overused=5 overuse=5 archfail=NA
+Info:     iter=17 wires=646152 overused=119 overuse=119 resources=19687 overused=2 overuse=2 archfail=NA
+Info:     iter=18 wires=646374 overused=71 overuse=71 resources=19655 overused=1 overuse=1 archfail=NA
+Info:     iter=19 wires=646366 overused=65 overuse=65 resources=19653 overused=1 overuse=1 archfail=NA
+Info:     iter=20 wires=646618 overused=55 overuse=55 resources=19679 overused=0 overuse=0 archfail=NA
+Info:     iter=21 wires=646571 overused=57 overuse=57 resources=19663 overused=0 overuse=0 archfail=NA
+Info:     iter=22 wires=646565 overused=39 overuse=39 resources=19662 overused=0 overuse=0 archfail=NA
+Info:     iter=23 wires=646645 overused=44 overuse=44 resources=19663 overused=0 overuse=0 archfail=NA
+Info:     iter=24 wires=646619 overused=26 overuse=26 resources=19662 overused=0 overuse=0 archfail=NA
+Info:     iter=25 wires=646625 overused=32 overuse=32 resources=19649 overused=0 overuse=0 archfail=NA
+Info:     iter=26 wires=646693 overused=22 overuse=22 resources=19654 overused=0 overuse=0 archfail=NA
+Info:     iter=27 wires=646724 overused=16 overuse=16 resources=19668 overused=0 overuse=0 archfail=NA
+Info:     iter=28 wires=646761 overused=16 overuse=16 resources=19647 overused=0 overuse=0 archfail=NA
+Info:     iter=29 wires=646776 overused=18 overuse=18 resources=19664 overused=0 overuse=0 archfail=NA
+Info:     iter=30 wires=646764 overused=14 overuse=14 resources=19689 overused=1 overuse=1 archfail=NA
+Info:     iter=31 wires=646752 overused=15 overuse=15 resources=19676 overused=0 overuse=0 archfail=NA
+Info:     iter=32 wires=646748 overused=12 overuse=12 resources=19676 overused=0 overuse=0 archfail=NA
+Info:     iter=33 wires=646785 overused=20 overuse=20 resources=19676 overused=0 overuse=0 archfail=NA
+Info:     iter=34 wires=646783 overused=15 overuse=15 resources=19676 overused=0 overuse=0 archfail=NA
+Info:     iter=35 wires=646896 overused=15 overuse=15 resources=19712 overused=1 overuse=1 archfail=NA
+Info:     iter=36 wires=646887 overused=10 overuse=10 resources=19686 overused=0 overuse=0 archfail=NA
+Info:     iter=37 wires=646892 overused=7 overuse=7 resources=19686 overused=0 overuse=0 archfail=NA
+Info:     iter=38 wires=646892 overused=7 overuse=7 resources=19686 overused=0 overuse=0 archfail=NA
+Info:     iter=39 wires=646900 overused=10 overuse=10 resources=19686 overused=0 overuse=0 archfail=NA
+Info:     iter=40 wires=646942 overused=9 overuse=9 resources=19680 overused=0 overuse=0 archfail=NA
+Info:     iter=41 wires=646892 overused=7 overuse=7 resources=19686 overused=0 overuse=0 archfail=NA
+Info:     iter=42 wires=646926 overused=13 overuse=13 resources=19680 overused=0 overuse=0 archfail=NA
+Info:     iter=43 wires=646955 overused=8 overuse=8 resources=19686 overused=0 overuse=0 archfail=NA
+Info:     iter=44 wires=646941 overused=9 overuse=9 resources=19686 overused=0 overuse=0 archfail=NA
+Info:     iter=45 wires=646946 overused=7 overuse=7 resources=19686 overused=0 overuse=0 archfail=NA
+Info:     iter=46 wires=646946 overused=7 overuse=7 resources=19686 overused=0 overuse=0 archfail=NA
+Info:     iter=47 wires=646946 overused=7 overuse=7 resources=19686 overused=0 overuse=0 archfail=NA
+Info:     iter=48 wires=646975 overused=12 overuse=12 resources=19676 overused=0 overuse=0 archfail=NA
+Info:     iter=49 wires=646939 overused=10 overuse=10 resources=19676 overused=0 overuse=0 archfail=NA
+Info:     iter=50 wires=647007 overused=12 overuse=12 resources=19670 overused=0 overuse=0 archfail=NA
+Info:     iter=51 wires=647043 overused=4 overuse=4 resources=19670 overused=0 overuse=0 archfail=NA
+Info:     iter=52 wires=647013 overused=2 overuse=2 resources=19670 overused=0 overuse=0 archfail=NA
+Info:     iter=53 wires=647035 overused=5 overuse=5 resources=19670 overused=0 overuse=0 archfail=NA
+Info:     iter=54 wires=647041 overused=2 overuse=2 resources=19670 overused=0 overuse=0 archfail=NA
+Info:     iter=55 wires=647049 overused=3 overuse=3 resources=19670 overused=0 overuse=0 archfail=NA
+Info:     iter=56 wires=647149 overused=4 overuse=4 resources=19696 overused=1 overuse=1 archfail=NA
+Info:     iter=57 wires=647123 overused=0 overuse=0 resources=19661 overused=0 overuse=0 archfail=0
+Info: Checksum: 0xc4e6db7e
+Info: Router2 time 93.97s
+
+Info: Critical path report for clock 'u.clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-skew  1.07  1.07 Net u.clk (61,56) -> (108,103)
+Info:                          Sink $auto$ff.cc:337:slice$37424.CLK_INT
+Info:                          Defined in:
+Info:                               /home/ertat/soda-benchmarks/tutorials/pytorch/hw/top_uart.v:20.17-20.20
+Info:   clk-to-q  0.59  1.66 Source $auto$ff.cc:337:slice$65928.DOUT
+Info:    routing  4.29  5.95 Net u.core.fk.k._jet_top_i0.Controller_i._present_state[5] (61,56) -> (65,81)
+Info:                          Sink $abc$78150$auto$blifparse.cc:397:parse_blif$79850.D1_10
+Info:                          Defined in:
+Info:                               06_gm.v:17483.13-17483.27
+Info:      logic  0.56  6.51 Source $abc$78150$auto$blifparse.cc:397:parse_blif$79850.OUT
+Info:    routing  5.05  11.56 Net $abc$78150$new_n9148 (65,81) -> (101,82)
+Info:                          Sink $abc$78150$auto$blifparse.cc:397:parse_blif$79854.D1_10
+Info:      logic  0.47  12.04 Source $abc$78150$auto$blifparse.cc:397:parse_blif$79854.OUT
+Info:    routing  6.00  18.04 Net u.core.fk.k._jet_top_i0.Controller_i.selector_MUX_579_mult_expr_FU_16_16_16_0_504_i0_0_0_5 (101,82) -> (60,69)
+Info:                          Sink $auto$gatemate_foldinv.cc:169:fold_output_inverters$90300.D0_00
+Info:                          Defined in:
+Info:                               06_gm.v:16856.10-16856.63
+Info:      logic  0.61  18.65 Source $auto$gatemate_foldinv.cc:169:fold_output_inverters$90300.OUT
+Info:    routing  9.44  28.09 Net $abc$78150$auto$muxcover.cc:188:prepare_decode_mux$72492 (60,69) -> (87,115)
+Info:                          Sink $auto$muxcover.cc:526:implement_best_cover$74949.D0_02
+Info:      logic  0.55  28.64 Source $auto$muxcover.cc:526:implement_best_cover$74949.OUT1
+Info:    routing  1.18  29.82 Net u.core.fk.k._jet_top_i0.Datapath_i.MUX_583_mult_expr_FU_16_16_16_0_504_i2_0_1_2.out1[7] (87,115) -> (85,115)
+Info:                          Sink $abc$78150$auto$blifparse.cc:397:parse_blif$81766.D0_00
+Info:                          Defined in:
+Info:                               06_gm.v:2188.29-2188.33
+Info:      logic  0.61  30.43 Source $abc$78150$auto$blifparse.cc:397:parse_blif$81766.OUT
+Info:    routing  1.17  31.60 Net u.core.fk.k._jet_top_i0.Datapath_i.MUX_583_mult_expr_FU_16_16_16_0_504_i2_0_2_1.out1[7] (85,115) -> (84,115)
+Info:                          Sink $auto$muxcover.cc:526:implement_best_cover$74958.IN1
+Info:                          Defined in:
+Info:                               06_gm.v:2188.29-2188.33
+Info:      logic  0.52  32.12 Source $auto$muxcover.cc:526:implement_best_cover$74958.OUT1
+Info:    routing  6.06  38.18 Net u.core.fk.k._jet_top_i0.Datapath_i.MUX_583_mult_expr_FU_16_16_16_0_504_i2_0_3_1.out1[7] (84,115) -> (92,57)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col0$row3$a_passthru_upper.IN1
+Info:                          Defined in:
+Info:                               06_gm.v:2188.29-2188.33
+Info:      logic  0.61  38.79 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col0$row3$a_passthru_upper.OUT
+Info:    routing  2.43  41.22 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col0$row3$a_passthru_upper$u.core.fk.k._jet_top_i0.Datapath_i.MUX_583_mult_expr_FU_16_16_16_0_504_i2_0_3_1.out1[7]$a7_passthru (92,57) -> (93,58)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col1$row4$mult_lower.IN8
+Info:      logic  0.47  41.69 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col1$row4$mult_lower.COUTX
+Info:    routing  0.00  41.69 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col1$row4$mult_lower$so2 (93,58) -> (94,58)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col2$row3$mult_lower.CINX
+Info:      logic  0.58  42.27 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col2$row3$mult_lower.COUTY1
+Info:    routing  0.00  42.27 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col2$row3$mult_lower$u.core.fk.k._jet_top_i0.Datapath_i.MUX_584_mult_expr_FU_16_16_16_0_504_i2_1_3_1.out1[3]$co2 (94,58) -> (94,59)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col2$row4$mult_lower.CINY1
+Info:      logic  0.44  42.71 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col2$row4$mult_lower.COUTX
+Info:    routing  0.00  42.71 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col2$row4$mult_lower$so2 (94,59) -> (95,59)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col3$row3$mult_lower.CINX
+Info:      logic  0.58  43.28 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col3$row3$mult_lower.COUTY1
+Info:    routing  0.00  43.28 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col3$row3$mult_lower$u.core.fk.k._jet_top_i0.Datapath_i.MUX_584_mult_expr_FU_16_16_16_0_504_i2_1_3_1.out1[5]$co4 (95,59) -> (95,60)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col3$row4$mult_lower.CINY1
+Info:      logic  0.44  43.72 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col3$row4$mult_lower.COUTX
+Info:    routing  0.00  43.72 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col3$row4$mult_lower$so2 (95,60) -> (96,60)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col4$row3$mult_lower.CINX
+Info:      logic  0.58  44.30 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col4$row3$mult_lower.COUTY1
+Info:    routing  0.00  44.30 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col4$row3$mult_lower$u.core.fk.k._jet_top_i0.Datapath_i.MUX_584_mult_expr_FU_16_16_16_0_504_i2_1_3_1.out1[7]$co6 (96,60) -> (96,61)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col4$row4$mult_lower.CINY1
+Info:      logic  0.44  44.74 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col4$row4$mult_lower.COUTX
+Info:    routing  0.00  44.74 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col4$row4$mult_lower$so2 (96,61) -> (97,61)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col5$row3$mult_lower.CINX
+Info:      logic  0.58  45.31 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col5$row3$mult_lower.COUTY1
+Info:    routing  0.00  45.31 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col5$row3$mult_lower$u.core.fk.k._jet_top_i0.Datapath_i.MUX_584_mult_expr_FU_16_16_16_0_504_i2_1_3_1.out1[9]$co8 (97,61) -> (97,62)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col5$row4$mult_lower.CINY1
+Info:      logic  0.44  45.75 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col5$row4$mult_lower.COUTX
+Info:    routing  0.00  45.75 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col5$row4$mult_lower$so2 (97,62) -> (98,62)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col6$row3$mult_lower.CINX
+Info:      logic  0.58  46.33 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col6$row3$mult_lower.COUTY1
+Info:    routing  0.00  46.33 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col6$row3$mult_lower$u.core.fk.k._jet_top_i0.Datapath_i.MUX_584_mult_expr_FU_16_16_16_0_504_i2_1_3_1.out1[11]$co10 (98,62) -> (98,63)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col6$row4$mult_lower.CINY1
+Info:      logic  0.44  46.77 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col6$row4$mult_lower.COUTX
+Info:    routing  0.00  46.77 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col6$row4$mult_lower$so2 (98,63) -> (99,63)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col7$row3$mult_lower.CINX
+Info:      logic  0.58  47.35 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col7$row3$mult_lower.COUTY1
+Info:    routing  0.00  47.35 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col7$row3$mult_lower$u.core.fk.k._jet_top_i0.Datapath_i.MUX_584_mult_expr_FU_16_16_16_0_504_i2_1_3_1.out1[13]$co12 (99,63) -> (99,64)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col7$row4$mult_lower.CINY1
+Info:      logic  0.46  47.81 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col7$row4$mult_lower.COUTY2
+Info:    routing  0.00  47.81 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col7$row4$mult_lower$u.core.fk.k._jet_top_i0.Datapath_i.MUX_584_mult_expr_FU_16_16_16_0_504_i2_1_3_1.out1[13]$co13 (99,64) -> (99,65)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col7$row5$mult_lower.CINY2
+Info:      logic  0.22  48.02 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col7$row5$mult_lower.COUTX
+Info:    routing  0.00  48.02 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col7$row5$mult_lower$so2 (99,65) -> (100,65)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col8$row4$mult_lower.CINX
+Info:      logic  0.58  48.60 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col8$row4$mult_lower.COUTY1
+Info:    routing  0.00  48.60 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col8$row4$mult_lower$u.core.fk.k._jet_top_i0.Datapath_i.MUX_584_mult_expr_FU_16_16_16_0_504_i2_1_3_1.out1[15]$co14 (100,65) -> (100,66)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col8$row5$mult_lower.CINY1
+Info:      logic  0.46  49.06 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col8$row5$mult_lower.COUTY2
+Info:    routing  0.00  49.06 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col8$row5$mult_lower$u.core.fk.k._jet_top_i0.Datapath_i.MUX_584_mult_expr_FU_16_16_16_0_504_i2_1_3_1.out1[15]$co15 (100,66) -> (100,67)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col8$row6$mult_lower.CINY2
+Info:      logic  0.22  49.28 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col8$row6$mult_lower.COUTX
+Info:    routing  0.00  49.28 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col8$row6$mult_lower$so2 (100,67) -> (101,67)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col9$row5$mult_lower.CINX
+Info:      logic  0.58  49.86 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col9$row5$mult_lower.COUTY1
+Info:    routing  0.00  49.86 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col9$row5$mult_lower$u.core.fk.k._jet_top_i0.Datapath_i.MUX_584_mult_expr_FU_16_16_16_0_504_i2_1_3_1.out1[15]$co16 (101,67) -> (101,68)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col9$row6$mult_lower.CINY1
+Info:      logic  0.46  50.32 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col9$row6$mult_lower.COUTY2
+Info:    routing  0.00  50.32 Net $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col9$row6$mult_lower$u.core.fk.k._jet_top_i0.Datapath_i.MUX_584_mult_expr_FU_16_16_16_0_504_i2_1_3_1.out1[15]$co17 (101,68) -> (101,69)
+Info:                          Sink $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col9$row7$mult_lower.CINY2
+Info:      logic  0.20  50.52 Source $flatten\u.\core.\fk.\k.\_jet_top_i0.\Datapath_i.\mult_expr_FU_16_16_16_0_504_i2.$mul$06_gm.v:1837$419$col9$row7$mult_lower.CPOUT1
+Info:    routing  5.02  55.54 Net u.core.fk.k._jet_top_i0.Datapath_i.fu_jet_top_428532_428573.in1[30] (101,69) -> (89,106)
+Info:                          Sink $abc$78150$auto$blifparse.cc:397:parse_blif$83408.D0_00
+Info:                          Defined in:
+Info:                               06_gm.v:1591.34-1591.37
+Info:      logic  0.61  56.15 Source $abc$78150$auto$blifparse.cc:397:parse_blif$83408.OUT
+Info:    routing  1.35  57.50 Net $abc$78150$new_n12706 (89,106) -> (89,106)
+Info:                          Sink $abc$78150$auto$blifparse.cc:397:parse_blif$83409.D0_01
+Info:      logic  0.47  57.97 Source $abc$78150$auto$blifparse.cc:397:parse_blif$83409.OUT
+Info:    routing  3.19  61.17 Net $auto$maccmap.cc:114:fulladd$35631.X[30] (89,106) -> (88,70)
+Info:                          Sink $auto$maccmap.cc:240:synth$35632.slice[31].addf_i.D0_01
+Info:                          Defined in:
+Info:                               /home/ertat/oss-cad-suite-new/lib/../share/yosys/techmap.v:200.21-200.22
+Info:      logic  0.55  61.72 Source $auto$maccmap.cc:240:synth$35632.slice[31].addf_i.COUTY1
+Info:    routing  0.00  61.72 Net $auto$maccmap.cc:240:synth$35632.CO[31] (88,70) -> (88,71)
+Info:                          Sink $auto$maccmap.cc:240:synth$35632.slice[33].addf_i.CINY1
+Info:                          Defined in:
+Info:                               /home/ertat/oss-cad-suite-new/lib/../share/yosys/gatemate/arith_map.v:37.23-37.25
+Info:      logic  0.51  62.23 Source $auto$maccmap.cc:240:synth$35632.slice[33].addf_i.OUT1
+Info:    routing  5.04  67.28 Net u.core.fk.k._jet_top_i0.Datapath_i.fu_jet_top_428532_428733.out1[32] (88,71) -> (108,103)
+Info:                          Sink $auto$ff.cc:337:slice$37424$lt.D0_10
+Info:                          Defined in:
+Info:                               06_gm.v:1921.36-1921.40
+Info:      logic  0.55  67.82 Source $auto$ff.cc:337:slice$37424$lt.OUT
+Info:    routing  0.00  67.82 Net $auto$ff.cc:337:slice$37424$di (108,103) -> (108,103)
+Info:                          Sink $auto$ff.cc:337:slice$37424.DIN
+Info:      setup  0.10  67.92 Source $auto$ff.cc:337:slice$37424.DIN
+Info: 16.61 ns logic, 51.31 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge u.clk':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source $iopadmap$top_jet.rx.Y
+Info:    routing  0.00  0.00 Net $iopadmap$top_jet.rx$conn$Y (165,79) -> (165,79)
+Info:                          Sink $iopadmap$top_jet.rx$iosel.GPIO_IN
+Info:      logic  0.38  0.38 Source $iopadmap$top_jet.rx$iosel.IN1
+Info:    routing  4.12  4.50 Net u.rx (165,79) -> (142,66)
+Info:                          Sink $auto$ff.cc:337:slice$53143$lt.D0_10
+Info:                          Defined in:
+Info:                               /home/ertat/soda-benchmarks/tutorials/pytorch/hw/top_uart.v:21.17-21.19
+Info:      logic  0.55  5.05 Source $auto$ff.cc:337:slice$53143$lt.OUT
+Info:    routing  0.00  5.05 Net $auto$ff.cc:337:slice$53143$di (142,66) -> (142,66)
+Info:                          Sink $auto$ff.cc:337:slice$53143.DIN
+Info:      setup  0.10  5.15 Source $auto$ff.cc:337:slice$53143.DIN
+Info: 1.03 ns logic, 4.12 ns routing
+
+Info: Max frequency for clock 'u.clk': 14.72 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async> -> posedge u.clk: 5.15 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 29 endpoint(s)
+Info:          + represents [1,29) endpoint(s)
+Info: [ 15409,  18751) |+
+Info: [ 18751,  22093) |*+
+Info: [ 22093,  25435) |**+
+Info: [ 25435,  28777) |******+
+Info: [ 28777,  32119) |*******+
+Info: [ 32119,  35461) |*****+
+Info: [ 35461,  38803) |****+
+Info: [ 38803,  42145) |****+
+Info: [ 42145,  45487) |**********+
+Info: [ 45487,  48829) |+
+Info: [ 48829,  52171) |+
+Info: [ 52171,  55513) |**+
+Info: [ 55513,  58855) |******************+
+Info: [ 58855,  62197) |***************+
+Info: [ 62197,  65539) |****************************+
+Info: [ 65539,  68881) |************************************************************ 
+Info: [ 68881,  72223) |*********************************************+
+Info: [ 72223,  75565) |*******************************+
+Info: [ 75565,  78907) |*******************************+
+Info: [ 78907,  82249) |*************+
+Info: Update configuration based on routing..
+
+Info: Program finished normally.

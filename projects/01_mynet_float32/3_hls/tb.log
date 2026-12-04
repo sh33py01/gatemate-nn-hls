@@ -1,0 +1,9 @@
+[ones] out0=3f076824 out1=3ef12fb6 cycles=62976 bad_addr=0
+[ones] PASS
+[zeros] out0=3f19e2f5 out1=3ecc3a17 cycles=62976 bad_addr=0
+[zeros] PASS
+OVERALL: PASS
+- ../../../hw/tb_nn_core.v:62: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.053 devel
+- Verilator: $finish at 1ms; walltime 0.193 s; speed 6.577 ms/s
+- Verilator: cpu 0.178 s on 1 threads; allocated 4 MB

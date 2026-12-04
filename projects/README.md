@@ -1,7 +1,7 @@
 # One folder per compilation of the full flow
 
 Each folder is one complete compilation: Python model → MLIR → Bambu (HLS) → Verilog → GateMate board build,
-with the same layout everywhere (`1_python`, `2_mlir`, `3_hls`, `4_verilog`, `5_board`) so that two versions can be
+with the same layout everywhere (`1_python`, `2_mlir`, `3_hls`, `4_verilog`, `5_board`; the fixed-point jet tagger has no `2_mlir`, its Bambu input is C) so that two versions can be
 compared file by file. The flow scripts that produce them are in `../flow/`; runs that are not part of this
 comparison are in `../archive/`. Detailed discussion and caveats: `../results/quantization_phaseA.md`.
 

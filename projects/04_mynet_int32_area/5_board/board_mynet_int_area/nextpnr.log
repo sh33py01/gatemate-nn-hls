@@ -1,0 +1,367 @@
+Info: Using uarch 'gatemate' for device 'CCGM1A1'
+Info: Using timing mode 'WORST'.
+Info: Using performance mode 'SPEED'.
+
+Info: Parsing CCF file..
+Info: Assign cell region based on attributes..
+Info: Packing constants..
+Info: Running cleanups..
+Info: Packing IOs..
+Info:     Constraining '$iopadmap$top_uart.tx' to pad 'IO_NB_A1'.
+Info:     Constraining '$iopadmap$top_uart.rx' to pad 'IO_NB_A2'.
+Info:     Constraining '$iopadmap$top_uart.led' to pad 'IO_EB_B1'.
+Info:     Constraining '$iopadmap$top_uart.clk' to pad 'IO_SB_A8'.
+Info: Insert clocking cells..
+Info: Packing PLLs..
+Info: Sort BUFGs..
+Info: Packing BUFGs..
+Info: Packing IO SELs..
+Info: Packing misc..
+Info: Packing RAMs..
+Info: Packing SERDES..
+Info: Packing multipliers...
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_32_32_32_0_202_i0.$mul$06_gm.v:3178$432' as a 34-bit * 34-bit = 64-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$38562' as register for P[0] at (17, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$38563' as register for P[1] at (17, 4).
+Info:         Constrained '$auto$ff.cc:337:slice$38564' as register for P[2] at (17, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$38565' as register for P[3] at (17, 5).
+Info:         Constrained '$auto$ff.cc:337:slice$38566' as register for P[4] at (17, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$38567' as register for P[5] at (17, 6).
+Info:         Constrained '$auto$ff.cc:337:slice$38568' as register for P[6] at (17, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$38569' as register for P[7] at (17, 7).
+Info:         Constrained '$auto$ff.cc:337:slice$38570' as register for P[8] at (17, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$38571' as register for P[9] at (17, 8).
+Info:         Constrained '$auto$ff.cc:337:slice$38572' as register for P[10] at (17, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$38573' as register for P[11] at (17, 9).
+Info:         Constrained '$auto$ff.cc:337:slice$38574' as register for P[12] at (17, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$38575' as register for P[13] at (17, 10).
+Info:         Constrained '$auto$ff.cc:337:slice$38576' as register for P[14] at (17, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$38577' as register for P[15] at (17, 11).
+Info:         Constrained '$auto$ff.cc:337:slice$38578' as register for P[16] at (17, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$38579' as register for P[17] at (17, 12).
+Info:         Constrained '$auto$ff.cc:337:slice$38580' as register for P[18] at (17, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$38581' as register for P[19] at (17, 13).
+Info:         Constrained '$auto$ff.cc:337:slice$38582' as register for P[20] at (17, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$38583' as register for P[21] at (17, 14).
+Info:         Constrained '$auto$ff.cc:337:slice$38584' as register for P[22] at (17, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$38585' as register for P[23] at (17, 15).
+Info:         Constrained '$auto$ff.cc:337:slice$38586' as register for P[24] at (17, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$38587' as register for P[25] at (17, 16).
+Info:         Constrained '$auto$ff.cc:337:slice$38588' as register for P[26] at (17, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$38589' as register for P[27] at (17, 17).
+Info:         Constrained '$auto$ff.cc:337:slice$38590' as register for P[28] at (17, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$38591' as register for P[29] at (17, 18).
+Info:         Constrained '$auto$ff.cc:337:slice$38592' as register for P[30] at (17, 19).
+Info:         Constrained '$auto$ff.cc:337:slice$38593' as register for P[31] at (17, 19).
+Info:         Constrained '$auto$ff.cc:337:slice$38594' as register for P[32] at (17, 20).
+Info:         Constrained '$auto$ff.cc:337:slice$38595' as register for P[33] at (17, 20).
+Info:         Constrained '$auto$ff.cc:337:slice$38596' as register for P[34] at (17, 21).
+Info:         Constrained '$auto$ff.cc:337:slice$38597' as register for P[35] at (17, 21).
+Info:         Constrained '$auto$ff.cc:337:slice$38598' as register for P[36] at (17, 22).
+Info:         Constrained '$auto$ff.cc:337:slice$38599' as register for P[37] at (17, 22).
+Info:         Constrained '$auto$ff.cc:337:slice$38600' as register for P[38] at (17, 23).
+Info:         Constrained '$auto$ff.cc:337:slice$38601' as register for P[39] at (17, 23).
+Info:         Constrained '$auto$ff.cc:337:slice$38602' as register for P[40] at (17, 24).
+Info:         Constrained '$auto$ff.cc:337:slice$38603' as register for P[41] at (17, 24).
+Info:         Constrained '$auto$ff.cc:337:slice$38604' as register for P[42] at (17, 25).
+Info:         Constrained '$auto$ff.cc:337:slice$38605' as register for P[43] at (17, 25).
+Info:         Constrained '$auto$ff.cc:337:slice$38606' as register for P[44] at (17, 26).
+Info:         Constrained '$auto$ff.cc:337:slice$38607' as register for P[45] at (17, 26).
+Info:         Constrained '$auto$ff.cc:337:slice$38608' as register for P[46] at (17, 27).
+Info:         Constrained '$auto$ff.cc:337:slice$38609' as register for P[47] at (17, 27).
+Info:         Constrained '$auto$ff.cc:337:slice$38610' as register for P[48] at (17, 28).
+Info:         Constrained '$auto$ff.cc:337:slice$38611' as register for P[49] at (17, 28).
+Info:         Constrained '$auto$ff.cc:337:slice$38612' as register for P[50] at (17, 29).
+Info:         Constrained '$auto$ff.cc:337:slice$38613' as register for P[51] at (17, 29).
+Info:         Constrained '$auto$ff.cc:337:slice$38614' as register for P[52] at (17, 30).
+Info:         Constrained '$auto$ff.cc:337:slice$38615' as register for P[53] at (17, 30).
+Info:         Constrained '$auto$ff.cc:337:slice$38616' as register for P[54] at (17, 31).
+Info:         Constrained '$auto$ff.cc:337:slice$38617' as register for P[55] at (17, 31).
+Info:         Constrained '$auto$ff.cc:337:slice$38618' as register for P[56] at (17, 32).
+Info:         Constrained '$auto$ff.cc:337:slice$38619' as register for P[57] at (17, 32).
+Info:         Constrained '$auto$ff.cc:337:slice$38620' as register for P[58] at (17, 33).
+Info:         Constrained '$auto$ff.cc:337:slice$38621' as register for P[59] at (17, 33).
+Info:         Constrained '$auto$ff.cc:337:slice$38622' as register for P[60] at (17, 34).
+Info:         Constrained '$auto$ff.cc:337:slice$38623' as register for P[61] at (17, 34).
+Info:         Constrained '$auto$ff.cc:337:slice$38624' as register for P[62] at (17, 35).
+Info:         Constrained '$auto$ff.cc:337:slice$38625' as register for P[63] at (17, 35).
+Info:         Created 392 CPEs.
+Info: Packing ADDFs..
+Info: Packing CPEs..
+Info: Removing unused constants..
+Info:     Removed unused VCC cell.
+Info:     Removed unused GND cell.
+Info: Fix cell assigned regions..
+Info: Checksum: 0x52d9658e
+
+Info: Device utilisation:
+Info: 	            USR_RSTN:       0/      1     0%
+Info: 	            CPE_COMP:      85/  20480     0%
+Info: 	         CPE_CPLINES:     184/  20480     0%
+Info: 	               IOSEL:       4/    162     2%
+Info: 	                GPIO:       4/    162     2%
+Info: 	               CLKIN:       1/      1   100%
+Info: 	              GLBOUT:       1/      1   100%
+Info: 	                 PLL:       0/      4     0%
+Info: 	            CFG_CTRL:       0/      1     0%
+Info: 	              SERDES:       0/      1     0%
+Info: 	              CPE_LT:   10577/  40960    25%
+Info: 	              CPE_FF:    3561/  40960     8%
+Info: 	           CPE_RAMIO:    1093/  40960     2%
+Info: 	            RAM_HALF:      17/     64    26%
+
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 5965 cells, random placement wirelen = 1002034.
+Info:     at initial placer iter 0, wirelen = 15984
+Info:     at initial placer iter 1, wirelen = 13782
+Info:     at initial placer iter 2, wirelen = 13787
+Info:     at initial placer iter 3, wirelen = 13068
+Info: Running main analytical placer, max placement attempts per cell = 30674028.
+Info:     at iteration #1, type ALL: wirelen solved = 12961, spread = 268361, legal = 351180; time = 1.83s
+Info:     at iteration #2, type ALL: wirelen solved = 22430, spread = 174691, legal = 253174; time = 0.96s
+Info:     at iteration #3, type ALL: wirelen solved = 31909, spread = 169744, legal = 219504; time = 0.89s
+Info:     at iteration #4, type ALL: wirelen solved = 37606, spread = 159381, legal = 206313; time = 0.87s
+Info:     at iteration #5, type ALL: wirelen solved = 42228, spread = 147488, legal = 191378; time = 0.83s
+Info:     at iteration #6, type ALL: wirelen solved = 46914, spread = 144844, legal = 175978; time = 0.51s
+Info:     at iteration #7, type ALL: wirelen solved = 51194, spread = 135402, legal = 153603; time = 0.40s
+Info:     at iteration #8, type ALL: wirelen solved = 53527, spread = 125620, legal = 152422; time = 0.35s
+Info:     at iteration #9, type ALL: wirelen solved = 56090, spread = 135755, legal = 147336; time = 0.28s
+Info:     at iteration #10, type ALL: wirelen solved = 57687, spread = 124092, legal = 147923; time = 0.30s
+Info:     at iteration #11, type ALL: wirelen solved = 60477, spread = 131578, legal = 144416; time = 0.27s
+Info:     at iteration #12, type ALL: wirelen solved = 63186, spread = 132801, legal = 143955; time = 0.25s
+Info:     at iteration #13, type ALL: wirelen solved = 66972, spread = 123108, legal = 135880; time = 0.24s
+Info:     at iteration #14, type ALL: wirelen solved = 67411, spread = 130034, legal = 131712; time = 0.24s
+Info:     at iteration #15, type ALL: wirelen solved = 70724, spread = 119186, legal = 124633; time = 0.22s
+Info:     at iteration #16, type ALL: wirelen solved = 74554, spread = 134059, legal = 142048; time = 0.23s
+Info:     at iteration #17, type ALL: wirelen solved = 76986, spread = 134596, legal = 136820; time = 0.21s
+Info:     at iteration #18, type ALL: wirelen solved = 80178, spread = 126957, legal = 132342; time = 0.24s
+Info:     at iteration #19, type ALL: wirelen solved = 82388, spread = 128345, legal = 133085; time = 0.21s
+Info:     at iteration #20, type ALL: wirelen solved = 84934, spread = 140710, legal = 143145; time = 0.22s
+Info: HeAP Placer Time: 11.78s
+Info:   of which solving equations: 3.64s
+Info:   of which spreading cells: 0.79s
+Info:   of which strict legalisation: 5.49s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 861, wirelen = 132078
+Info:   at iteration #5: temp = 0.000000, timing cost = 708, wirelen = 110236
+Info:   at iteration #6: temp = 0.000000, timing cost = 901, wirelen = 114397 
+Info: SA placement time 10.88s
+
+Info: Max frequency for clock 'core.clk': 35.67 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async> -> posedge core.clk: 3.13 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 12 endpoint(s)
+Info:          + represents [1,12) endpoint(s)
+Info: [ 55300,  56634) |+
+Info: [ 56634,  57968) |*+
+Info: [ 57968,  59302) |**+
+Info: [ 59302,  60636) |****+
+Info: [ 60636,  61970) |****+
+Info: [ 61970,  63304) |***+
+Info: [ 63304,  64638) |******+
+Info: [ 64638,  65972) |****************+
+Info: [ 65972,  67306) |*****************+
+Info: [ 67306,  68640) |********************+
+Info: [ 68640,  69974) |*****************+
+Info: [ 69974,  71308) |****************+
+Info: [ 71308,  72642) |************************+
+Info: [ 72642,  73976) |**************************+
+Info: [ 73976,  75310) |************************************************************ 
+Info: [ 75310,  76644) |*********************************************************+
+Info: [ 76644,  77978) |********************************************************+
+Info: [ 77978,  79312) |******************************************+
+Info: [ 79312,  80646) |*********************************************************+
+Info: [ 80646,  81980) |********************************************+
+Info: Checksum: 0x472a2a97
+Info: Repacking RAMs..
+Info: Repacking CPEs..
+Info: Remove unused clocking cells..
+Info: Routing multipliers...
+Info: Routing clock nets...
+Info:     routing net 'core.clk' to 3571 users
+Info: Clock router time 7.08s.
+Info: Running router2...
+Info: Setting up routing resources...
+Info: Running main router loop...
+Info:     iter=1 wires=386529 overused=28534 overuse=30878 resources=11876 overused=772 overuse=941 archfail=NA
+Info:     iter=2 wires=406284 overused=13646 overuse=13870 resources=12921 overused=352 overuse=376 archfail=NA
+Info:     iter=3 wires=414087 overused=8367 overuse=8442 resources=13428 overused=211 overuse=229 archfail=NA
+Info:     iter=4 wires=418558 overused=5641 overuse=5669 resources=14174 overused=141 overuse=153 archfail=NA
+Info:     iter=5 wires=421691 overused=3909 overuse=3928 resources=14341 overused=113 overuse=125 archfail=NA
+Info:     iter=6 wires=424054 overused=2735 overuse=2746 resources=14563 overused=94 overuse=105 archfail=NA
+Info:     iter=7 wires=425434 overused=1883 overuse=1888 resources=14603 overused=59 overuse=62 archfail=NA
+Info:     iter=8 wires=426785 overused=1239 overuse=1245 resources=14764 overused=54 overuse=63 archfail=NA
+Info:     iter=9 wires=427326 overused=990 overuse=991 resources=14913 overused=41 overuse=53 archfail=NA
+Info:     iter=10 wires=428545 overused=740 overuse=740 resources=14844 overused=24 overuse=27 archfail=NA
+Info:     iter=11 wires=428741 overused=548 overuse=548 resources=14861 overused=20 overuse=26 archfail=NA
+Info:     iter=12 wires=429120 overused=410 overuse=410 resources=14883 overused=22 overuse=26 archfail=NA
+Info:     iter=13 wires=429319 overused=335 overuse=335 resources=14852 overused=13 overuse=15 archfail=NA
+Info:     iter=14 wires=429702 overused=289 overuse=289 resources=14864 overused=11 overuse=12 archfail=NA
+Info:     iter=15 wires=429893 overused=195 overuse=195 resources=14937 overused=8 overuse=10 archfail=NA
+Info:     iter=16 wires=430074 overused=138 overuse=138 resources=14897 overused=6 overuse=8 archfail=NA
+Info:     iter=17 wires=430125 overused=120 overuse=120 resources=14898 overused=4 overuse=4 archfail=NA
+Info:     iter=18 wires=430246 overused=102 overuse=102 resources=14933 overused=4 overuse=5 archfail=NA
+Info:     iter=19 wires=430323 overused=105 overuse=105 resources=14952 overused=6 overuse=6 archfail=NA
+Info:     iter=20 wires=430617 overused=101 overuse=101 resources=14949 overused=8 overuse=9 archfail=NA
+Info:     iter=21 wires=430648 overused=82 overuse=82 resources=14937 overused=6 overuse=6 archfail=NA
+Info:     iter=22 wires=430690 overused=58 overuse=58 resources=14949 overused=5 overuse=5 archfail=NA
+Info:     iter=23 wires=430728 overused=50 overuse=50 resources=14935 overused=5 overuse=5 archfail=NA
+Info:     iter=24 wires=430721 overused=54 overuse=54 resources=14935 overused=3 overuse=3 archfail=NA
+Info:     iter=25 wires=430787 overused=47 overuse=47 resources=14941 overused=3 overuse=3 archfail=NA
+Info:     iter=26 wires=430788 overused=39 overuse=39 resources=14945 overused=3 overuse=3 archfail=NA
+Info:     iter=27 wires=430927 overused=44 overuse=44 resources=14937 overused=3 overuse=3 archfail=NA
+Info:     iter=28 wires=430870 overused=49 overuse=49 resources=14924 overused=3 overuse=3 archfail=NA
+Info:     iter=29 wires=430948 overused=46 overuse=46 resources=14931 overused=3 overuse=3 archfail=NA
+Info:     iter=30 wires=430909 overused=47 overuse=47 resources=14921 overused=1 overuse=1 archfail=NA
+Info:     iter=31 wires=430974 overused=49 overuse=49 resources=14934 overused=2 overuse=2 archfail=NA
+Info:     iter=32 wires=430887 overused=34 overuse=34 resources=14928 overused=2 overuse=2 archfail=NA
+Info:     iter=33 wires=431022 overused=37 overuse=37 resources=14944 overused=3 overuse=3 archfail=NA
+Info:     iter=34 wires=431047 overused=39 overuse=39 resources=14938 overused=2 overuse=2 archfail=NA
+Info:     iter=35 wires=431113 overused=39 overuse=39 resources=14943 overused=2 overuse=3 archfail=NA
+Info:     iter=36 wires=431026 overused=29 overuse=29 resources=14952 overused=2 overuse=2 archfail=NA
+Info:     iter=37 wires=431098 overused=35 overuse=35 resources=14948 overused=2 overuse=3 archfail=NA
+Info:     iter=38 wires=431061 overused=28 overuse=28 resources=14947 overused=2 overuse=2 archfail=NA
+Info:     iter=39 wires=431217 overused=31 overuse=31 resources=14957 overused=2 overuse=3 archfail=NA
+Info:     iter=40 wires=431101 overused=22 overuse=22 resources=14974 overused=2 overuse=2 archfail=NA
+Info:     iter=41 wires=431132 overused=25 overuse=25 resources=15004 overused=2 overuse=3 archfail=NA
+Info:     iter=42 wires=431015 overused=23 overuse=23 resources=15008 overused=2 overuse=2 archfail=NA
+Info:     iter=43 wires=431112 overused=23 overuse=23 resources=14992 overused=1 overuse=1 archfail=NA
+Info:     iter=44 wires=431082 overused=13 overuse=13 resources=14995 overused=1 overuse=1 archfail=NA
+Info:     iter=45 wires=431123 overused=15 overuse=15 resources=14992 overused=1 overuse=1 archfail=NA
+Info:     iter=46 wires=431127 overused=11 overuse=11 resources=14991 overused=1 overuse=1 archfail=NA
+Info:     iter=47 wires=431134 overused=11 overuse=11 resources=14992 overused=1 overuse=1 archfail=NA
+Info:     iter=48 wires=431166 overused=11 overuse=11 resources=14987 overused=1 overuse=1 archfail=NA
+Info:     iter=49 wires=431171 overused=8 overuse=8 resources=14987 overused=1 overuse=1 archfail=NA
+Info:     iter=50 wires=431157 overused=16 overuse=16 resources=14986 overused=0 overuse=0 archfail=NA
+Info:     iter=51 wires=431172 overused=5 overuse=5 resources=14991 overused=1 overuse=1 archfail=NA
+Info:     iter=52 wires=431192 overused=6 overuse=6 resources=14986 overused=0 overuse=0 archfail=NA
+Info:     iter=53 wires=431172 overused=5 overuse=5 resources=14991 overused=1 overuse=1 archfail=NA
+Info:     iter=54 wires=431194 overused=6 overuse=6 resources=14986 overused=0 overuse=0 archfail=NA
+Info:     iter=55 wires=431214 overused=7 overuse=7 resources=14986 overused=0 overuse=0 archfail=NA
+Info:     iter=56 wires=431210 overused=2 overuse=2 resources=14986 overused=0 overuse=0 archfail=NA
+Info:     iter=57 wires=431228 overused=15 overuse=15 resources=14995 overused=1 overuse=1 archfail=NA
+Info:     iter=58 wires=431230 overused=1 overuse=1 resources=14983 overused=0 overuse=0 archfail=NA
+Info:     iter=59 wires=431239 overused=1 overuse=1 resources=14983 overused=0 overuse=0 archfail=NA
+Info:     iter=60 wires=431243 overused=1 overuse=1 resources=14995 overused=0 overuse=0 archfail=NA
+Info:     iter=61 wires=431246 overused=0 overuse=0 resources=14992 overused=0 overuse=0 archfail=0
+Info: Checksum: 0xddf1845e
+Info: Router2 time 55.59s
+
+Info: Critical path report for clock 'core.clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-skew  1.97  1.97 Net core.clk (99,105) -> (131,99)
+Info:                          Sink core.fk._forward_kernel_i0.Datapath_i.array_500205_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory.0.0$full.CLOCK1
+Info:                          Defined in:
+Info:                               /home/ertat/soda-benchmarks/tutorials/pytorch/hw/nn_core.v:24.23-24.26
+Info:   clk-to-q  0.59  2.57 Source $auto$ff.cc:337:slice$52672.DOUT
+Info:    routing  2.36  4.93 Net core.fk._forward_kernel_i0.Controller_i._present_state[0] (99,105) -> (96,104)
+Info:                          Sink $abc$62909$auto$blifparse.cc:397:parse_blif$63775.D0_00
+Info:                          Defined in:
+Info:                               06_gm.v:11862.13-11862.27
+Info:      logic  0.61  5.53 Source $abc$62909$auto$blifparse.cc:397:parse_blif$63775.OUT
+Info:    routing  5.60  11.14 Net $abc$62909$new_n6260 (96,104) -> (99,105)
+Info:                          Sink $auto$gatemate_foldinv.cc:169:fold_output_inverters$71475.D0_00
+Info:      logic  0.61  11.74 Source $auto$gatemate_foldinv.cc:169:fold_output_inverters$71475.OUT
+Info:    routing  2.95  14.69 Net $auto$alumacc.cc:548:replace_alu$23671.A[0] (99,105) -> (122,119)
+Info:                          Sink $auto$alumacc.cc:548:replace_alu$23671.slice[1].addf_i.D0_02
+Info:                          Defined in:
+Info:                               /home/ertat/soda-benchmarks/tutorials/pytorch/hw/nn_core.v:83.25-83.53
+Info:                               /home/ertat/oss-cad-suite-new/lib/../share/yosys/gatemate/arith_map.v:29.22-29.23
+Info:      logic  0.55  15.24 Source $auto$alumacc.cc:548:replace_alu$23671.slice[1].addf_i.COUTY1
+Info:    routing  0.00  15.24 Net $auto$alumacc.cc:548:replace_alu$23671.CO[1] (122,119) -> (122,120)
+Info:                          Sink $auto$alumacc.cc:548:replace_alu$23671.slice[3].addf_i.CINY1
+Info:                          Defined in:
+Info:                               /home/ertat/soda-benchmarks/tutorials/pytorch/hw/nn_core.v:83.25-83.53
+Info:                               /home/ertat/oss-cad-suite-new/lib/../share/yosys/gatemate/arith_map.v:37.23-37.25
+Info:      logic  0.42  15.66 Source $auto$alumacc.cc:548:replace_alu$23671.slice[3].addf_i.OUT2
+Info:    routing  1.83  17.49 Net core.ones0[3] (122,120) -> (122,127)
+Info:                          Sink $abc$62909$auto$blifparse.cc:397:parse_blif$64429.D0_00
+Info:                          Defined in:
+Info:                               /home/ertat/soda-benchmarks/tutorials/pytorch/hw/nn_core.v:83.17-83.22
+Info:      logic  0.61  18.09 Source $abc$62909$auto$blifparse.cc:397:parse_blif$64429.OUT
+Info:    routing  2.18  20.27 Net $abc$62909$new_n6914 (122,127) -> (127,126)
+Info:                          Sink $abc$62909$auto$blifparse.cc:397:parse_blif$64494.D0_00
+Info:      logic  0.55  20.82 Source $abc$62909$auto$blifparse.cc:397:parse_blif$64494.OUT
+Info:    routing  3.36  24.18 Net $abc$62909$new_n6979 (127,126) -> (123,109)
+Info:                          Sink $abc$62909$auto$blifparse.cc:397:parse_blif$64496.D0_00
+Info:      logic  0.55  24.73 Source $abc$62909$auto$blifparse.cc:397:parse_blif$64496.OUT
+Info:    routing  1.94  26.67 Net $abc$62909$new_n6981 (123,109) -> (123,97)
+Info:                          Sink $abc$62909$auto$blifparse.cc:397:parse_blif$64501.D1_00
+Info:      logic  0.57  27.24 Source $abc$62909$auto$blifparse.cc:397:parse_blif$64501.OUT
+Info:    routing  1.34  28.58 Net $abc$62909$new_n6986 (123,97) -> (122,97)
+Info:                          Sink $abc$62909$auto$blifparse.cc:397:parse_blif$64502.D0_01
+Info:      logic  0.47  29.05 Source $abc$62909$auto$blifparse.cc:397:parse_blif$64502.OUT
+Info:    routing  3.69  32.74 Net $abc$62909$new_n6987 (122,97) -> (120,77)
+Info:                          Sink $abc$62909$auto$blifparse.cc:397:parse_blif$64510.D0_00
+Info:      logic  0.55  33.29 Source $abc$62909$auto$blifparse.cc:397:parse_blif$64510.OUT
+Info:    routing  3.53  36.82 Net $abc$62909$auto$muxcover.cc:188:prepare_decode_mux$57996 (120,77) -> (119,76)
+Info:                          Sink $auto$muxcover.cc:526:implement_best_cover$61095.D0_02
+Info:      logic  0.55  37.37 Source $auto$muxcover.cc:526:implement_best_cover$61095.OUT1
+Info:    routing  2.10  39.47 Net $auto$share.cc:667:make_supercell$23489.A[5] (119,76) -> (119,75)
+Info:                          Sink $abc$62909$auto$blifparse.cc:397:parse_blif$64874.D1_01
+Info:                          Defined in:
+Info:                               /home/ertat/oss-cad-suite-new/lib/../share/yosys/techmap.v:89.22-89.23
+Info:      logic  0.60  40.07 Source $abc$62909$auto$blifparse.cc:397:parse_blif$64874.OUT
+Info:    routing  1.54  41.60 Net $abc$62909$new_n7359 (119,75) -> (119,90)
+Info:                          Sink $abc$62909$auto$blifparse.cc:397:parse_blif$64875.D1_10
+Info:      logic  0.56  42.16 Source $abc$62909$auto$blifparse.cc:397:parse_blif$64875.OUT
+Info:    routing  6.42  48.58 Net $abc$62909$new_n7360 (119,90) -> (130,113)
+Info:                          Sink $abc$62909$auto$blifparse.cc:397:parse_blif$67041.D1_01
+Info:      logic  0.60  49.18 Source $abc$62909$auto$blifparse.cc:397:parse_blif$67041.OUT
+Info:    routing  0.00  49.18 Net core.fk._forward_kernel_i0.Datapath_i.array_500205_0.ARRAY_1D_STD_BRAM_NN_instance.ADDRESS_DECODING_LOGIC_NN_instance.din_value_aggregated_swapped[45] (130,113) -> (130,113)
+Info:                          Sink $abc$62909$auto$blifparse.cc:397:parse_blif$67041_ramo.I
+Info:                          Defined in:
+Info:                               06_gm.v:220.96-220.124
+Info:      logic  0.19  49.36 Source $abc$62909$auto$blifparse.cc:397:parse_blif$67041_ramo.RAM_O
+Info:    routing  0.00  49.36 Net $abc$62909$auto$blifparse.cc:397:parse_blif$67041$ram_o (130,113) -> (131,99)
+Info:                          Sink core.fk._forward_kernel_i0.Datapath_i.array_500205_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory.0.0$full.DIA[33]
+Info:      setup  1.17  50.54 Source core.fk._forward_kernel_i0.Datapath_i.array_500205_0.ARRAY_1D_STD_BRAM_NN_instance.SECOND_MEMORY.BRAM_MEMORY_NN_instance_b.genblk1.TRUE_DUAL_PORT_BYTE_ENABLING_RAM_instance.memory.0.0$full.DIA[33]
+Info: 9.74 ns logic, 40.79 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge core.clk':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source $iopadmap$top_uart.rx.Y
+Info:    routing  0.00  0.00 Net $iopadmap$top_uart.rx$conn$Y (165,79) -> (165,79)
+Info:                          Sink $iopadmap$top_uart.rx$iosel.GPIO_IN
+Info:      logic  0.38  0.38 Source $iopadmap$top_uart.rx$iosel.IN1
+Info:    routing  1.86  2.23 Net $iopadmap$rx (165,79) -> (148,78)
+Info:                          Sink $auto$ff.cc:337:slice$35670$lt.D0_10
+Info:      logic  0.55  2.78 Source $auto$ff.cc:337:slice$35670$lt.OUT
+Info:    routing  0.00  2.78 Net $auto$ff.cc:337:slice$35670$di (148,78) -> (148,78)
+Info:                          Sink $auto$ff.cc:337:slice$35670.DIN
+Info:      setup  0.10  2.88 Source $auto$ff.cc:337:slice$35670.DIN
+Info: 1.03 ns logic, 1.86 ns routing
+
+Info: Max frequency for clock 'core.clk': 19.79 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async> -> posedge core.clk: 2.88 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 14 endpoint(s)
+Info:          + represents [1,14) endpoint(s)
+Info: [ 32797,  35253) |**+
+Info: [ 35253,  37709) |*******+
+Info: [ 37709,  40165) |*******+
+Info: [ 40165,  42621) |******+
+Info: [ 42621,  45077) |***+
+Info: [ 45077,  47533) |********+
+Info: [ 47533,  49989) |**********+
+Info: [ 49989,  52445) |****************+
+Info: [ 52445,  54901) |**********+
+Info: [ 54901,  57357) |**********+
+Info: [ 57357,  59813) |***********************+
+Info: [ 59813,  62269) |*********************************+
+Info: [ 62269,  64725) |*********************************************+
+Info: [ 64725,  67181) |************************************************************ 
+Info: [ 67181,  69637) |*********************************************************+
+Info: [ 69637,  72093) |***********************************+
+Info: [ 72093,  74549) |***********************+
+Info: [ 74549,  77005) |**************+
+Info: [ 77005,  79461) |*********+
+Info: [ 79461,  81917) |****************************+
+Info: Update configuration based on routing..
+
+Info: Program finished normally.

@@ -5,3 +5,9 @@ obj_dir/
 *.json
 *.cfg
 *.bit
+
+# logs and bitstreams ARE part of projects/ and archive/ (evidence for the results tables)
+!projects/**/*.log
+!projects/**/*.bit
+!archive/**/*.log
+!archive/**/*.bit

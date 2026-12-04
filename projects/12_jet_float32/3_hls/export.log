@@ -1,0 +1,3 @@
+wrote output/jetf/01_tosa.mlir  (model jet)
+parameters found bit-exact in the MLIR: 8/8
+PyTorch output for all-ones input (expected RTL_OUT): [1.2961667776107788, 0.7847590446472168, -1.354117751121521, -2.739656925201416, -1.6352763175964355]

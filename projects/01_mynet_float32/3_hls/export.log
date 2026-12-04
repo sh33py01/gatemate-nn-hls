@@ -1,0 +1,3 @@
+wrote output/trained/01_tosa.mlir
+max |weight(MLIR) - weight(pth)| = 0.0
+PyTorch output for all-ones input (expected RTL_OUT): [0.5289328098297119, 0.4710671305656433]
