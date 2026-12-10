@@ -1,5 +1,10 @@
 # MyNet quantization + Bambu device (phase A) — measured results (28 Nov – 2 Dec 2026)
 
+> **Superseded in part (10 Dec 2026): see `mynet8_correction_dec2026.md`.** The 8-bit, control and 10-bit rows of section 1
+> and all of section 2 use the first version's code structure (gather) and `MULT=2 ADD=4`. "Quantization alone … cycles −19%"
+> holds only for that structure; with the explicit convolution and no limits, 8 vs 32 bit is −2.1% cycles. "identical
+> arithmetic" (int32 02 vs control) means identical outputs: 02 accumulates in 64 bits, the control in 32.
+
 MyNet 2-class (conv 5x5 stride 2 -> 256-8-4-2), MNIST "0-4 vs 5-9", 10,000 test images.
 Board: GateMate CCGM1A1 eval board, 10 MHz oscillator. Flow: torch-mlir (SODA container) -> SODA-OPT -> Bambu 2024.10
 -> Yosys 0.68 (synth_gatemate -luttree -nomx8) -> nextpnr-himbaechel (--freq 10). Logic = CPE_LT of 40,960; BRAM = RAM_HALF of 64.
