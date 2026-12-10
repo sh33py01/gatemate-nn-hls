@@ -18,6 +18,28 @@ fi
 echo "== tosa -> linalg"
 $S/tosa_to_linalg.sh $D/01_tosa.mlir $D/02_linalg.mlir
 [ -s $D/02_linalg.mlir ] || { echo "tosa_to_linalg.sh did not write $D/02_linalg.mlir - show me: head -40 $S/tosa_to_linalg.sh"; exit 1; }
+# FUSE=1: fuse elementwise linalg ops on tensors, then bufferize with the same passes as tosa_to_linalg.sh.
+# Guard: those passes on the unfused file must reproduce 02_linalg.mlir byte for byte, else stop.
+case "${CONV:-gather}" in gather) ;; explicit) [ "${FUSE:-0}" = "1" ] || { echo "CONV=explicit needs FUSE=1"; exit 1; } ;; *) echo "CONV must be gather or explicit"; exit 1 ;; esac
+if [ "${FUSE:-0}" = "1" ]; then
+  echo "== fuse elementwise ops (FUSE=1)"
+  T=$D/02_linalg_on_tensors.mlir
+  [ -s $T ] || { echo "missing $T"; exit 1; }
+  BUF=(--tosa-to-arith="include-apply-rescale=true" --canonicalize -convert-tensor-to-linalg
+    -empty-tensor-to-alloc-tensor -eliminate-empty-tensors
+    "-one-shot-bufferize=function-boundary-type-conversion=identity-layout-map bufferize-function-boundaries allow-return-allocs-from-loops unknown-type-conversion=identity-layout-map"
+    -func-bufferize -buffer-deallocation-simplification -bufferization-lower-deallocations
+    --buffer-results-to-out-params --canonicalize -cse)
+  mlir-opt "${BUF[@]}" $T -o $D/02_linalg_control.mlir
+  cmp -s $D/02_linalg.mlir $D/02_linalg_control.mlir || { echo "FUSE guard failed: passes differ from $S/tosa_to_linalg.sh"; exit 1; }
+  mlir-opt --linalg-fuse-elementwise-ops $T -o $D/02_fused_on_tensors.mlir
+  F=$D/02_fused_on_tensors.mlir
+  if [ "${CONV:-gather}" = "explicit" ]; then
+    python3 $H/explicit_conv.py $F $D/02_conv_on_tensors.mlir; F=$D/02_conv_on_tensors.mlir
+  fi
+  mlir-opt "${BUF[@]}" $F -o $D/02_linalg.mlir
+  echo "fused: linalg.generic $(grep -c 'linalg.generic' $T) -> $(grep -c 'linalg.generic' $D/02_fused_on_tensors.mlir)"
+fi
 echo "== soda.launch + copy rewrite"
 python3 $H/prepare_soda.py $D/02_linalg.mlir $D/03_searched-edited.mlir
 echo "== soda-opt"
