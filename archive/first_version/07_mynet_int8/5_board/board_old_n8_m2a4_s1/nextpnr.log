@@ -1,0 +1,663 @@
+Info: Using uarch 'gatemate' for device 'CCGM1A1'
+Info: Using timing mode 'WORST'.
+Info: Using performance mode 'SPEED'.
+
+Info: Parsing CCF file..
+Info: Assign cell region based on attributes..
+Info: Packing constants..
+Info: Running cleanups..
+Info: Packing IOs..
+Info:     Constraining '$iopadmap$top_uart.tx' to pad 'IO_NB_A1'.
+Info:     Constraining '$iopadmap$top_uart.rx' to pad 'IO_NB_A2'.
+Info:     Constraining '$iopadmap$top_uart.led' to pad 'IO_EB_B1'.
+Info:     Constraining '$iopadmap$top_uart.clk' to pad 'IO_SB_A8'.
+Info: Insert clocking cells..
+Info: Packing PLLs..
+Info: Sort BUFGs..
+Info: Packing BUFGs..
+Info: Packing IO SELs..
+Info: Packing misc..
+Info: Packing RAMs..
+Info: Packing SERDES..
+Info: Packing multipliers...
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\ui_mult_expr_FU_8_8_8_0_584_i1.$mul$06_gm.v:3659$406' as a 10-bit * 10-bit = 12-bit multiplier.
+Info:         Created 56 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\ui_mult_expr_FU_8_8_8_0_584_i0.$mul$06_gm.v:3659$407' as a 10-bit * 10-bit = 14-bit multiplier.
+Info:         Created 56 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\ui_mult_expr_FU_32_32_32_0_583_i0.$mul$06_gm.v:3659$408' as a 36-bit * 8-bit = 27-bit multiplier.
+Info:         Created 111 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\ui_mult_expr_FU_16_16_16_0_582_i1.$mul$06_gm.v:3659$409' as a 20-bit * 20-bit = 16-bit multiplier.
+Info:         Created 161 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\ui_mult_expr_FU_16_16_16_0_582_i0.$mul$06_gm.v:3659$409' as a 20-bit * 20-bit = 16-bit multiplier.
+Info:         Created 161 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_8_8_8_0_512_i1.$mul$06_gm.v:3331$521' as a 10-bit * 10-bit = 16-bit multiplier.
+Info:         Created 56 CPEs.
+Info:     Configuring '$flatten\core.\fk.\_forward_kernel_i0.\Datapath_i.\mult_expr_FU_8_8_8_0_512_i0.$mul$06_gm.v:3331$522' as a 10-bit * 10-bit = 15-bit multiplier.
+Info:         Constrained '$auto$ff.cc:337:slice$125427' as register for P[0] at (5, 4).
+Info:         Created 56 CPEs.
+Info: Packing ADDFs..
+Info: Packing CPEs..
+Info: Removing unused constants..
+Info:     Removed unused VCC cell.
+Info:     Removed unused GND cell.
+Info: Fix cell assigned regions..
+Info: Checksum: 0x5ee19b36
+
+Info: Device utilisation:
+Info: 	            USR_RSTN:       0/      1     0%
+Info: 	            CPE_COMP:     234/  20480     1%
+Info: 	         CPE_CPLINES:     352/  20480     1%
+Info: 	               IOSEL:       4/    162     2%
+Info: 	                GPIO:       4/    162     2%
+Info: 	               CLKIN:       1/      1   100%
+Info: 	              GLBOUT:       1/      1   100%
+Info: 	                 PLL:       0/      4     0%
+Info: 	            CFG_CTRL:       0/      1     0%
+Info: 	              SERDES:       0/      1     0%
+Info: 	              CPE_LT:   21658/  40960    52%
+Info: 	              CPE_FF:    5712/  40960    13%
+Info: 	           CPE_RAMIO:    3290/  40960     8%
+Info: 	            RAM_HALF:      46/     64    71%
+
+Info: Placed 0 cells based on constraints.
+Info: Creating initial analytic placement for 13258 cells, random placement wirelen = 1946010.
+Info:     at initial placer iter 0, wirelen = 17834
+Info:     at initial placer iter 1, wirelen = 17462
+Info:     at initial placer iter 2, wirelen = 17207
+Info:     at initial placer iter 3, wirelen = 17112
+Info: Running main analytical placer, max placement attempts per cell = 125627100.
+Info:     at iteration #1, type ALL: wirelen solved = 16749, spread = 685143, legal = 939988; time = 9.59s
+Info:     at iteration #2, type ALL: wirelen solved = 39178, spread = 529956, legal = 723156; time = 5.62s
+Info:     at iteration #3, type ALL: wirelen solved = 94899, spread = 474645, legal = 620598; time = 4.06s
+Info:     at iteration #4, type ALL: wirelen solved = 129374, spread = 458377, legal = 517790; time = 1.71s
+Info:     at iteration #5, type ALL: wirelen solved = 161222, spread = 402876, legal = 457175; time = 1.03s
+Info:     at iteration #6, type ALL: wirelen solved = 181880, spread = 382923, legal = 466341; time = 1.54s
+Info:     at iteration #7, type ALL: wirelen solved = 196207, spread = 374180, legal = 447855; time = 1.13s
+Info:     at iteration #8, type ALL: wirelen solved = 207079, spread = 377766, legal = 448826; time = 1.30s
+Info:     at iteration #9, type ALL: wirelen solved = 216416, spread = 360026, legal = 428803; time = 1.26s
+Info:     at iteration #10, type ALL: wirelen solved = 224018, spread = 359816, legal = 435405; time = 1.42s
+Info:     at iteration #11, type ALL: wirelen solved = 232692, spread = 359423, legal = 433084; time = 1.27s
+Info:     at iteration #12, type ALL: wirelen solved = 238945, spread = 372300, legal = 441868; time = 1.20s
+Info:     at iteration #13, type ALL: wirelen solved = 245742, spread = 370069, legal = 422432; time = 0.91s
+Info:     at iteration #14, type ALL: wirelen solved = 249259, spread = 377303, legal = 434311; time = 1.11s
+Info:     at iteration #15, type ALL: wirelen solved = 260267, spread = 368864, legal = 410867; time = 0.79s
+Info:     at iteration #16, type ALL: wirelen solved = 262777, spread = 389307, legal = 412793; time = 0.75s
+Info:     at iteration #17, type ALL: wirelen solved = 281070, spread = 391800, legal = 410640; time = 0.62s
+Info:     at iteration #18, type ALL: wirelen solved = 295091, spread = 424967, legal = 444846; time = 0.55s
+Info:     at iteration #19, type ALL: wirelen solved = 325020, spread = 420814, legal = 435160; time = 0.55s
+Info:     at iteration #20, type ALL: wirelen solved = 332742, spread = 420542, legal = 442393; time = 0.58s
+Info:     at iteration #21, type ALL: wirelen solved = 336173, spread = 412503, legal = 425833; time = 0.53s
+Info:     at iteration #22, type ALL: wirelen solved = 334298, spread = 419621, legal = 425651; time = 0.53s
+Info: HeAP Placer Time: 42.93s
+Info:   of which solving equations: 9.84s
+Info:   of which spreading cells: 2.01s
+Info:   of which strict legalisation: 27.06s
+
+Info: Running simulated annealing placer for refinement.
+Info:   at iteration #1: temp = 0.000000, timing cost = 2365, wirelen = 445989
+Info:   at iteration #5: temp = 0.000000, timing cost = 4987, wirelen = 391278
+Info:   at iteration #10: temp = 0.000000, timing cost = 2278, wirelen = 381758
+Info:   at iteration #10: temp = 0.000000, timing cost = 2153, wirelen = 378893 
+Info: SA placement time 32.27s
+
+Info: Max frequency for clock 'core.clk': 23.37 MHz (PASS at 12.00 MHz)
+
+Info: Max delay <async> -> posedge core.clk: 3.53 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 19 endpoint(s)
+Info:          + represents [1,19) endpoint(s)
+Info: [ 40547,  42618) |*+
+Info: [ 42618,  44689) |*+
+Info: [ 44689,  46760) |*+
+Info: [ 46760,  48831) |*****+
+Info: [ 48831,  50902) |**************+
+Info: [ 50902,  52973) |************************+
+Info: [ 52973,  55044) |**********************+
+Info: [ 55044,  57115) |**********************+
+Info: [ 57115,  59186) |********************************+
+Info: [ 59186,  61257) |********************************************+
+Info: [ 61257,  63328) |***************************************************+
+Info: [ 63328,  65399) |************************************************************ 
+Info: [ 65399,  67470) |*******************************************************+
+Info: [ 67470,  69541) |******************************************************+
+Info: [ 69541,  71612) |************************************************+
+Info: [ 71612,  73683) |************************************************+
+Info: [ 73683,  75754) |******************************************+
+Info: [ 75754,  77825) |************************************************+
+Info: [ 77825,  79896) |************************************+
+Info: [ 79896,  81967) |************************************+
+Info: Checksum: 0xb589f21a
+Info: Repacking RAMs..
+Info: Repacking CPEs..
+Info: Remove unused clocking cells..
+Info: Routing multipliers...
+Info: Routing clock nets...
+Info:     routing net 'core.clk' to 5738 users
+Info: Clock router time 7.55s.
+Info: Running router2...
+Info: Setting up routing resources...
+Info: Running main router loop...
+Info:     iter=1 wires=960485 overused=99546 overuse=113070 resources=25968 overused=1631 overuse=2000 archfail=NA
+Info:     iter=2 wires=1027007 overused=54612 overuse=56578 resources=38269 overused=1419 overuse=1523 archfail=NA
+Info:     iter=3 wires=1061871 overused=45805 overuse=47249 resources=41291 overused=932 overuse=1049 archfail=NA
+Info:     iter=4 wires=1091975 overused=39193 overuse=40200 resources=47426 overused=948 overuse=1097 archfail=NA
+Info:     iter=5 wires=1110543 overused=35020 overuse=35741 resources=50494 overused=848 overuse=1008 archfail=NA
+Info:     iter=6 wires=1124143 overused=30937 overuse=31470 resources=53127 overused=756 overuse=918 archfail=NA
+Info:     iter=7 wires=1139059 overused=28063 overuse=28472 resources=55808 overused=755 overuse=944 archfail=NA
+Info:     iter=8 wires=1148580 overused=25553 overuse=25839 resources=58409 overused=713 overuse=918 archfail=NA
+Info:     iter=9 wires=1155732 overused=23671 overuse=23949 resources=60270 overused=587 overuse=737 archfail=NA
+Info:     iter=10 wires=1160146 overused=21686 overuse=21901 resources=60866 overused=552 overuse=730 archfail=NA
+Info:     iter=11 wires=1168122 overused=19891 overuse=20054 resources=62465 overused=529 overuse=728 archfail=NA
+Info:     iter=12 wires=1179309 overused=18218 overuse=18350 resources=65283 overused=521 overuse=715 archfail=NA
+Info:     iter=13 wires=1183144 overused=17312 overuse=17416 resources=65829 overused=447 overuse=622 archfail=NA
+Info:     iter=14 wires=1189594 overused=15448 overuse=15557 resources=67346 overused=498 overuse=660 archfail=NA
+Info:     iter=15 wires=1196350 overused=14531 overuse=14606 resources=68806 overused=478 overuse=678 archfail=NA
+Info:     iter=16 wires=1198723 overused=13607 overuse=13670 resources=70013 overused=381 overuse=523 archfail=NA
+Info:     iter=17 wires=1207241 overused=12477 overuse=12530 resources=72118 overused=375 overuse=563 archfail=NA
+Info:     iter=18 wires=1213432 overused=12063 overuse=12115 resources=72179 overused=312 overuse=467 archfail=NA
+Info:     iter=19 wires=1222540 overused=10214 overuse=10241 resources=73982 overused=339 overuse=516 archfail=NA
+Info:     iter=20 wires=1224398 overused=9629 overuse=9651 resources=74031 overused=279 overuse=438 archfail=NA
+Info:     iter=21 wires=1228468 overused=9560 overuse=9597 resources=74918 overused=285 overuse=415 archfail=NA
+Info:     iter=22 wires=1227852 overused=8927 overuse=8947 resources=75608 overused=279 overuse=412 archfail=NA
+Info:     iter=23 wires=1232338 overused=8154 overuse=8177 resources=76327 overused=270 overuse=417 archfail=NA
+Info:     iter=24 wires=1236125 overused=7993 overuse=8023 resources=76374 overused=259 overuse=404 archfail=NA
+Info:     iter=25 wires=1238764 overused=7570 overuse=7587 resources=77376 overused=285 overuse=417 archfail=NA
+Info:     iter=26 wires=1247038 overused=7147 overuse=7165 resources=78512 overused=258 overuse=397 archfail=NA
+Info:     iter=27 wires=1250120 overused=6636 overuse=6653 resources=79271 overused=226 overuse=359 archfail=NA
+Info:     iter=28 wires=1253214 overused=5932 overuse=5942 resources=79570 overused=196 overuse=304 archfail=NA
+Info:     iter=29 wires=1256233 overused=5639 overuse=5652 resources=80051 overused=197 overuse=315 archfail=NA
+Info:     iter=30 wires=1260728 overused=4913 overuse=4920 resources=80174 overused=153 overuse=257 archfail=NA
+Info:     iter=31 wires=1262861 overused=4547 overuse=4558 resources=80638 overused=167 overuse=293 archfail=NA
+Info:     iter=32 wires=1264197 overused=4373 overuse=4379 resources=81283 overused=156 overuse=255 archfail=NA
+Info:     iter=33 wires=1263762 overused=4214 overuse=4223 resources=80967 overused=134 overuse=220 archfail=NA
+Info:     iter=34 wires=1266300 overused=3889 overuse=3897 resources=81537 overused=146 overuse=232 archfail=NA
+Info:     iter=35 wires=1270537 overused=3540 overuse=3546 resources=82196 overused=141 overuse=228 archfail=NA
+Info:     iter=36 wires=1272332 overused=3200 overuse=3203 resources=82668 overused=120 overuse=177 archfail=NA
+Info:     iter=37 wires=1274042 overused=3063 overuse=3065 resources=82682 overused=92 overuse=143 archfail=NA
+Info:     iter=38 wires=1275492 overused=2896 overuse=2899 resources=82901 overused=107 overuse=173 archfail=NA
+Info:     iter=39 wires=1275322 overused=2719 overuse=2720 resources=82717 overused=82 overuse=132 archfail=NA
+Info:     iter=40 wires=1277736 overused=2580 overuse=2580 resources=82940 overused=83 overuse=132 archfail=NA
+Info:     iter=41 wires=1280380 overused=2412 overuse=2412 resources=83098 overused=77 overuse=128 archfail=NA
+Info:     iter=42 wires=1280669 overused=2156 overuse=2156 resources=83246 overused=74 overuse=127 archfail=NA
+Info:     iter=43 wires=1281169 overused=1853 overuse=1854 resources=83195 overused=58 overuse=91 archfail=NA
+Info:     iter=44 wires=1283599 overused=1660 overuse=1660 resources=83667 overused=63 overuse=112 archfail=NA
+Info:     iter=45 wires=1284687 overused=1545 overuse=1545 resources=83792 overused=68 overuse=120 archfail=NA
+Info:     iter=46 wires=1284271 overused=1307 overuse=1307 resources=83651 overused=51 overuse=89 archfail=NA
+Info:     iter=47 wires=1285531 overused=1224 overuse=1224 resources=83693 overused=41 overuse=75 archfail=NA
+Info:     iter=48 wires=1286650 overused=1137 overuse=1137 resources=83951 overused=38 overuse=66 archfail=NA
+Info:     iter=49 wires=1286766 overused=1109 overuse=1110 resources=83804 overused=36 overuse=62 archfail=NA
+Info:     iter=50 wires=1287718 overused=973 overuse=973 resources=83686 overused=31 overuse=67 archfail=NA
+Info:     iter=51 wires=1288928 overused=893 overuse=893 resources=83754 overused=30 overuse=60 archfail=NA
+Info:     iter=52 wires=1288456 overused=886 overuse=886 resources=83878 overused=29 overuse=62 archfail=NA
+Info:     iter=53 wires=1289203 overused=944 overuse=944 resources=83941 overused=25 overuse=53 archfail=NA
+Info:     iter=54 wires=1290049 overused=831 overuse=831 resources=84146 overused=20 overuse=33 archfail=NA
+Info:     iter=55 wires=1291792 overused=749 overuse=749 resources=84171 overused=17 overuse=32 archfail=NA
+Info:     iter=56 wires=1292745 overused=667 overuse=667 resources=84238 overused=15 overuse=29 archfail=NA
+Info:     iter=57 wires=1293862 overused=669 overuse=669 resources=84304 overused=15 overuse=25 archfail=NA
+Info:     iter=58 wires=1294112 overused=578 overuse=578 resources=84202 overused=19 overuse=27 archfail=NA
+Info:     iter=59 wires=1294589 overused=542 overuse=542 resources=84209 overused=14 overuse=18 archfail=NA
+Info:     iter=60 wires=1295493 overused=514 overuse=514 resources=84225 overused=16 overuse=19 archfail=NA
+Info:     iter=61 wires=1296028 overused=493 overuse=493 resources=84339 overused=20 overuse=32 archfail=NA
+Info:     iter=62 wires=1297117 overused=468 overuse=468 resources=84286 overused=15 overuse=21 archfail=NA
+Info:     iter=63 wires=1297453 overused=436 overuse=436 resources=84183 overused=14 overuse=24 archfail=NA
+Info:     iter=64 wires=1298128 overused=368 overuse=368 resources=84326 overused=16 overuse=26 archfail=NA
+Info:     iter=65 wires=1298710 overused=309 overuse=309 resources=84441 overused=15 overuse=24 archfail=NA
+Info:     iter=66 wires=1299459 overused=313 overuse=313 resources=84552 overused=17 overuse=24 archfail=NA
+Info:     iter=67 wires=1300048 overused=252 overuse=252 resources=84512 overused=12 overuse=21 archfail=NA
+Info:     iter=68 wires=1300275 overused=234 overuse=234 resources=84459 overused=8 overuse=13 archfail=NA
+Info:     iter=69 wires=1300158 overused=164 overuse=164 resources=84541 overused=13 overuse=27 archfail=NA
+Info:     iter=70 wires=1299915 overused=126 overuse=126 resources=84470 overused=11 overuse=19 archfail=NA
+Info:     iter=71 wires=1300007 overused=113 overuse=113 resources=84455 overused=7 overuse=10 archfail=NA
+Info:     iter=72 wires=1300236 overused=104 overuse=104 resources=84485 overused=8 overuse=11 archfail=NA
+Info:     iter=73 wires=1300239 overused=94 overuse=94 resources=84451 overused=6 overuse=9 archfail=NA
+Info:     iter=74 wires=1300616 overused=82 overuse=82 resources=84481 overused=6 overuse=8 archfail=NA
+Info:     iter=75 wires=1301083 overused=85 overuse=85 resources=84497 overused=5 overuse=7 archfail=NA
+Info:     iter=76 wires=1301048 overused=79 overuse=79 resources=84498 overused=4 overuse=5 archfail=NA
+Info:     iter=77 wires=1301283 overused=94 overuse=94 resources=84431 overused=3 overuse=3 archfail=NA
+Info:     iter=78 wires=1301613 overused=96 overuse=96 resources=84505 overused=4 overuse=7 archfail=NA
+Info:     iter=79 wires=1301472 overused=116 overuse=116 resources=84434 overused=3 overuse=5 archfail=NA
+Info:     iter=80 wires=1301957 overused=105 overuse=105 resources=84483 overused=3 overuse=6 archfail=NA
+Info:     iter=81 wires=1302015 overused=97 overuse=97 resources=84540 overused=7 overuse=11 archfail=NA
+Info:     iter=82 wires=1302138 overused=113 overuse=113 resources=84559 overused=10 overuse=14 archfail=NA
+Info:     iter=83 wires=1302198 overused=86 overuse=86 resources=84541 overused=7 overuse=9 archfail=NA
+Info:     iter=84 wires=1302351 overused=68 overuse=68 resources=84590 overused=8 overuse=19 archfail=NA
+Info:     iter=85 wires=1302314 overused=58 overuse=58 resources=84545 overused=8 overuse=10 archfail=NA
+Info:     iter=86 wires=1302644 overused=45 overuse=45 resources=84562 overused=4 overuse=7 archfail=NA
+Info:     iter=87 wires=1302589 overused=37 overuse=37 resources=84574 overused=6 overuse=8 archfail=NA
+Info:     iter=88 wires=1302767 overused=38 overuse=38 resources=84562 overused=4 overuse=7 archfail=NA
+Info:     iter=89 wires=1302733 overused=36 overuse=36 resources=84552 overused=4 overuse=6 archfail=NA
+Info:     iter=90 wires=1302759 overused=32 overuse=32 resources=84571 overused=5 overuse=8 archfail=NA
+Info:     iter=91 wires=1302815 overused=37 overuse=37 resources=84533 overused=5 overuse=7 archfail=NA
+Info:     iter=92 wires=1302874 overused=40 overuse=40 resources=84621 overused=3 overuse=6 archfail=NA
+Info:     iter=93 wires=1302836 overused=35 overuse=35 resources=84623 overused=4 overuse=6 archfail=NA
+Info:     iter=94 wires=1302878 overused=43 overuse=43 resources=84621 overused=3 overuse=6 archfail=NA
+Info:     iter=95 wires=1302882 overused=36 overuse=36 resources=84585 overused=4 overuse=6 archfail=NA
+Info:     iter=96 wires=1302930 overused=36 overuse=36 resources=84600 overused=3 overuse=6 archfail=NA
+Info:     iter=97 wires=1302945 overused=35 overuse=35 resources=84587 overused=4 overuse=6 archfail=NA
+Info:     iter=98 wires=1302939 overused=31 overuse=31 resources=84580 overused=2 overuse=3 archfail=NA
+Info:     iter=99 wires=1302905 overused=36 overuse=36 resources=84574 overused=3 overuse=3 archfail=NA
+Info:     iter=100 wires=1302989 overused=32 overuse=32 resources=84547 overused=2 overuse=3 archfail=NA
+Info:     iter=101 wires=1302951 overused=30 overuse=30 resources=84572 overused=3 overuse=4 archfail=NA
+Info:     iter=102 wires=1302970 overused=30 overuse=30 resources=84527 overused=2 overuse=2 archfail=NA
+Info:     iter=103 wires=1302992 overused=36 overuse=36 resources=84563 overused=2 overuse=3 archfail=NA
+Info:     iter=104 wires=1303051 overused=36 overuse=36 resources=84554 overused=2 overuse=3 archfail=NA
+Info:     iter=105 wires=1302955 overused=33 overuse=33 resources=84545 overused=1 overuse=1 archfail=NA
+Info:     iter=106 wires=1302929 overused=33 overuse=33 resources=84554 overused=1 overuse=1 archfail=NA
+Info:     iter=107 wires=1302979 overused=36 overuse=36 resources=84567 overused=2 overuse=3 archfail=NA
+Info:     iter=108 wires=1303216 overused=38 overuse=38 resources=84552 overused=1 overuse=1 archfail=NA
+Info:     iter=109 wires=1303378 overused=38 overuse=38 resources=84518 overused=1 overuse=1 archfail=NA
+Info:     iter=110 wires=1303408 overused=28 overuse=28 resources=84547 overused=2 overuse=3 archfail=NA
+Info:     iter=111 wires=1303544 overused=40 overuse=40 resources=84529 overused=2 overuse=3 archfail=NA
+Info:     iter=112 wires=1303513 overused=31 overuse=31 resources=84546 overused=3 overuse=4 archfail=NA
+Info:     iter=113 wires=1303599 overused=36 overuse=36 resources=84535 overused=2 overuse=3 archfail=NA
+Info:     iter=114 wires=1303464 overused=23 overuse=23 resources=84565 overused=3 overuse=3 archfail=NA
+Info:     iter=115 wires=1303622 overused=39 overuse=39 resources=84549 overused=0 overuse=0 archfail=NA
+Info:     iter=116 wires=1303577 overused=25 overuse=25 resources=84562 overused=1 overuse=1 archfail=NA
+Info:     iter=117 wires=1303645 overused=37 overuse=37 resources=84552 overused=0 overuse=0 archfail=NA
+Info:     iter=118 wires=1303637 overused=26 overuse=26 resources=84560 overused=2 overuse=2 archfail=NA
+Info:     iter=119 wires=1303638 overused=40 overuse=40 resources=84560 overused=1 overuse=1 archfail=NA
+Info:     iter=120 wires=1303707 overused=20 overuse=20 resources=84552 overused=3 overuse=3 archfail=NA
+Info:     iter=121 wires=1303753 overused=31 overuse=31 resources=84539 overused=1 overuse=1 archfail=NA
+Info:     iter=122 wires=1303734 overused=31 overuse=31 resources=84550 overused=3 overuse=3 archfail=NA
+Info:     iter=123 wires=1303961 overused=40 overuse=40 resources=84536 overused=2 overuse=3 archfail=NA
+Info:     iter=124 wires=1303872 overused=24 overuse=24 resources=84544 overused=3 overuse=4 archfail=NA
+Info:     iter=125 wires=1303761 overused=28 overuse=28 resources=84528 overused=1 overuse=1 archfail=NA
+Info:     iter=126 wires=1303756 overused=19 overuse=19 resources=84550 overused=2 overuse=2 archfail=NA
+Info:     iter=127 wires=1303976 overused=35 overuse=35 resources=84527 overused=1 overuse=1 archfail=NA
+Info:     iter=128 wires=1303990 overused=20 overuse=20 resources=84549 overused=2 overuse=2 archfail=NA
+Info:     iter=129 wires=1303998 overused=22 overuse=22 resources=84564 overused=2 overuse=3 archfail=NA
+Info:     iter=130 wires=1303950 overused=15 overuse=15 resources=84553 overused=2 overuse=2 archfail=NA
+Info:     iter=131 wires=1304034 overused=25 overuse=25 resources=84536 overused=1 overuse=1 archfail=NA
+Info:     iter=132 wires=1303980 overused=16 overuse=16 resources=84540 overused=2 overuse=2 archfail=NA
+Info:     iter=133 wires=1303998 overused=15 overuse=15 resources=84536 overused=1 overuse=1 archfail=NA
+Info:     iter=134 wires=1303888 overused=15 overuse=15 resources=84553 overused=2 overuse=2 archfail=NA
+Info:     iter=135 wires=1304031 overused=22 overuse=22 resources=84536 overused=1 overuse=1 archfail=NA
+Info:     iter=136 wires=1304064 overused=23 overuse=23 resources=84553 overused=2 overuse=2 archfail=NA
+Info:     iter=137 wires=1304132 overused=34 overuse=34 resources=84540 overused=1 overuse=1 archfail=NA
+Info:     iter=138 wires=1304133 overused=15 overuse=15 resources=84553 overused=2 overuse=2 archfail=NA
+Info:     iter=139 wires=1304213 overused=23 overuse=23 resources=84527 overused=1 overuse=1 archfail=NA
+Info:     iter=140 wires=1304163 overused=12 overuse=12 resources=84549 overused=2 overuse=2 archfail=NA
+Info:     iter=141 wires=1304168 overused=21 overuse=21 resources=84526 overused=1 overuse=1 archfail=NA
+Info:     iter=142 wires=1304065 overused=21 overuse=21 resources=84543 overused=2 overuse=2 archfail=NA
+Info:     iter=143 wires=1304284 overused=18 overuse=18 resources=84568 overused=3 overuse=4 archfail=NA
+Info:     iter=144 wires=1304340 overused=22 overuse=22 resources=84591 overused=1 overuse=1 archfail=NA
+Info:     iter=145 wires=1304358 overused=20 overuse=20 resources=84581 overused=2 overuse=2 archfail=NA
+Info:     iter=146 wires=1304205 overused=13 overuse=13 resources=84582 overused=3 overuse=4 archfail=NA
+Info:     iter=147 wires=1304310 overused=21 overuse=21 resources=84555 overused=2 overuse=2 archfail=NA
+Info:     iter=148 wires=1304352 overused=18 overuse=18 resources=84569 overused=3 overuse=4 archfail=NA
+Info:     iter=149 wires=1304420 overused=9 overuse=9 resources=84556 overused=1 overuse=1 archfail=NA
+Info:     iter=150 wires=1304435 overused=11 overuse=11 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=151 wires=1304563 overused=9 overuse=9 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=152 wires=1304592 overused=7 overuse=7 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=153 wires=1304751 overused=9 overuse=9 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=154 wires=1304802 overused=8 overuse=8 resources=84562 overused=0 overuse=0 archfail=NA
+Info:     iter=155 wires=1304915 overused=5 overuse=5 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=156 wires=1304888 overused=4 overuse=4 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=157 wires=1304890 overused=4 overuse=4 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=158 wires=1304929 overused=7 overuse=7 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=159 wires=1304888 overused=4 overuse=4 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=160 wires=1304893 overused=7 overuse=7 resources=84537 overused=0 overuse=0 archfail=NA
+Info:     iter=161 wires=1304876 overused=6 overuse=6 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=162 wires=1304902 overused=3 overuse=3 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=163 wires=1304959 overused=9 overuse=9 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=164 wires=1304902 overused=3 overuse=3 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=165 wires=1304902 overused=3 overuse=3 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=166 wires=1304902 overused=3 overuse=3 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=167 wires=1304902 overused=3 overuse=3 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=168 wires=1304959 overused=9 overuse=9 resources=84556 overused=0 overuse=0 archfail=NA
+Info:     iter=169 wires=1304988 overused=4 overuse=4 resources=84532 overused=1 overuse=3 archfail=NA
+Info:     iter=170 wires=1304958 overused=3 overuse=3 resources=84467 overused=0 overuse=0 archfail=NA
+Info:     iter=171 wires=1304962 overused=2 overuse=2 resources=84467 overused=0 overuse=0 archfail=NA
+Info:     iter=172 wires=1304962 overused=2 overuse=2 resources=84467 overused=0 overuse=0 archfail=NA
+Info:     iter=173 wires=1304962 overused=2 overuse=2 resources=84467 overused=0 overuse=0 archfail=NA
+Info:     iter=174 wires=1304962 overused=2 overuse=2 resources=84467 overused=0 overuse=0 archfail=NA
+Info:     iter=175 wires=1304962 overused=2 overuse=2 resources=84467 overused=0 overuse=0 archfail=NA
+Info:     iter=176 wires=1304962 overused=2 overuse=2 resources=84467 overused=0 overuse=0 archfail=NA
+Info:     iter=177 wires=1304945 overused=5 overuse=5 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=178 wires=1304989 overused=3 overuse=3 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=179 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=180 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=181 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=182 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=183 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=184 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=185 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=186 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=187 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=188 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=189 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=190 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=191 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=192 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=193 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=194 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=195 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=196 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=197 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=198 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=199 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=200 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=201 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=202 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=203 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=204 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=205 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=206 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=207 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=208 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=209 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=210 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=211 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=212 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=213 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=214 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=215 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=216 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=217 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=218 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=219 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=220 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=221 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=222 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=223 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=224 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=225 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=226 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=227 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=228 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=229 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=230 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=231 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=232 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=233 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=234 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=235 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=236 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=237 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=238 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=239 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=240 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=241 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=242 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=243 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=244 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=245 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=246 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=247 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=248 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=249 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=250 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=251 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=252 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=253 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=254 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=255 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=256 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=257 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=258 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=259 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=260 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=261 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=262 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=263 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=264 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=265 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=266 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=267 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=268 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=269 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=270 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=271 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=272 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=273 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=274 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=275 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=276 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=277 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=278 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=279 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=280 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=281 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=282 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=283 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=284 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=285 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=286 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=287 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=288 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=289 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=290 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=291 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=292 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=293 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=294 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=295 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=296 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=297 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=298 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=299 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=300 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=301 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=302 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=303 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=304 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=305 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=306 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=307 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=308 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=309 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=310 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=311 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=312 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=313 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=314 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=315 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=316 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=317 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=318 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=319 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=320 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=321 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=322 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=323 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=324 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=325 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=326 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=327 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=328 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=329 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=330 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=331 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=332 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=333 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=334 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=335 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=336 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=337 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=338 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=339 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=340 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=341 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=342 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=343 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=344 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=345 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=346 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=347 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=348 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=349 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=350 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=351 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=352 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=353 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=354 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=355 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=356 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=357 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=358 wires=1304979 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=359 wires=1304972 overused=3 overuse=3 resources=84445 overused=0 overuse=0 archfail=NA
+Info:     iter=360 wires=1304996 overused=1 overuse=1 resources=84445 overused=0 overuse=0 archfail=NA
+Info:     iter=361 wires=1304996 overused=1 overuse=1 resources=84445 overused=0 overuse=0 archfail=NA
+Info:     iter=362 wires=1305003 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=363 wires=1305011 overused=3 overuse=3 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=364 wires=1305039 overused=2 overuse=2 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=365 wires=1305049 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=366 wires=1305024 overused=2 overuse=2 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=367 wires=1305049 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=368 wires=1305049 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=369 wires=1305024 overused=2 overuse=2 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=370 wires=1305049 overused=1 overuse=1 resources=84448 overused=0 overuse=0 archfail=NA
+Info:     iter=371 wires=1305179 overused=0 overuse=0 resources=84448 overused=0 overuse=0 archfail=0
+Info: Checksum: 0x25fd75a4
+Info: Router2 time 2268.79s
+
+Info: Critical path report for clock 'core.clk' (posedge -> posedge):
+Info:       type curr  total name
+Info:   clk-skew -0.02 -0.02 Net core.clk (51,74) -> (92,55)
+Info:                          Sink $auto$ff.cc:337:slice$106597.CLK_INT
+Info:                          Defined in:
+Info:                               /home/ertat/soda-benchmarks/tutorials/pytorch/hw/flow/nn_core.v:24.23-24.26
+Info:   clk-to-q  0.59  0.58 Source $auto$ff.cc:337:slice$127286.DOUT
+Info:    routing  2.95  3.53 Net core.fk._forward_kernel_i0.Datapath_i.array_500904_0.ARRAY_1D_STD_BRAM_NN_instance.ADDRESS_DECODING_LOGIC_NN_instance.delayed_swapped_bit[0] (51,74) -> (62,80)
+Info:                          Sink $abc$166403$auto$blifparse.cc:397:parse_blif$166552.D0_10
+Info:                          Defined in:
+Info:                               06_gm.v:282.25-282.44
+Info:      logic  0.61  4.14 Source $abc$166403$auto$blifparse.cc:397:parse_blif$166552.OUT
+Info:    routing  9.03  13.16 Net $abc$166403$new_n11248 (62,80) -> (67,97)
+Info:                          Sink $abc$166403$auto$blifparse.cc:397:parse_blif$168495.D1_00
+Info:      logic  0.64  13.81 Source $abc$166403$auto$blifparse.cc:397:parse_blif$168495.OUT
+Info:    routing  1.88  15.69 Net $abc$166403$new_n13191 (67,97) -> (70,96)
+Info:                          Sink $abc$166403$auto$blifparse.cc:397:parse_blif$168497.D0_00
+Info:      logic  0.61  16.29 Source $abc$166403$auto$blifparse.cc:397:parse_blif$168497.OUT
+Info:    routing  1.85  18.14 Net $abc$166403$new_n13193 (70,96) -> (70,95)
+Info:                          Sink $abc$166403$auto$blifparse.cc:397:parse_blif$168587.D0_00
+Info:      logic  0.55  18.69 Source $abc$166403$auto$blifparse.cc:397:parse_blif$168587.OUT
+Info:    routing  9.24  27.93 Net $abc$166403$new_n13283 (70,95) -> (129,92)
+Info:                          Sink $abc$166403$auto$blifparse.cc:397:parse_blif$170535.D1_00
+Info:      logic  0.57  28.51 Source $abc$166403$auto$blifparse.cc:397:parse_blif$170535.OUT
+Info:    routing  2.61  31.11 Net $abc$166403$new_n15231 (129,92) -> (125,92)
+Info:                          Sink $abc$166403$auto$blifparse.cc:397:parse_blif$170536.D0_01
+Info:      logic  0.47  31.59 Source $abc$166403$auto$blifparse.cc:397:parse_blif$170536.OUT
+Info:    routing  0.56  32.14 Net $auto$maccmap.cc:114:fulladd$103591.X[10] (125,92) -> (127,92)
+Info:                          Sink $auto$maccmap.cc:240:synth$103592.slice[11].addf_i.D0_01
+Info:                          Defined in:
+Info:                               /home/ertat/oss-cad-suite-new/lib/../share/yosys/techmap.v:200.21-200.22
+Info:      logic  0.55  32.69 Source $auto$maccmap.cc:240:synth$103592.slice[11].addf_i.COUTY1
+Info:    routing  0.00  32.69 Net $auto$maccmap.cc:240:synth$103592.CO[11] (127,92) -> (127,93)
+Info:                          Sink $auto$maccmap.cc:240:synth$103592.slice[13].addf_i.CINY1
+Info:                          Defined in:
+Info:                               /home/ertat/oss-cad-suite-new/lib/../share/yosys/gatemate/arith_map.v:37.23-37.25
+Info:      logic  0.51  33.21 Source $auto$maccmap.cc:240:synth$103592.slice[13].addf_i.OUT1
+Info:    routing  3.43  36.64 Net core.fk._forward_kernel_i0.Datapath_i.MUX_2318_ui_plus_expr_FU_32_32_32_591_i4_0_0_18.in1[12] (127,93) -> (123,92)
+Info:                          Sink $auto$muxcover.cc:526:implement_best_cover$161941.IN1
+Info:                          Defined in:
+Info:                               06_gm.v:3821.27-3821.30
+Info:      logic  0.52  37.16 Source $auto$muxcover.cc:526:implement_best_cover$161941.OUT1
+Info:    routing  5.63  42.79 Net core.fk._forward_kernel_i0.Datapath_i.MUX_2318_ui_plus_expr_FU_32_32_32_591_i4_0_1_8.out1[12] (123,92) -> (72,68)
+Info:                          Sink $abc$166403$auto$blifparse.cc:397:parse_blif$170865.D1_01
+Info:                          Defined in:
+Info:                               06_gm.v:3824.29-3824.33
+Info:      logic  0.60  43.39 Source $abc$166403$auto$blifparse.cc:397:parse_blif$170865.OUT
+Info:    routing  2.86  46.25 Net core.fk._forward_kernel_i0.Datapath_i.MUX_2318_ui_plus_expr_FU_32_32_32_591_i4_0_2_3.out1[12] (72,68) -> (70,84)
+Info:                          Sink $auto$muxcover.cc:526:implement_best_cover$161950.IN2
+Info:                          Defined in:
+Info:                               06_gm.v:3824.29-3824.33
+Info:      logic  0.51  46.76 Source $auto$muxcover.cc:526:implement_best_cover$161950.OUT1
+Info:    routing  1.33  48.09 Net core.fk._forward_kernel_i0.Datapath_i.MUX_2318_ui_plus_expr_FU_32_32_32_591_i4_0_4_0.out1[12] (70,84) -> (78,84)
+Info:                          Sink $auto$alumacc.cc:548:replace_alu$98913.slice[13].addf_i.D0_03
+Info:                          Defined in:
+Info:                               06_gm.v:3824.29-3824.33
+Info:      logic  0.57  48.66 Source $auto$alumacc.cc:548:replace_alu$98913.slice[13].addf_i.OUT2
+Info:    routing  10.18  58.83 Net core.fk._forward_kernel_i0.Datapath_i.MUX_1020_reg_326_0_0_0.in1[13] (78,84) -> (44,74)
+Info:                          Sink $abc$166403$auto$blifparse.cc:397:parse_blif$169904.D0_00
+Info:                          Defined in:
+Info:                               06_gm.v:3735.29-3735.33
+Info:      logic  0.61  59.44 Source $abc$166403$auto$blifparse.cc:397:parse_blif$169904.OUT
+Info:    routing  2.01  61.46 Net $abc$166403$new_n14600 (44,74) -> (45,66)
+Info:                          Sink $abc$166403$auto$blifparse.cc:397:parse_blif$169905.D1_01
+Info:      logic  0.60  62.05 Source $abc$166403$auto$blifparse.cc:397:parse_blif$169905.OUT
+Info:    routing  2.61  64.66 Net core.fk._forward_kernel_i0.Datapath_i.MUX_2320_ui_plus_expr_FU_32_32_32_591_i5_0_1_7.out1[15] (45,66) -> (55,65)
+Info:                          Sink $auto$muxcover.cc:526:implement_best_cover$162747.IN1
+Info:                          Defined in:
+Info:                               06_gm.v:3824.29-3824.33
+Info:      logic  0.52  65.18 Source $auto$muxcover.cc:526:implement_best_cover$162747.OUT1
+Info:    routing  1.33  66.51 Net core.fk._forward_kernel_i0.Datapath_i.MUX_2320_ui_plus_expr_FU_32_32_32_591_i5_0_3_1.out1[15] (55,65) -> (54,65)
+Info:                          Sink $abc$166403$auto$blifparse.cc:397:parse_blif$170232.D1_01
+Info:                          Defined in:
+Info:                               06_gm.v:3824.29-3824.33
+Info:      logic  0.60  67.11 Source $abc$166403$auto$blifparse.cc:397:parse_blif$170232.OUT
+Info:    routing  2.95  70.06 Net core.fk._forward_kernel_i0.Datapath_i.MUX_2320_ui_plus_expr_FU_32_32_32_591_i5_0_4_0.out1[15] (54,65) -> (60,52)
+Info:                          Sink $auto$alumacc.cc:548:replace_alu$98910.slice[15].addf_i.D0_01
+Info:                          Defined in:
+Info:                               06_gm.v:3824.29-3824.33
+Info:      logic  0.54  70.60 Source $auto$alumacc.cc:548:replace_alu$98910.slice[15].addf_i.OUT1
+Info:    routing  7.32  77.92 Net core.fk._forward_kernel_i0.Datapath_i.MUX_1021_reg_327_0_0_0.in1[14] (60,52) -> (61,55)
+Info:                          Sink $abc$166403$auto$blifparse.cc:397:parse_blif$169421.D0_01
+Info:                          Defined in:
+Info:                               06_gm.v:3821.27-3821.30
+Info:      logic  0.56  78.48 Source $abc$166403$auto$blifparse.cc:397:parse_blif$169421.OUT
+Info:    routing  1.33  79.81 Net $abc$166403$new_n14117 (61,55) -> (61,54)
+Info:                          Sink $abc$166403$auto$blifparse.cc:397:parse_blif$169422.D1_01
+Info:      logic  0.50  80.31 Source $abc$166403$auto$blifparse.cc:397:parse_blif$169422.OUT
+Info:    routing  2.12  82.43 Net $abc$166403$new_n14118 (61,54) -> (73,54)
+Info:                          Sink $abc$166403$auto$blifparse.cc:397:parse_blif$169431.D0_00
+Info:      logic  0.61  83.04 Source $abc$166403$auto$blifparse.cc:397:parse_blif$169431.OUT
+Info:    routing  1.62  84.66 Net $abc$166403$new_n14127 (73,54) -> (79,54)
+Info:                          Sink $abc$166403$auto$blifparse.cc:397:parse_blif$174880.D0_01
+Info:      logic  0.56  85.22 Source $abc$166403$auto$blifparse.cc:397:parse_blif$174880.OUT
+Info:    routing  3.39  88.60 Net core.fk._forward_kernel_i0.Datapath_i.fu_forward_kernel_500072_503377.out1[13] (79,54) -> (92,55)
+Info:                          Sink $abc$166403$auto$blifparse.cc:397:parse_blif$175597.D1_10
+Info:                          Defined in:
+Info:                               06_gm.v:3239.36-3239.40
+Info:      logic  0.47  89.08 Source $abc$166403$auto$blifparse.cc:397:parse_blif$175597.OUT
+Info:    routing  0.00  89.08 Net $abc$166403$auto$rtlil.cc:3497:MuxGate$148597 (92,55) -> (92,55)
+Info:                          Sink $auto$ff.cc:337:slice$106597.DIN
+Info:      setup  0.10  89.18 Source $auto$ff.cc:337:slice$106597.DIN
+Info: 12.97 ns logic, 76.21 ns routing
+
+Info: Critical path report for cross-domain path '<async>' -> 'posedge core.clk':
+Info:       type curr  total name
+Info:     source  0.00  0.00 Source $iopadmap$top_uart.rx.Y
+Info:    routing  0.00  0.00 Net $iopadmap$top_uart.rx$conn$Y (165,79) -> (165,79)
+Info:                          Sink $iopadmap$top_uart.rx$iosel.GPIO_IN
+Info:      logic  0.38  0.38 Source $iopadmap$top_uart.rx$iosel.IN1
+Info:    routing  2.60  2.97 Net $iopadmap$rx (165,79) -> (144,78)
+Info:                          Sink $auto$ff.cc:337:slice$114019$lt.D0_10
+Info:      logic  0.55  3.52 Source $auto$ff.cc:337:slice$114019$lt.OUT
+Info:    routing  0.00  3.52 Net $auto$ff.cc:337:slice$114019$di (144,78) -> (144,78)
+Info:                          Sink $auto$ff.cc:337:slice$114019.DIN
+Info:      setup  0.10  3.62 Source $auto$ff.cc:337:slice$114019.DIN
+Info: 1.03 ns logic, 2.60 ns routing
+
+ERROR: Max frequency for clock 'core.clk': 11.21 MHz (FAIL at 12.00 MHz)
+
+Info: Max delay <async> -> posedge core.clk: 3.62 ns
+
+Info: Slack histogram:
+Info:  legend: * represents 28 endpoint(s)
+Info:          + represents [1,28) endpoint(s)
+Info: [ -5845,  -1456) |+
+Info: [ -1456,   2933) |*****+
+Info: [  2933,   7322) |************+
+Info: [  7322,  11711) |******************+
+Info: [ 11711,  16100) |**********+
+Info: [ 16100,  20489) |*******+
+Info: [ 20489,  24878) |*************+
+Info: [ 24878,  29267) |************************+
+Info: [ 29267,  33656) |******************************+
+Info: [ 33656,  38045) |*****************+
+Info: [ 38045,  42434) |*****************+
+Info: [ 42434,  46823) |********************+
+Info: [ 46823,  51212) |********************************+
+Info: [ 51212,  55601) |***********************************************+
+Info: [ 55601,  59990) |**************************************************+
+Info: [ 59990,  64379) |************************************************************ 
+Info: [ 64379,  68768) |******************************+
+Info: [ 68768,  73157) |*************+
+Info: [ 73157,  77546) |**********************+
+Info: [ 77546,  81935) |********************+
+Info: Update configuration based on routing..
+0 warnings, 1 error
+
+Info: Program finished normally.

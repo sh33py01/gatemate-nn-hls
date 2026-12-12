@@ -1,6 +1,6 @@
 // 
 // Politecnico di Milano
-// Code created using PandA - Version: PandA 2024.10 - Revision c2ba6936ca2ed63137095fea0b630a1c66e20e63 - Date 2026-11-25T16:15:07
+// Code created using PandA - Version: PandA 2024.10 - Revision c2ba6936ca2ed63137095fea0b630a1c66e20e63 - Date 2026-12-10T15:01:58
 // Bambu executed with: bambu -v3 -lm --soft-float --compiler=I386_CLANG16 --device=nangate45 --clock-period=5 --experimental-setup=BAMBU-BALANCED-MP --channels-number=2 --memory-allocation-policy=ALL_BRAM --generate-tb=/workspaces/soda-benchmarks/tutorials/pytorch/output/mynet_int/forward_kernel_testbench.c --simulate --simulator=VERILATOR --top-fname=forward_kernel /workspaces/soda-benchmarks/tutorials/pytorch/output/mynet_int/var_i32/05.ll 
 // 
 // Send any bug to: panda-info@polimi.it

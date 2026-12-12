@@ -379,20 +379,20 @@ Warning: This function uses unknown addresses: forward_kernel
     SIZE bus bitsize: 7
     Internally allocated memory (no private memories): 0
     Internally allocated memory: 18636
-  Time to perform memory allocation: 0.00 seconds
+  Time to perform memory allocation: 0.01 seconds
 
 
   Module allocation information for function forward_kernel:
     Number of complex operations: 169
     Number of complex operations: 169
-  Time to perform module allocation: 0.25 seconds
+  Time to perform module allocation: 0.20 seconds
 
 
   Scheduling Information of function forward_kernel:
     Number of control steps: 76
     Minimum slack: 0.062274291774997437
     Estimated max frequency (MHz): 202.52238765192098
-  Time to perform scheduling: 0.15 seconds
+  Time to perform scheduling: 0.19 seconds
 
   Number of function call sites = 0
 
@@ -401,20 +401,20 @@ Warning: This function uses unknown addresses: forward_kernel
     Number of basic blocks: 17
     Number of states: 75
     Done port is registered
-  Time to perform creation of STG: 0.01 seconds
+  Time to perform creation of STG: 0.02 seconds
 
 
   Easy binding information for function forward_kernel:
     Bound operations:384/1486
-  Time to perform easy binding: 0.01 seconds
+  Time to perform easy binding: 0.00 seconds
 
 
   Storage Value Information of function forward_kernel:
     Number of storage values inserted: 416
-  Time to compute storage value information: 0.01 seconds
+  Time to compute storage value information: 0.00 seconds
 
-  Slack computed in 0.02 seconds
-  Weight computation completed in 0.05 seconds
+  Slack computed in 0.01 seconds
+  Weight computation completed in 0.07 seconds
   False-loop computation completed in 0.00 seconds
   cdfc mux estimation 5 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_0 with 7 vertices
   cdfc mux estimation 18 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_1 with 19 vertices
@@ -427,11 +427,11 @@ Warning: This function uses unknown addresses: forward_kernel
   cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_BMEMORY_CTRLN_349 with 2 vertices
   cdfc mux estimation 22 -- Number of cliques covering the graph: 2 forward_kernel_mult_expr_FU_32_32_32_0_353 with 13 vertices
   cdfc mux estimation 18 -- Number of cliques covering the graph: 22 forward_kernel_ui_mult_expr_FU_32_32_32_0_429 with 31 vertices
-  Iteration 0 completed in 0.02 seconds
+  Iteration 0 completed in 0.05 seconds
 
   Register binding information for function forward_kernel:
     Register allocation algorithm obtains a sub-optimal result: 389 registers(LB:142)
-  Time to perform register binding: 0.09 seconds
+  Time to perform register binding: 0.18 seconds
 
   cdfc mux estimation 5 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_0 with 7 vertices
   cdfc mux estimation 18 -- Number of cliques covering the graph: 2 forward_kernel_ARRAY_1D_STD_BRAM_NN_1 with 19 vertices
@@ -444,8 +444,8 @@ Warning: This function uses unknown addresses: forward_kernel
   cdfc mux estimation 1 -- Number of cliques covering the graph: 1 forward_kernel_BMEMORY_CTRLN_349 with 2 vertices
   cdfc mux estimation 22 -- Number of cliques covering the graph: 2 forward_kernel_mult_expr_FU_32_32_32_0_353 with 13 vertices
   cdfc mux estimation 18 -- Number of cliques covering the graph: 22 forward_kernel_ui_mult_expr_FU_32_32_32_0_429 with 31 vertices
-  Iteration 1 completed in 0.02 seconds
-  Clique covering computation completed in 0.13 seconds
+  Iteration 1 completed in 0.06 seconds
+  Clique covering computation completed in 0.29 seconds
 
   Module binding information for function forward_kernel:
     Number of modules instantiated: 1319
@@ -454,18 +454,18 @@ Warning: This function uses unknown addresses: forward_kernel
     Estimated area of MUX21: 151335
     Total estimated area: 2889382
     Estimated number of DSPs: 0
-  Time to perform module binding: 0.22 seconds
+  Time to perform module binding: 0.43 seconds
 
 
   Register binding information for function forward_kernel:
     Register allocation algorithm obtains a sub-optimal result: 389 registers(LB:142)
-  Time to perform register binding: 0.08 seconds
+  Time to perform register binding: 0.11 seconds
 
 
   Connection Binding Information for function forward_kernel:
     Number of allocated multiplexers (2-to-1 equivalent): 274
     Total number of bit-level multiplexers: 6388
-  Time to perform interconnection binding: 0.03 seconds
+  Time to perform interconnection binding: 0.04 seconds
 
   Total number of flip-flops in function forward_kernel: 12022
 [0m .:: Creating Generic Bash Backend Flow ::.
@@ -529,10 +529,10 @@ Compiling mdpi_driver.cpp
 Compiling mdpi_wrapper.cpp
 Compiling testbench forward_kernel_testbench.c
 clang-16: warning: -lm: 'linker' input unused [-Wunused-command-line-argument]
+clang-16: warning: -lm: 'linker' input unused [-Wunused-command-line-argument]
 clang-16: warning: argument unused during compilation: '-isystem /opt/panda/share/panda/libmdpi/include' [-Wunused-command-line-argument]
-clang-16: warning: -lm: 'linker' input unused [-Wunused-command-line-argument]
-clang-16: warning: -lm: 'linker' input unused [-Wunused-command-line-argument]
 warning: overriding the module target triple with i386-unknown-linux-gnu [-Woverride-module]
+clang-16: warning: -lm: 'linker' input unused [-Wunused-command-line-argument]
 1 warning generated.
 Linking libmdpi_driver.so
 Linking testbench
@@ -560,10 +560,10 @@ make: Leaving directory '/workspaces/soda-benchmarks/tutorials/pytorch/output/my
 Launch user testbench with args: 
 MDPI driver: Memory size for parameter 0 set to 4096 bytes.
 MDPI driver: Memory size for parameter 1 set to 8 bytes.
-MDPI driver: Address 0xFFDCCE14 mapped at 0x40000000 (4096 bytes)
-MDPI driver: Address 0xFFDCCE08 mapped at 0x40001000 (8 bytes)
-MDPI driver: Pointer parameter 0xFFDCCE14 mapped at 0x40000000
-MDPI driver: Pointer parameter 0xFFDCCE08 mapped at 0x40001000
+MDPI driver: Address 0xFFF4C614 mapped at 0x40000000 (4096 bytes)
+MDPI driver: Address 0xFFF4C608 mapped at 0x40001000 (8 bytes)
+MDPI driver: Pointer parameter 0xFFF4C614 mapped at 0x40000000
+MDPI driver: Pointer parameter 0xFFF4C608 mapped at 0x40001000
 RTL_OUT 1180787 692837
 Results file: results.txt
 Reset active: LOW

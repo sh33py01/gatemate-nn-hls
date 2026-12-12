@@ -13,9 +13,9 @@ Formats (best of the bits_sweep.py search, 10,000 test images):
 Arithmetic: values truncated (floor) and saturated; acc = sum(w*a) + (b << Fa) in int32;
 hidden = clamp(ReLU(acc) / 2^Fw, max = 2^(W-1)-1) stored narrow; last layer returns acc.
 
-  python3 hw/mynet_narrow.py check  BITS model.pth test_set.npz       # accuracy + bit-exactness
-  python3 hw/mynet_narrow.py export BITS model.pth output/mynet_n8/01_tosa.mlir   (container)
-  then: OUTFMT=int NOUT=2 bash hw/flow_container.sh mynet_n8
+  python3 hw/flow/mynet_narrow.py check  BITS model.pth test_set.npz       # accuracy + bit-exactness
+  python3 hw/flow/mynet_narrow.py export BITS model.pth output/mynet_n8/01_tosa.mlir   (container)
+  then: OUTFMT=int NOUT=2 bash hw/flow/flow_container.sh mynet_n8
 """
 import os, re, sys
 import numpy as np

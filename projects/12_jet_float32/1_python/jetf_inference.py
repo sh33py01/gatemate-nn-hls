@@ -4,7 +4,7 @@ jetf_inference.py -- jet tagger from the SODA float32 flow on the GateMate.
 Sends 16 float32 (64 bytes), receives AA 55 | 5 float32 + 4 pad | cycles | flags, and compares
 with the PyTorch model (no softmax, logits) on the same standardized test jets.
 
-Usage: python3 hw/jetf_inference.py --port /dev/ttyUSBx --weights output/jet/jet_model.pth \
+Usage: python3 hw/flow/jetf_inference.py --port /dev/ttyUSBx --weights output/jet/jet_model.pth \
           --data output/jet/test_set.npz --n 1000 --csv output/jetf/board.csv
 """
 import argparse, os, struct, sys, time

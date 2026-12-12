@@ -1,0 +1,12 @@
+task=low_high epochs=10 lr=0.002 seed=0
+epoch  1: loss 0.1878  train acc 0.9150  test acc 0.9151
+epoch  2: loss 0.2091  train acc 0.9338  test acc 0.9331
+epoch  3: loss 0.1760  train acc 0.9358  test acc 0.9370
+epoch  4: loss 0.1058  train acc 0.9441  test acc 0.9431
+epoch  5: loss 0.1394  train acc 0.9468  test acc 0.9472
+epoch  6: loss 0.2134  train acc 0.9476  test acc 0.9477
+epoch  7: loss 0.1173  train acc 0.9507  test acc 0.9517
+epoch  8: loss 0.1855  train acc 0.9513  test acc 0.9507
+epoch  9: loss 0.1742  train acc 0.9526  test acc 0.9525
+epoch 10: loss 0.1032  train acc 0.9532  test acc 0.9531
+FINAL float32 test accuracy: 0.9531 on 10000 images

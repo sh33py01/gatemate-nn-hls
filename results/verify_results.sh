@@ -76,15 +76,15 @@ echo "== board version (07 recipe) and board test"
 fmax "n8 board version (top_n8)" ${B}_conv_x_i32_n8/nextpnr.log 22.21
 util "n8 board version" ${B}_conv_x_i32_n8/nextpnr.log CPE_LT 12079
 util "n8 board version" ${B}_conv_x_i32_n8/nextpnr.log RAM_HALF 9
-fmax "07 board version (first version)" hw/projects/07_mynet_int8/5_board/board_n8g_board_fb/nextpnr_s1.log 11.52
-util "07 board version" hw/projects/07_mynet_int8/5_board/board_n8g_board_fb/nextpnr_s1.log CPE_LT 21147
-util "07 board version" hw/projects/07_mynet_int8/5_board/board_n8g_board_fb/nextpnr_s1.log RAM_HALF 46
+fmax "07 board version (first version)" hw/archive/first_version/07_mynet_int8/5_board/board_n8g_board_fb/nextpnr_s1.log 11.52
+util "07 board version" hw/archive/first_version/07_mynet_int8/5_board/board_n8g_board_fb/nextpnr_s1.log CPE_LT 21147
+util "07 board version" hw/archive/first_version/07_mynet_int8/5_board/board_n8g_board_fb/nextpnr_s1.log RAM_HALF 46
 
 echo "== first-version numbers and accuracies quoted from projects/ (Python evaluation, 10,000 images)"
-has "08 (first version) cycles 86,231" hw/projects/08_mynet_int32_gather/README.md "86,231"
-has "07 accuracy 94.53%" hw/projects/07_mynet_int8/README.md "94.53%"
-has "08 accuracy 95.27%" hw/projects/08_mynet_int32_gather/README.md "95.27%"
-has "09 accuracy 95.23%" hw/projects/09_mynet_int10/README.md "95.23%"
+has "08 (first version) cycles 86,231" hw/archive/first_version/08_mynet_int32_gather/README.md "86,231"
+has "07 accuracy 94.53%" hw/archive/first_version/07_mynet_int8/README.md "94.53%"
+has "08 accuracy 95.27%" hw/archive/first_version/08_mynet_int32_gather/README.md "95.27%"
+has "09 accuracy 95.23%" hw/archive/first_version/09_mynet_int10/README.md "95.23%"
 T=${B}_conv_x_i32_n8/test20.txt
 [ "$(grep -c 'integer reference: YES' $T 2>/dev/null)" = 20 ] && ok "board test 20/20 bit-exact" || ko "board test bit-exact" "not 20/20"
 [ "$(grep -c 'Kernel cycles: 12315 ' $T 2>/dev/null)" = 20 ] && ok "board test 20/20 cycles=12315" || ko "board test cycles" "not 20/20"

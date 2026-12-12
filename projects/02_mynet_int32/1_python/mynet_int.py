@@ -19,9 +19,9 @@ and makes every shift act on a non-negative number, so >>, floor- and trunc-divi
 torch-mlir cannot export the >> operator, so the shift is written as a division by 2^10.
 
 Usage
-  python3 hw/mynet_int.py check  output/trained/mynet_trained.pth output/trained/test_set.npz
+  python3 hw/flow/mynet_int.py check  output/trained/mynet_trained.pth output/trained/test_set.npz
       accuracy float vs integer + bit-exact check of the PyTorch integer module (any machine)
-  python3 hw/mynet_int.py export output/trained/mynet_trained.pth output/mynet_int/01_tosa.mlir
+  python3 hw/flow/mynet_int.py export output/trained/mynet_trained.pth output/mynet_int/01_tosa.mlir
       (SODA devcontainer) integer export to linalg-on-tensors, written to the file name the
       flow expects (01_tosa.mlir; tosa_to_linalg.sh only bufferizes it)
 """

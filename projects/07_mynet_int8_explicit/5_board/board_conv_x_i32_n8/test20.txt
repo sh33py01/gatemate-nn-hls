@@ -1,0 +1,80 @@
+== index 0
+True digit: 7  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 1
+True digit: 2  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 2
+True digit: 1  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 3
+True digit: 0  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 4
+True digit: 4  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 5
+True digit: 1  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 6
+True digit: 4  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 7
+True digit: 9  (wrong)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 8
+True digit: 5  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 9
+True digit: 9  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 10
+True digit: 0  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 11
+True digit: 6  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 12
+True digit: 9  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 13
+True digit: 0  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 14
+True digit: 1  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 15
+True digit: 5  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 16
+True digit: 9  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 17
+True digit: 7  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 18
+True digit: 3  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)
+== index 19
+True digit: 4  (correct)
+Bit-exact with the integer reference: YES
+Kernel cycles: 12315 = 1.23 ms at 10 MHz   (flags 0)

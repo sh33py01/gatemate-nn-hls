@@ -161,6 +161,85 @@ C = [
                'MODEL=jet NOUT=5 bash hw/flow/flow_container.sh jetf output/jet/jet_model.pth                   # container',
                'KDIR=output/jetf/sim TOP=top_jetf TAG=jetf bash hw/flow/build_board.sh                           # WSL']),
 ]
+
+# ---------------------------------------------------------------------------------------------
+# Dec 2026: the corrected 8-bit study takes slots 07-11 (results/mynet8_correction_dec2026.md);
+# the first version (gather convolution, MULT=2 ADD=4, phase-A device runs) moves to archive/first_version/.
+S3 = lambda tag: {f'board_{tag}_s{k}': ['nextpnr.log'] for k in (1, 2, 3)}
+EXPL = 'explicit convolution (one loop) + fused layers'
+NEW = [
+    dict(name='mynet_int8_explicit', run='conv_x/var_i32', parent='conv_x', main='board_conv_x_i32_n8',
+         title='MyNet, 8 bit, explicit convolution (corrected version, Dec 2026)',
+         types='int8, int16 products', code=EXPL, bambu='IDX32=1 FUSE=1 CONV=explicit (no MULT/ADD limits)',
+         acc='94.53%', board='20/20 images bit-exact on the board (12,315 cycles = 1.23 ms at 10 MHz; test20.txt)',
+         boards=dict({'board_conv_x_i32_n8': ['nextpnr.log']}, **S3('conv_x_i32')),
+         py=['mynet_narrow.py', 'one_digit.py'], data=MYNET_DATA,
+         extra_flow=['explicit_conv.py', 'count_iters.py', 'top_n8.v'],
+         change=("Corrected version of archive/first_version/07_mynet_int8. FUSE=1 fuses the elementwise operations and "
+                 "CONV=explicit (explicit_conv.py) writes the convolution as one loop: 36,153 -> 9,028 iterations. The "
+                 "MULT=2 ADD=4 limits are dropped: they put shared units on the critical path. board_conv_x_i32_n8 = board "
+                 "version (top_n8, FREQ=10, FORCE_BRAM=1, seed 1) with the 20-image test; board_conv_x_i32_s1..s3 = resource "
+                 "builds (default top, seeds 1-3). Details: results/mynet8_correction_dec2026.md."),
+         cmds=['python3 hw/flow/mynet_narrow.py export 8 output/trained/mynet_trained.pth output/conv_x/01_tosa.mlir   # container',
+               'FUSE=1 CONV=explicit OUTFMT=int bash hw/flow/flow_container.sh conv_x                                  # container',
+               'IDX32=1 bash hw/flow/bambu_variant.sh conv_x i32                                                       # container',
+               'SEED=1 FORCE_BRAM=1 FREQ=10 TOP=top_n8 EXTRA_V=$(pwd)/hw/flow/top_n8.v KDIR=output/conv_x/var_i32 TAG=conv_x_i32_n8 bash hw/flow/build_board.sh   # WSL',
+               'SEED=$s KDIR=output/conv_x/var_i32 TAG=conv_x_i32_s$s bash hw/flow/build_board.sh noflash             # WSL, s = 1 2 3',
+               '~/thesis-venv/bin/python3 hw/flow/one_digit.py --port $PORT --bits 8 --index $i                       # i = 0..19']),
+    dict(name='mynet_int32_explicit', run='conv_n32g/var_i32', parent='conv_n32g', main='board_conv_n32g_i32_s2',
+         title='MyNet, int32, explicit convolution (control for 07)',
+         types='int32 (values <16,6>)', code=EXPL, bambu='IDX32=1 FUSE=1 CONV=explicit (no MULT/ADD limits)',
+         acc='95.27%', board='resource builds only (not flashed); simulated output = first-version 08',
+         boards=S3('conv_n32g_i32'), py=['mynet_narrow.py'], data=MYNET_DATA, extra_flow=['explicit_conv.py'],
+         change=("The 32-bit arithmetic of mynet_int32_gather with the same structure, flow and Bambu settings as 07, so "
+                 "07 and 08 differ only in the data width. Fits now (15 of 64 RAM_HALF)."),
+         cmds=['python3 hw/flow/mynet_narrow.py export 32 output/trained/mynet_trained.pth output/conv_n32g/01_tosa.mlir   # container',
+               'FUSE=1 CONV=explicit OUTFMT=int bash hw/flow/flow_container.sh conv_n32g && IDX32=1 bash hw/flow/bambu_variant.sh conv_n32g i32',
+               'SEED=$s KDIR=output/conv_n32g/var_i32 TAG=conv_n32g_i32_s$s bash hw/flow/build_board.sh noflash      # WSL, s = 1 2 3']),
+    dict(name='mynet_int10_explicit', run='conv_n10g/var_i32', parent='conv_n10g', main='board_conv_n10g_i32_s3',
+         title='MyNet, 10 bit, explicit convolution',
+         types='int16 data, int32 weights/products', code=EXPL, bambu='IDX32=1 FUSE=1 CONV=explicit (no MULT/ADD limits)',
+         acc='95.23%', board='resource builds only (not flashed); simulated output = first-version 09',
+         boards=S3('conv_n10g_i32'), py=['mynet_narrow.py'], data=MYNET_DATA, extra_flow=['explicit_conv.py'],
+         change=("The 10-bit MyNet with the same structure, flow and Bambu settings as 07 and 08. Fits now "
+                 "(15 of 64 RAM_HALF)."),
+         cmds=['python3 hw/flow/mynet_narrow.py export 10 output/trained/mynet_trained.pth output/conv_n10g/01_tosa.mlir   # container',
+               'FUSE=1 CONV=explicit OUTFMT=int bash hw/flow/flow_container.sh conv_n10g && IDX32=1 bash hw/flow/bambu_variant.sh conv_n10g i32',
+               'SEED=$s KDIR=output/conv_n10g/var_i32 TAG=conv_n10g_i32_s$s bash hw/flow/build_board.sh noflash      # WSL, s = 1 2 3']),
+    dict(name='mynet_int8_explicit_m2a4', run='conv_x/var_i32_m2_a4', parent='conv_x', main='board_conv_x_i32_m2_a4_s2',
+         title='MyNet, 8 bit, explicit convolution with MULT=2 ADD=4 (cost of resource sharing)',
+         types='int8, int16 products', code=EXPL, bambu='IDX32=1 MULT=2 ADD=4 FUSE=1 CONV=explicit',
+         acc='94.53%', board='resource builds only; seeds 1 and 2 miss the 12 MHz target (10.84, 11.98 MHz), seed 3 passes (12.08)',
+         boards=S3('conv_x_i32_m2_a4'), py=['mynet_narrow.py'], data=MYNET_DATA, extra_flow=['explicit_conv.py'],
+         change=("07 with the MULT=2 ADD=4 limits of the first version: isolates the cost of resource sharing. The critical "
+                 "path runs through the shared 16x16 multiplier in all 3 seeds (median 11.98 MHz against 21.62 MHz for 07)."),
+         cmds=['IDX32=1 MULT=2 ADD=4 bash hw/flow/bambu_variant.sh conv_x i32_m2_a4                                   # container',
+               'SEED=$s KDIR=output/conv_x/var_i32_m2_a4 TAG=conv_x_i32_m2_a4_s$s bash hw/flow/build_board.sh noflash # WSL, s = 1 2 3']),
+    dict(name='mynet_int8_gather_nolimits', run='fresh_n8g/var_i32', parent='fresh_n8g', main='board_old_n8_i32_s2',
+         title='MyNet, 8 bit, first-version gather code without MULT/ADD limits',
+         types='int8, int16 products', code='gather (2 index_select) + multiply-sum (first-version code)',
+         bambu='IDX32=1 (no MULT/ADD limits)',
+         acc='94.53%', board='resource builds only (not flashed)',
+         boards=S3('old_n8_i32'), py=['mynet_narrow.py'], data=MYNET_DATA,
+         change=("The first-version code (archive/first_version/07_mynet_int8) without MULT=2 ADD=4: 68,600 cycles (the "
+                 "structure is unchanged) but median 18.45 MHz instead of 10.84, with no Bambu unit on the critical path. "
+                 "output/fresh_n8g is the fresh-clone export of 10 Dec 2026, identical to output/mynet_n8g."),
+         cmds=['IDX32=1 bash hw/flow/bambu_variant.sh fresh_n8g i32                                                   # container',
+               'SEED=$s KDIR=output/fresh_n8g/var_i32 TAG=old_n8_i32_s$s bash hw/flow/build_board.sh noflash          # WSL, s = 1 2 3']),
+]
+FIRST = [c for c in C if c['name'] in ('mynet_int8', 'mynet_int32_gather', 'mynet_int10',
+                                       'mynet_int8_nangate_c11', 'mynet_int8_gatemate_c11')]
+assert [c['name'] for c in FIRST] == ['mynet_int8', 'mynet_int32_gather', 'mynet_int10',
+                                      'mynet_int8_nangate_c11', 'mynet_int8_gatemate_c11'], [c['name'] for c in FIRST]
+for _n, _c in zip(range(7, 12), FIRST):
+    _c['num'] = _n
+FIRST[0]['boards'].update(S3('old_n8_m2a4'))
+FIRST[0]['change'] += (' Dec 2026: board_old_n8_m2a4_s1..s3 are resource builds of this design with nextpnr seeds 1-3 '
+                       '(from output/fresh_n8g/var_i32_m2_a4, Verilog identical apart from the generation header: date and paths). Corrected version: projects/07.')
+C = [c for c in C if c not in FIRST]
+C[6:6] = NEW
+assert [c['name'] for c in C][6:12] == [c['name'] for c in NEW] + ['jet_float32'], [c['name'] for c in C]
+
 for M in (1, 2, 4, 8, 16):
     C.append(dict(name=f'jet_fixed_M{M}', run=f'jet/rf_M{M}/bambu', parent=f'jet/rf_M{M}',
                   title=f'Jet tagger, fixed point ap_fixed<16,6>, {M} multiplier{"s" if M > 1 else ""} (hls4ml -> C -> Bambu)',
@@ -201,6 +280,9 @@ ARCHIVE_NOTE = '''# Archive (not part of the comparison)
   in the top-level README, "What had to be changed"), the earlier versions of the jet integer-C
   generator (jet int_M*, pk_M*; the final sweep is rf_M*) and the phase-A probe kernel. The
   mapping of these folder names to the individual fixes is by name and NOT re-verified.
+* `first_version/`: the first 8-bit study (projects 07-11 until Dec 2026: gather convolution,
+  MULT=2 ADD=4, phase-A device runs), replaced in projects/ by the corrected version
+  (`../results/mynet8_correction_dec2026.md`). Same layout as projects/.
 * `boards/`: board builds that are not the final build of a compilation in projects/ (earlier
   attempts, stopped routing runs, other seeds), with their logs.
 '''
@@ -285,7 +367,7 @@ def add_board(plan, bdir, dst, logs=None):
     for f in files_in(bdir):
         p = os.path.join(bdir, f)
         keep_log = f.startswith('nextpnr') and (logs is None or f in logs)
-        if f in ('utilisation.txt', 'versions.txt') or keep_log or f.endswith('.bit') or f.endswith('.csv'):
+        if f in ('utilisation.txt', 'versions.txt') or keep_log or f.endswith('.bit') or f.endswith('.csv') or (f.startswith('test') and f.endswith('.txt')):
             if f == 'top_uart.bit' and 'top.bit' in files_in(bdir):
                 continue
             plan.add(p, os.path.join(dst, f))
@@ -346,8 +428,9 @@ def main():
         sys.exit(f'{O} not found: run from tutorials/pytorch')
     plan = Plan(); used_boards = set(); table = []
 
-    for i, c in enumerate(C, 1):
-        dst = os.path.join(P, f'{i:02d}_{c["name"]}')
+    jobs = [(i, c, P) for i, c in enumerate(C, 1)] + [(c['num'], c, os.path.join(A, 'first_version')) for c in FIRST]
+    for i, c, base in jobs:
+        dst = os.path.join(base, f'{i:02d}_{c["name"]}')
         run = os.path.join(O, c['run'])
         if not os.path.isdir(run) and c.get('alt_run'):
             run = os.path.join(O, c['alt_run'])
@@ -369,8 +452,9 @@ def main():
             used_boards.add(b)
             add_board(plan, bd, os.path.join(dst, '5_board', b), logs)
             brows += [(b,) + r for r in board_row(bd, logs)]
-        main_b = next((r for r in brows if r[5] != 'no result'), brows[0] if brows else ('-',) * 6)
-        table.append((f'{i:02d}', c['name'], c['types'], c['code'], c['bambu'], m['cycles'], m['mult'],
+        main_b = next((r for r in brows if r[0] == c.get('main')), None) or \
+            next((r for r in brows if r[5] != 'no result'), brows[0] if brows else ('-',) * 6)
+        if base == P: table.append((f'{i:02d}', c['name'], c['types'], c['code'], c['bambu'], m['cycles'], m['mult'],
                       main_b[2], main_b[3], main_b[4], main_b[5], c['acc'], c['board']))
         md = [f'# {i:02d} — {c["title"]}', '', c['change'], '',
               '| | |', '|---|---|', f'| Data types | {c["types"]} |', f'| Convolution / layers | {c["code"]} |',
@@ -385,7 +469,7 @@ def main():
         md += ['## How it was built', '', '```bash'] + c['cmds'] + ['```', '',
                f'Source folders on the build machine: `output/{os.path.relpath(run, O)}` (Bambu), `output/{c["parent"]}` (MLIR), '
                + ', '.join(f'`output/{b}`' for b in c['boards']) + ' (board).',
-               'Shared flow scripts: `../../flow/` ' + (', '.join(f'`{x}`' for x in c.get('extra_flow', [])) if c.get('extra_flow') else '') + '.', '']
+               'Shared flow scripts: `' + os.path.relpath(os.path.join(REPO, 'flow'), dst).replace(os.sep, '/') + '/` ' + (', '.join(f'`{x}`' for x in c.get('extra_flow', [])) if c.get('extra_flow') else '') + '.', '']
         plan.texts[os.path.join(dst, 'README.md')] = '\n'.join(md)
 
     # archive
@@ -412,7 +496,7 @@ def main():
     for b in sorted(x for x in os.listdir(O) if x.startswith('board') and os.path.isdir(os.path.join(O, x))):
         if b not in used_boards:
             add_board(plan, os.path.join(O, b), os.path.join(A, 'boards', b))
-    for i, c in enumerate(C, 1):           # the logs of used boards that were not selected (other seeds, stopped runs)
+    for i, c in enumerate(C + FIRST, 1):           # the logs of used boards that were not selected (other seeds, stopped runs)
         for b, logs in c['boards'].items():
             for f in files_in(os.path.join(O, b)):
                 if f.startswith('nextpnr') and f not in logs:
@@ -424,7 +508,8 @@ def main():
            'Each folder is one complete compilation: Python model → MLIR → Bambu (HLS) → Verilog → GateMate board build,',
            'with the same layout everywhere (`1_python`, `2_mlir`, `3_hls`, `4_verilog`, `5_board`) so that two versions can be',
            'compared file by file. The flow scripts that produce them are in `../flow/`; runs that are not part of this',
-           'comparison are in `../archive/`. Detailed discussion and caveats: `../results/quantization_phaseA.md`.', '',
+           'comparison are in `../archive/`. Detailed discussion and caveats: `../results/quantization_phaseA.md`; 07-11 are the corrected 8-bit study of '
+           'Dec 2026 (`../results/mynet8_correction_dec2026.md`), the first version is in `../archive/first_version/`.', '',
            '| # | Folder | Data types | Convolution / layers | Bambu settings | Cycles | Multiplier instances | LUT | FF | RAM_HALF | Max freq. | Accuracy | Board |',
            '|---|---|---|---|---|---|---|---|---|---|---|---|---|']
     idx += [f'| {n} | [`{n}_{k}`]({n}_{k}/README.md) | ' + ' | '.join(r) + ' |' for n, k, *r in table]
@@ -432,7 +517,8 @@ def main():
             '(network + UART); the GateMate CCGM1A1 has 40,960 CPE_LT, 40,960 CPE_FF, 64 RAM_HALF. Max frequency: nextpnr after routing; '
             'the board runs at 10 MHz. Multiplier instances are counted in the generated Verilog (s = signed, u = unsigned; widths from '
             'Bambu\'s unit names); unconstrained runs contain many unsigned 32x32 instances, probably address arithmetic, so only runs with '
-            'the same MULT/ADD limits compare. Accuracy comes from the Python evaluation (MyNet: 10,000 MNIST test images; jet tagger: 20,000 test jets), not from the logs; board checks are given where they were recorded.', '',
+            'the same MULT/ADD limits compare. Accuracy comes from the Python evaluation (MyNet: 10,000 MNIST test images; jet tagger: 20,000 test jets), not from the logs; board checks are given where they were recorded. 07-11: three nextpnr seeds each; the table shows the median '
+            'seed (07: the board version); every seed is listed in the README of the folder.', '',
             'Third-party code in generated files: see `NOTICE.md`.', '']
     plan.texts[os.path.join(P, 'README.md')] = '\n'.join(idx)
     plan.texts[os.path.join(P, 'NOTICE.md')] = (
