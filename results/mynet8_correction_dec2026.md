@@ -23,9 +23,9 @@ any change — it must report 0 failed). Logs are on the build machine under `tu
 
 | Commit | Change |
 |---|---|
-| cded494 | `flow_container.sh`: `FUSE=1` runs `linalg-fuse-elementwise-ops` on the tensor-level MLIR and re-bufferizes with the passes of `tosa_to_linalg.sh` (guard: the same passes on the unfused file must reproduce `02_linalg.mlir` byte for byte). `CONV=explicit` (needs FUSE=1) runs `explicit_conv.py`. New `count_iters.py` (iterations per linalg op; reproduces 36,153 on the old flow). |
-| ad8e346 | `build_board.sh`: `SEED` option (nextpnr `--seed`), recorded in `versions.txt`. |
-| 8e05e18 | `explicit_conv.py`: variants for mynet_narrow 8, 10 and 32 bits, chosen by the `@forward` signature; each aborts unless the input has exactly the expected structure. Each tap keeps the original operations (8 bit: i8→i16, 16-bit multiply, 32-bit sum; 10 bit: i16→i32, 32-bit; 32 bit: 32-bit). |
+| 849e4f0 | `flow_container.sh`: `FUSE=1` runs `linalg-fuse-elementwise-ops` on the tensor-level MLIR and re-bufferizes with the passes of `tosa_to_linalg.sh` (guard: the same passes on the unfused file must reproduce `02_linalg.mlir` byte for byte). `CONV=explicit` (needs FUSE=1) runs `explicit_conv.py`. New `count_iters.py` (iterations per linalg op; reproduces 36,153 on the old flow). |
+| 66b3af9 | `build_board.sh`: `SEED` option (nextpnr `--seed`), recorded in `versions.txt`. |
+| 365cb83 | `explicit_conv.py`: variants for mynet_narrow 8, 10 and 32 bits, chosen by the `@forward` signature; each aborts unless the input has exactly the expected structure. Each tap keeps the original operations (8 bit: i8→i16, 16-bit multiply, 32-bit sum; 10 bit: i16→i32, 32-bit; 32 bit: 32-bit). |
 
 Defaults are unchanged: without `FUSE`/`CONV` the flow reproduces the old `05_nt.ll` byte for byte (output/final_off).
 
